@@ -9,12 +9,12 @@ Install Python
 
 Run:
 ```
-pip3 install mkdocs mkdocs-material mike
+pip3 install zensical git+https://github.com/squidfunk/mike.git
 ```
 
 Serve server:
 ```
-mkdocs serve
+zensical serve
 ```
 
 ## Deploying
