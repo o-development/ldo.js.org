@@ -4,7 +4,7 @@ date: 2025-03-02
 
 # 1.0.0-alpha.1: Arrays are now Sets
 
-I am proud to announce the release of LDO 1.0.0-alpha.1, and it has a huge breaking change: Arrays on Linked Data Objects are now Sets. In this short post I'll detail how you can easily migrate your existing LDO applications to the new paridigm as well as my reasoning for changing this.
+I am proud to announce the release of LDO 1.0.0-alpha.1, and it has a huge breaking change: Arrays on Linked Data Objects are now Sets. In this short post I'll detail how you can easily migrate your existing LDO applications to the new paradigm as well as my reasoning for changing this.
 
 ## Migrating your Application
 
@@ -12,7 +12,7 @@ Migrating your application is easy if you follow some simple steps:
 
 ### Installation
 
-1. Update the various LDO pagckages in your in your package.json to version 1.0.0-alpha.1. These packages could include:
+1. Update the various LDO packages in your in your package.json to version 1.0.0-alpha.1. These packages could include:
    - `@ldo/ldo`
    - `@ldo/cli`
    - `@ldo/solid`
@@ -23,7 +23,7 @@ Migrating your application is easy if you follow some simple steps:
 
 ### Declaring Sets
 
-Previously, you could declare an array in LDO with array brackets (`[]`). As of 1.0.0-alpha.1, you will need to use a `LdSet` instead of an array for fields with a caridnality greater than 1. `@ldo/ldo` contains a helper function for defining sets.
+Previously, you could declare an array in LDO with array brackets (`[]`). As of 1.0.0-alpha.1, you will need to use a `LdSet` instead of an array for fields with a cardinality greater than 1. `@ldo/ldo` contains a helper function for defining sets.
 
 ```typescript
 import { LdSet, set } from "@ldo/ldo";
@@ -55,7 +55,7 @@ Because collections are now "Sets" rather than "Arrays," the method names have b
 
 Check out the [documentation for a JavaScript set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set) to view the methods you'll have access to.
 
-I've also added in some additional methods to be more helpfule. `map()`, `reduce()`, and `filter()` may not exist on a JavaScript set, but they're helpful shorthands to accomplish familiar activities.
+I've also added in some additional methods to be more helpful. `map()`, `reduce()`, and `filter()` may not exist on a JavaScript set, but they're helpful shorthands to accomplish familiar activities.
 
 ## Why the change?
 
@@ -103,4 +103,4 @@ In the future, LDO will support arrays again, but only for actual ordered lists 
 
 ### Conclusion
 
-LDO originally used Arrays because, upon initial construction, I held strict to the doctrine that LDO should feel exactly like programming with JSON. But, I've now losened that doctrine as this simple change makes LDO more semantically correct while not sacroficing the ease of use that's core to its design philosophy.
+LDO originally used Arrays because, upon initial construction, I held strict to the doctrine that LDO should feel exactly like programming with JSON. But, I've now loosened that doctrine as this simple change makes LDO more semantically correct while not sacrificing the ease of use that's core to its design philosophy.

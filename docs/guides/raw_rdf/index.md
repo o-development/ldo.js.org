@@ -201,7 +201,7 @@ const ldoDataset =  await parseRdf(rawTurtle, { baseIRI: "http://example.com/" }
 ## Getting a Linked Data Object
 Once you have an LdoDataset we can get a Linked Data Object. A linked data object feels just like a JavaScript object literal, but when you make modifications to it, it will affect the underlying LdoDataset.
 
-Thie first step is defining which Shape Type you want to retrieve from the dataset. We can use the generated shape types and the `usingType()` method for this.
+The first step is defining which Shape Type you want to retrieve from the dataset. We can use the generated shape types and the `usingType()` method for this.
 
 ```typescript
 import { FoafProfileShapeType } from "./_ldo/foafProfile.shapeTypes.ts";

@@ -282,7 +282,7 @@ Valid values for the language preferences includes any [IETF Language Tag](https
 For read operations, the JSON-LD Dataset Proxy will search for values in order of the preference. Write operations will choose the first language in the language preference, unless that language is `@other`, in which case it will choose the next language.
 
 ```typescript
-// Read Spansih first, then Korean, then language strings with no language
+// Read Spanish first, then Korean, then language strings with no language
 // New writes are in Spanish
 ["es", "ko", "@none"]
 
@@ -316,7 +316,7 @@ console.log(hospitalInfo.description.toArray()[0]); // Logs "Cura a las paciente
 ```
 
 ### `setLanguagePreferences(...languagePreferences).using(...jsonldDatasetProxies)`
-The `setLanguagePreferences(...).using(...)` function sets the language preferences for a set of JSON-LD Dataset Proxies. It follows roughly the same paridigms as the `write(...).using(...)` function.
+The `setLanguagePreferences(...).using(...)` function sets the language preferences for a set of JSON-LD Dataset Proxies. It follows roughly the same paradigms as the `write(...).using(...)` function.
 
 ```typescript
 import { setLanguagePreferences } from "jsonld-dataset-proxy";
@@ -328,7 +328,7 @@ console.log(hospitalInfo.label); // Logs "Hospital"
 ```
 
 ### `setLanguagePreferences(...languagePreferences).usingCopy(...jsonldDatasetProxies)`
-The `setLanguagePreferences(...).usingCopy(...)` function returns a copy of the provided JSON-LD Dataset Proxies with the given language preferences. It follows roughly the same paridigms as the `write(...).usingCopy(...)` function.
+The `setLanguagePreferences(...).usingCopy(...)` function returns a copy of the provided JSON-LD Dataset Proxies with the given language preferences. It follows roughly the same paradigms as the `write(...).usingCopy(...)` function.
 
 ```typescript
 import { setLanguagePreferences } from "jsonld-dataset-proxy";
@@ -361,7 +361,7 @@ const descriptionLanguages = languagesOf(hospitalInfo, "description");
 // }
 ```
 
-You can also modify languauages by changing the mappings. Mappings with sets of strings follow the JavaScript [`Set` interface](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set).
+You can also modify languages by changing the mappings. Mappings with sets of strings follow the JavaScript [`Set` interface](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set).
 
 ```typescript
 // Adds a Chinese label
