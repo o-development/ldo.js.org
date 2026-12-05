@@ -69,7 +69,7 @@ async function main() {
 
   // @ldo/solid will never throw an error. Instead, it will return errors. This
   // design decision was made to force you to handle any errors. It may seem a
-  // bit annoying at first, but it will result in more resiliant code. You can
+  // bit annoying at first, but it will result in more resilient code. You can
   // easily follow intellisense tooltips to see what kinds of errors each action
   // can throw.
   if (readResult.isError) {
@@ -173,7 +173,7 @@ async function main() {
   // We create data in a similar way to the way we modify data. We can use the
   // "createData" method.
   const cPost = solidLdoDataset.createData(
-    // An LDO ShapeType saying that this is a social media psot
+    // An LDO ShapeType saying that this is a social media post
     SocialMediaPostShapeType,
     // The URI of the post (in this case we'll make it the same as the resource)
     postResource.uri,
@@ -224,5 +224,5 @@ This project was made possible by a grant from NGI Zero Entrust via nlnet. Learn
 [<img src="https://nlnet.nl/logo/banner.png" alt="nlnet foundation logo" width="300" />](https://nlnet.nl/)
 [<img src="https://nlnet.nl/image/logos/NGI0Entrust_tag.svg" alt="NGI Zero Entrust Logo" width="300" />](https://nlnet.nl/)
 
-## Liscense
+## License
 MIT

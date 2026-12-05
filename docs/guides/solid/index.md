@@ -61,7 +61,7 @@ Handles content negotiation, binary files, Turtle parsing, and error handling.
 ### Check State
 
 ```ts
-// True if the resource exists, false if it doesn't, unefined if unknown
+// True if the resource exists, false if it doesn't, undefined if unknown
 resource.isPresent();
 // True if the resource is a binary, false if not.
 resource.isBinary();
