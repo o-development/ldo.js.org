@@ -12,16 +12,16 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0  # Needed for mike to work properly
+          fetch-depth: 0 # Needed for mike to work properly
 
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          python-version: '3.x'
+          python-version: 3.x
 
       - name: Install dependencies
         run: |
-          pip3 install zensical git+https://github.com/squidfunk/mike.git
+          pip3 install zensical git+https://github.com/squidfunk/mike.git mdx_truly_sane_lists
 
       - name: Extract version from mkdocs.yml
         id: get_version
