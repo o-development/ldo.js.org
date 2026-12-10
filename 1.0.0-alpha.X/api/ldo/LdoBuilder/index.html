@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -11,6 +13,8 @@
         <link rel="canonical" href="https://ldo.js.org/1.0.0-alpha.X/api/ldo/LdoBuilder/">
       
       
+      
+      
         <link rel="prev" href="../LdoDataset/">
       
       
@@ -21,7 +25,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+      <meta name="generator" content="zensical-0.1.6">
     
     
       
@@ -29,10 +33,16 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      <link rel="stylesheet" href="../../../assets/stylesheets/classic/main.616b03a6.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
       
       
 
@@ -46,12 +56,12 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -62,6 +72,8 @@
   
     
     
+      
+    
     
     
     
@@ -70,14 +82,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#ldobuilder" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -96,12 +105,13 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href="../../.." title="Linked Data Objects (LDO)" class="md-header__button md-logo" aria-label="Linked Data Objects (LDO)" data-md-component="logo">
       
-  <img src="../../../assets/Logo-40.png" alt="logo">
+  <img src="../../../assets/Logo-40.png" alt="Linked Data Objects (LDO)">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -121,23 +131,49 @@
     </div>
     
       
+        <form class="md-header__option" data-md-component="palette">
+  
     
     
     
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
     
     
-      <div class="md-header__source">
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
         <a href="https://github.com/o-development/ldo" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
   </div>
 </a>
-      </div>
-    
+      
+    </div>
   </nav>
   
 </header>
@@ -165,7 +201,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href="../../.." title="Linked Data Objects (LDO)" class="md-nav__button md-logo" aria-label="Linked Data Objects (LDO)" data-md-component="logo">
       
-  <img src="../../../assets/Logo-40.png" alt="logo">
+  <img src="../../../assets/Logo-40.png" alt="Linked Data Objects (LDO)">
 
     </a>
     Linked Data Objects (LDO)
@@ -175,7 +211,7 @@
       <a href="https://github.com/o-development/ldo" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -232,8 +268,7 @@
   <span class="md-ellipsis">
     
   
-    Guides
-  
+  Guides
 
     
   </span>
@@ -249,21 +284,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_1">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Guides
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_1">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Guides
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -276,8 +311,7 @@
   <span class="md-ellipsis">
     
   
-    For Raw Rdf
-  
+  For Raw Rdf
 
     
   </span>
@@ -288,10 +322,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -304,8 +338,7 @@
   <span class="md-ellipsis">
     
   
-    For Solid
-  
+  For Solid
 
     
   </span>
@@ -316,10 +349,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -332,8 +365,7 @@
   <span class="md-ellipsis">
     
   
-    For NextGraph
-  
+  For NextGraph
 
     
   </span>
@@ -344,10 +376,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -360,8 +392,7 @@
   <span class="md-ellipsis">
     
   
-    For Solid+React
-  
+  For Solid+React
 
     
   </span>
@@ -372,10 +403,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -408,8 +439,7 @@
   <span class="md-ellipsis">
     
   
-    Advanced Data Manipulation
-  
+  Advanced Data Manipulation
 
     
   </span>
@@ -420,29 +450,16 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_1_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Advanced Data Manipulation
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-          </ul>
-        </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -497,8 +514,7 @@
   <span class="md-ellipsis">
     
   
-    API
-  
+  API
 
     
   </span>
@@ -514,21 +530,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    API
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  API
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -567,8 +583,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/cli
-  
+  @ldo/cli
 
     
   </span>
@@ -584,21 +599,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/cli
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/cli
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -611,8 +626,7 @@
   <span class="md-ellipsis">
     
   
-    init
-  
+  init
 
     
   </span>
@@ -623,10 +637,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -639,8 +653,7 @@
   <span class="md-ellipsis">
     
   
-    build
-  
+  build
 
     
   </span>
@@ -651,10 +664,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -667,8 +680,7 @@
   <span class="md-ellipsis">
     
   
-    create
-  
+  create
 
     
   </span>
@@ -679,18 +691,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -761,8 +774,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/ldo
-  
+  @ldo/ldo
 
     
   </span>
@@ -778,21 +790,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/ldo
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_2_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/ldo
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -805,8 +817,7 @@
   <span class="md-ellipsis">
     
   
-    LdoBase
-  
+  LdoBase
 
     
   </span>
@@ -817,10 +828,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -833,8 +844,7 @@
   <span class="md-ellipsis">
     
   
-    ShapeType
-  
+  ShapeType
 
     
   </span>
@@ -845,10 +855,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -861,8 +871,7 @@
   <span class="md-ellipsis">
     
   
-    parseRdf
-  
+  parseRdf
 
     
   </span>
@@ -873,10 +882,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -889,8 +898,7 @@
   <span class="md-ellipsis">
     
   
-    createLdoDatasetFactory
-  
+  createLdoDatasetFactory
 
     
   </span>
@@ -901,10 +909,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -917,8 +925,7 @@
   <span class="md-ellipsis">
     
   
-    LdoDatasetFactory
-  
+  LdoDatasetFactory
 
     
   </span>
@@ -929,10 +936,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -945,8 +952,7 @@
   <span class="md-ellipsis">
     
   
-    createLdoDataset
-  
+  createLdoDataset
 
     
   </span>
@@ -957,10 +963,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -973,8 +979,7 @@
   <span class="md-ellipsis">
     
   
-    LdoDataset
-  
+  LdoDataset
 
     
   </span>
@@ -985,10 +990,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -997,7 +1002,9 @@
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
       
       
         
@@ -1010,8 +1017,7 @@
   <span class="md-ellipsis">
     
   
-    LdoBuilder
-  
+  LdoBuilder
 
     
   </span>
@@ -1021,15 +1027,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="./" class="md-nav__link md-nav__link--active">
+      <a href="././" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    LdoBuilder
-  
+  LdoBuilder
 
     
   </span>
@@ -1040,7 +1045,8 @@
       
         
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -1049,16 +1055,16 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
   <a href="#usage" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -1067,9 +1073,9 @@
         <li class="md-nav__item">
   <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Definition
-      
+      </span>
     </span>
   </a>
   
@@ -1079,9 +1085,9 @@
           <li class="md-nav__item">
   <a href="#constructor" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        constructor
-      
+      <span class="md-typeset">
+        <code>constructor</code>
+      </span>
     </span>
   </a>
   
@@ -1091,9 +1097,9 @@
           <li class="md-nav__item">
   <a href="#parameters" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -1107,9 +1113,9 @@
           <li class="md-nav__item">
   <a href="#fromsubject" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        fromSubject
-      
+      <span class="md-typeset">
+        <code>fromSubject</code>
+      </span>
     </span>
   </a>
   
@@ -1119,9 +1125,9 @@
           <li class="md-nav__item">
   <a href="#properties" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Properties
-      
+      </span>
     </span>
   </a>
   
@@ -1130,9 +1136,9 @@
           <li class="md-nav__item">
   <a href="#usage_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -1146,9 +1152,9 @@
           <li class="md-nav__item">
   <a href="#matchsubject" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        matchSubject
-      
+      <span class="md-typeset">
+        <code>matchSubject</code>
+      </span>
     </span>
   </a>
   
@@ -1158,9 +1164,9 @@
           <li class="md-nav__item">
   <a href="#parameters_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -1169,9 +1175,9 @@
           <li class="md-nav__item">
   <a href="#usage_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -1185,9 +1191,9 @@
           <li class="md-nav__item">
   <a href="#matchobject" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        matchObject
-      
+      <span class="md-typeset">
+        <code>matchObject</code>
+      </span>
     </span>
   </a>
   
@@ -1197,9 +1203,9 @@
           <li class="md-nav__item">
   <a href="#parameters_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -1208,9 +1214,9 @@
           <li class="md-nav__item">
   <a href="#usage_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -1224,9 +1230,9 @@
           <li class="md-nav__item">
   <a href="#fromjson" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        fromJson
-      
+      <span class="md-typeset">
+        <code>fromJson</code>
+      </span>
     </span>
   </a>
   
@@ -1236,9 +1242,9 @@
           <li class="md-nav__item">
   <a href="#parameters_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -1247,9 +1253,9 @@
           <li class="md-nav__item">
   <a href="#usage_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -1263,9 +1269,9 @@
           <li class="md-nav__item">
   <a href="#write" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        write
-      
+      <span class="md-typeset">
+        <code>write</code>
+      </span>
     </span>
   </a>
   
@@ -1275,9 +1281,9 @@
           <li class="md-nav__item">
   <a href="#parameters_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -1286,9 +1292,9 @@
           <li class="md-nav__item">
   <a href="#usage_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -1302,9 +1308,9 @@
           <li class="md-nav__item">
   <a href="#setlanguagepreferences" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        setLanguagePreferences
-      
+      <span class="md-typeset">
+        <code>setLanguagePreferences</code>
+      </span>
     </span>
   </a>
   
@@ -1314,9 +1320,9 @@
           <li class="md-nav__item">
   <a href="#parameters_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -1325,9 +1331,9 @@
           <li class="md-nav__item">
   <a href="#usage_6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -1350,10 +1356,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1366,8 +1372,7 @@
   <span class="md-ellipsis">
     
   
-    toTurtle
-  
+  toTurtle
 
     
   </span>
@@ -1378,10 +1383,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1394,8 +1399,7 @@
   <span class="md-ellipsis">
     
   
-    toNTriples
-  
+  toNTriples
 
     
   </span>
@@ -1406,10 +1410,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1422,8 +1426,7 @@
   <span class="md-ellipsis">
     
   
-    serialize
-  
+  serialize
 
     
   </span>
@@ -1434,10 +1437,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1450,8 +1453,7 @@
   <span class="md-ellipsis">
     
   
-    transactions
-  
+  transactions
 
     
   </span>
@@ -1462,10 +1464,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1478,8 +1480,7 @@
   <span class="md-ellipsis">
     
   
-    toSparqlUpdate
-  
+  toSparqlUpdate
 
     
   </span>
@@ -1490,10 +1491,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1506,8 +1507,7 @@
   <span class="md-ellipsis">
     
   
-    languageOf
-  
+  languageOf
 
     
   </span>
@@ -1518,10 +1518,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1534,8 +1534,7 @@
   <span class="md-ellipsis">
     
   
-    setLanguagePreferences
-  
+  setLanguagePreferences
 
     
   </span>
@@ -1546,10 +1545,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1562,8 +1561,7 @@
   <span class="md-ellipsis">
     
   
-    graphOf
-  
+  graphOf
 
     
   </span>
@@ -1574,10 +1572,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1590,8 +1588,7 @@
   <span class="md-ellipsis">
     
   
-    write
-  
+  write
 
     
   </span>
@@ -1602,10 +1599,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1618,8 +1615,7 @@
   <span class="md-ellipsis">
     
   
-    getDataset
-  
+  getDataset
 
     
   </span>
@@ -1630,18 +1626,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1724,8 +1721,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/connected
-  
+  @ldo/connected
 
     
   </span>
@@ -1741,21 +1737,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/connected
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/connected
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1768,8 +1764,7 @@
   <span class="md-ellipsis">
     
   
-    createConnectedLdoDataset
-  
+  createConnectedLdoDataset
 
     
   </span>
@@ -1780,10 +1775,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1796,8 +1791,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoDataset
-  
+  ConnectedLdoDataset
 
     
   </span>
@@ -1808,10 +1802,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1824,8 +1818,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoTransactionDataset
-  
+  ConnectedLdoTransactionDataset
 
     
   </span>
@@ -1836,10 +1829,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1852,8 +1845,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoBuilder
-  
+  ConnectedLdoBuilder
 
     
   </span>
@@ -1864,10 +1856,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1880,8 +1872,7 @@
   <span class="md-ellipsis">
     
   
-    IConnectedLdoDataset
-  
+  IConnectedLdoDataset
 
     
   </span>
@@ -1892,10 +1883,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1908,8 +1899,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedPlugin
-  
+  ConnectedPlugin
 
     
   </span>
@@ -1920,10 +1910,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1936,8 +1926,7 @@
   <span class="md-ellipsis">
     
   
-    Resource
-  
+  Resource
 
     
   </span>
@@ -1948,10 +1937,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1964,8 +1953,7 @@
   <span class="md-ellipsis">
     
   
-    changeData
-  
+  changeData
 
     
   </span>
@@ -1976,10 +1964,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1992,8 +1980,7 @@
   <span class="md-ellipsis">
     
   
-    commitData
-  
+  commitData
 
     
   </span>
@@ -2004,10 +1991,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2020,8 +2007,7 @@
   <span class="md-ellipsis">
     
   
-    SuccessResult
-  
+  SuccessResult
 
     
   </span>
@@ -2032,10 +2018,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2048,8 +2034,7 @@
   <span class="md-ellipsis">
     
   
-    AbsentReadSuccess
-  
+  AbsentReadSuccess
 
     
   </span>
@@ -2060,10 +2045,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2076,8 +2061,7 @@
   <span class="md-ellipsis">
     
   
-    AggregateSuccess
-  
+  AggregateSuccess
 
     
   </span>
@@ -2088,10 +2072,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2104,8 +2088,7 @@
   <span class="md-ellipsis">
     
   
-    IgnoredInvalidUpdateSuccess
-  
+  IgnoredInvalidUpdateSuccess
 
     
   </span>
@@ -2116,10 +2099,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2132,8 +2115,7 @@
   <span class="md-ellipsis">
     
   
-    ReadSuccess
-  
+  ReadSuccess
 
     
   </span>
@@ -2144,10 +2126,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2160,8 +2142,7 @@
   <span class="md-ellipsis">
     
   
-    ResourceSuccess
-  
+  ResourceSuccess
 
     
   </span>
@@ -2172,10 +2153,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2188,8 +2169,7 @@
   <span class="md-ellipsis">
     
   
-    Unfetched
-  
+  Unfetched
 
     
   </span>
@@ -2200,10 +2180,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2216,8 +2196,7 @@
   <span class="md-ellipsis">
     
   
-    UpdateDefaultGraphSuccess
-  
+  UpdateDefaultGraphSuccess
 
     
   </span>
@@ -2228,10 +2207,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2244,8 +2223,7 @@
   <span class="md-ellipsis">
     
   
-    UpdateSuccess
-  
+  UpdateSuccess
 
     
   </span>
@@ -2256,10 +2234,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2272,8 +2250,7 @@
   <span class="md-ellipsis">
     
   
-    ErrorResult
-  
+  ErrorResult
 
     
   </span>
@@ -2284,10 +2261,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2300,8 +2277,7 @@
   <span class="md-ellipsis">
     
   
-    AggregateError
-  
+  AggregateError
 
     
   </span>
@@ -2312,10 +2288,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2328,8 +2304,7 @@
   <span class="md-ellipsis">
     
   
-    DisconnectedAttemptingReconnectError
-  
+  DisconnectedAttemptingReconnectError
 
     
   </span>
@@ -2340,10 +2315,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2356,8 +2331,7 @@
   <span class="md-ellipsis">
     
   
-    InvalidUriError
-  
+  InvalidUriError
 
     
   </span>
@@ -2368,10 +2342,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2384,8 +2358,7 @@
   <span class="md-ellipsis">
     
   
-    ResourceError
-  
+  ResourceError
 
     
   </span>
@@ -2396,10 +2369,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2412,8 +2385,7 @@
   <span class="md-ellipsis">
     
   
-    UnexpectedResourceError
-  
+  UnexpectedResourceError
 
     
   </span>
@@ -2424,10 +2396,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2440,8 +2412,7 @@
   <span class="md-ellipsis">
     
   
-    UnsupportedNotificationError
-  
+  UnsupportedNotificationError
 
     
   </span>
@@ -2452,18 +2423,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2508,8 +2480,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/connected-solid
-  
+  @ldo/connected-solid
 
     
   </span>
@@ -2525,21 +2496,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/connected-solid
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_5">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/connected-solid
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2552,8 +2523,7 @@
   <span class="md-ellipsis">
     
   
-    createSolidLdoDataset
-  
+  createSolidLdoDataset
 
     
   </span>
@@ -2564,10 +2534,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2580,8 +2550,7 @@
   <span class="md-ellipsis">
     
   
-    SolidResource
-  
+  SolidResource
 
     
   </span>
@@ -2592,10 +2561,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2608,8 +2577,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLeafUri
-  
+  SolidLeafUri
 
     
   </span>
@@ -2620,10 +2588,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2636,8 +2604,7 @@
   <span class="md-ellipsis">
     
   
-    SolidContainerUri
-  
+  SolidContainerUri
 
     
   </span>
@@ -2648,10 +2615,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2664,8 +2631,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLeaf
-  
+  SolidLeaf
 
     
   </span>
@@ -2676,10 +2642,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2692,8 +2658,7 @@
   <span class="md-ellipsis">
     
   
-    SolidContainer
-  
+  SolidContainer
 
     
   </span>
@@ -2704,18 +2669,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2778,8 +2744,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/solid-react
-  
+  @ldo/solid-react
 
     
   </span>
@@ -2795,21 +2760,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/solid-react
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_6">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/solid-react
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2822,8 +2787,7 @@
   <span class="md-ellipsis">
     
   
-    BrowserSolidLdoProvider
-  
+  BrowserSolidLdoProvider
 
     
   </span>
@@ -2834,10 +2798,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2850,8 +2814,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLdoProvider
-  
+  SolidLdoProvider
 
     
   </span>
@@ -2862,10 +2825,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2878,8 +2841,7 @@
   <span class="md-ellipsis">
     
   
-    useLdo
-  
+  useLdo
 
     
   </span>
@@ -2890,10 +2852,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2906,8 +2868,7 @@
   <span class="md-ellipsis">
     
   
-    useResource
-  
+  useResource
 
     
   </span>
@@ -2918,10 +2879,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2934,8 +2895,7 @@
   <span class="md-ellipsis">
     
   
-    useRootContainer
-  
+  useRootContainer
 
     
   </span>
@@ -2946,10 +2906,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2962,8 +2922,7 @@
   <span class="md-ellipsis">
     
   
-    useSolidAuth
-  
+  useSolidAuth
 
     
   </span>
@@ -2974,10 +2933,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2990,8 +2949,7 @@
   <span class="md-ellipsis">
     
   
-    useSubject
-  
+  useSubject
 
     
   </span>
@@ -3002,10 +2960,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3018,8 +2976,7 @@
   <span class="md-ellipsis">
     
   
-    useMatchSubject
-  
+  useMatchSubject
 
     
   </span>
@@ -3030,10 +2987,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3046,8 +3003,7 @@
   <span class="md-ellipsis">
     
   
-    useMatchObject
-  
+  useMatchObject
 
     
   </span>
@@ -3058,10 +3014,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3074,8 +3030,7 @@
   <span class="md-ellipsis">
     
   
-    useSubscribeToResource
-  
+  useSubscribeToResource
 
     
   </span>
@@ -3086,10 +3041,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3102,8 +3057,7 @@
   <span class="md-ellipsis">
     
   
-    useLinkQuery
-  
+  useLinkQuery
 
     
   </span>
@@ -3114,10 +3068,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3130,8 +3084,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeDataset
-  
+  useChangeDataset
 
     
   </span>
@@ -3142,10 +3095,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3158,8 +3111,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeSubject
-  
+  useChangeSubject
 
     
   </span>
@@ -3170,10 +3122,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3186,8 +3138,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeMatchSubject
-  
+  useChangeMatchSubject
 
     
   </span>
@@ -3198,10 +3149,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3214,8 +3165,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeMatchObject
-  
+  useChangeMatchObject
 
     
   </span>
@@ -3226,18 +3176,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -3282,8 +3234,7 @@
   <span class="md-ellipsis">
     
   
-    Blog
-  
+  Blog
 
     
   </span>
@@ -3299,21 +3250,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Blog
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Blog
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -3343,8 +3294,7 @@
   <span class="md-ellipsis">
     
   
-    Archive
-  
+  Archive
 
     
   </span>
@@ -3354,23 +3304,21 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Archive
-  
+  Archive
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -3381,8 +3329,7 @@
   <span class="md-ellipsis">
     
   
-    2025
-  
+  2025
 
     
   </span>
@@ -3393,18 +3340,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -3420,10 +3369,12 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -3432,16 +3383,16 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
   <a href="#usage" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -3450,9 +3401,9 @@
         <li class="md-nav__item">
   <a href="#definition" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Definition
-      
+      </span>
     </span>
   </a>
   
@@ -3462,9 +3413,9 @@
           <li class="md-nav__item">
   <a href="#constructor" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        constructor
-      
+      <span class="md-typeset">
+        <code>constructor</code>
+      </span>
     </span>
   </a>
   
@@ -3474,9 +3425,9 @@
           <li class="md-nav__item">
   <a href="#parameters" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3490,9 +3441,9 @@
           <li class="md-nav__item">
   <a href="#fromsubject" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        fromSubject
-      
+      <span class="md-typeset">
+        <code>fromSubject</code>
+      </span>
     </span>
   </a>
   
@@ -3502,9 +3453,9 @@
           <li class="md-nav__item">
   <a href="#properties" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Properties
-      
+      </span>
     </span>
   </a>
   
@@ -3513,9 +3464,9 @@
           <li class="md-nav__item">
   <a href="#usage_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -3529,9 +3480,9 @@
           <li class="md-nav__item">
   <a href="#matchsubject" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        matchSubject
-      
+      <span class="md-typeset">
+        <code>matchSubject</code>
+      </span>
     </span>
   </a>
   
@@ -3541,9 +3492,9 @@
           <li class="md-nav__item">
   <a href="#parameters_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3552,9 +3503,9 @@
           <li class="md-nav__item">
   <a href="#usage_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -3568,9 +3519,9 @@
           <li class="md-nav__item">
   <a href="#matchobject" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        matchObject
-      
+      <span class="md-typeset">
+        <code>matchObject</code>
+      </span>
     </span>
   </a>
   
@@ -3580,9 +3531,9 @@
           <li class="md-nav__item">
   <a href="#parameters_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3591,9 +3542,9 @@
           <li class="md-nav__item">
   <a href="#usage_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -3607,9 +3558,9 @@
           <li class="md-nav__item">
   <a href="#fromjson" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        fromJson
-      
+      <span class="md-typeset">
+        <code>fromJson</code>
+      </span>
     </span>
   </a>
   
@@ -3619,9 +3570,9 @@
           <li class="md-nav__item">
   <a href="#parameters_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3630,9 +3581,9 @@
           <li class="md-nav__item">
   <a href="#usage_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -3646,9 +3597,9 @@
           <li class="md-nav__item">
   <a href="#write" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        write
-      
+      <span class="md-typeset">
+        <code>write</code>
+      </span>
     </span>
   </a>
   
@@ -3658,9 +3609,9 @@
           <li class="md-nav__item">
   <a href="#parameters_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3669,9 +3620,9 @@
           <li class="md-nav__item">
   <a href="#usage_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -3685,9 +3636,9 @@
           <li class="md-nav__item">
   <a href="#setlanguagepreferences" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        setLanguagePreferences
-      
+      <span class="md-typeset">
+        <code>setLanguagePreferences</code>
+      </span>
     </span>
   </a>
   
@@ -3697,9 +3648,9 @@
           <li class="md-nav__item">
   <a href="#parameters_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3708,9 +3659,9 @@
           <li class="md-nav__item">
   <a href="#usage_6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Usage
-      
+      </span>
     </span>
   </a>
   
@@ -3738,9 +3689,9 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
-
 
   
   
@@ -3750,17 +3701,17 @@
 <p>An LdoBuilder contains utility methods for building a Linked Data Object for a certain type.</p>
 <p>It is not recommended to instantiate an LdoDataset. Instead use the <a href="../createLdoDataset/"><code>createLdoDataset</code></a> function.</p>
 <h2 id="usage">Usage</h2>
-<div class="language-typescript highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">LdoDataset</span><span class="p">,</span><span class="w"> </span><span class="nx">createLdoDatasetFactory</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;@ldo/ldo&quot;</span><span class="p">;</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">FoafProfileShapeType</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;./_ldo/foafProfile.shapeTypes&quot;</span><span class="p">;</span>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">LdoDataset</span><span class="p">,</span><span class="w"> </span><span class="nx">createLdoDatasetFactory</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"@ldo/ldo"</span><span class="p">;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">FoafProfileShapeType</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"./_ldo/foafProfile.shapeTypes"</span><span class="p">;</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="kd">const</span><span class="w"> </span><span class="nx">ldoDataset</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">createLdoDataset</span><span class="p">();</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="kd">const</span><span class="w"> </span><span class="nx">ldoBuilder</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ldoDataset</span><span class="p">.</span><span class="nx">usingType</span><span class="p">(</span><span class="nx">FoafProfileShapeType</span><span class="p">);</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="kd">const</span><span class="w"> </span><span class="nx">profile</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ldoBuilder</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">  </span><span class="p">.</span><span class="nx">write</span><span class="p">(</span><span class="s2">&quot;https://example.com/someGraph&quot;</span><span class="p">)</span>
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="p">(</span><span class="s2">&quot;https://example.com/profile#me&quot;</span><span class="p">);</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">  </span><span class="p">.</span><span class="nx">write</span><span class="p">(</span><span class="s2">"https://example.com/someGraph"</span><span class="p">)</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="p">(</span><span class="s2">"https://example.com/profile#me"</span><span class="p">);</span>
 </span></code></pre></div>
 <h2 id="definition">Definition</h2>
-<div class="language-typescript highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">class</span><span class="w"> </span><span class="nx">LdoBuilder</span><span class="o">&lt;</span><span class="nx">Type</span><span class="w"> </span><span class="k">extends</span><span class="w"> </span><span class="nx">LdoBase</span><span class="o">&gt;</span><span class="w"> </span>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">class</span><span class="w"> </span><span class="nx">LdoBuilder</span><span class="o">&lt;</span><span class="nx">Type</span><span class="w"> </span><span class="k">extends</span><span class="w"> </span><span class="nx">LdoBase</span><span class="o">&gt;</span>
 </span></code></pre></div>
 <hr />
 <h3 id="constructor"><code>constructor</code></h3>
@@ -3771,8 +3722,8 @@
 </span></code></pre></div>
 <h4 id="parameters">Parameters</h4>
 <ul>
-<li><code>jsonldDatasetProxyBuilder</code>: A <a href="../jsonld-dataset-proxy/JsonldDatasetProxyBuilder.md">JsonldDatasetProxyBuilder</a></li>
-<li><code>shapeType</code>: The <a href="../ShapeType/">ShapeType</a> for this builder</li>
+<li><code>jsonldDatasetProxyBuilder</code>: A <code>JsonldDatasetProxyBuilder</code></li>
+<li><code>shapeType</code>: The <a href=".././ShapeType/">ShapeType</a> for this builder</li>
 </ul>
 <hr />
 <h3 id="fromsubject"><code>fromSubject</code></h3>
@@ -3786,7 +3737,7 @@
 <h4 id="usage_1">Usage</h4>
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">profile</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ldoDataset</span>
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">usingType</span><span class="p">(</span><span class="nx">FoafProfileShapeType</span><span class="p">)</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">);</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">);</span>
 </span></code></pre></div>
 <hr />
 <h3 id="matchsubject"><code>matchSubject</code></h3>
@@ -3807,8 +3758,8 @@
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">profiles</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ldoDataset</span>
 </span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">usingType</span><span class="p">(</span><span class="nx">FoafProfileShapeType</span><span class="p">)</span>
 </span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">  </span><span class="p">.</span><span class="nx">matchSubject</span><span class="p">(</span>
-</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">    </span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://www.w3.org/1999/02/22-rdf-syntax-ns#type&quot;</span><span class="p">),</span>
-</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">    </span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://xmlns.com/foaf/0.1/Person&quot;</span><span class="p">)</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">    </span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://www.w3.org/1999/02/22-rdf-syntax-ns#type"</span><span class="p">),</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">    </span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://xmlns.com/foaf/0.1/Person"</span><span class="p">),</span>
 </span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="w">  </span><span class="p">);</span>
 </span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="nx">profiles</span><span class="p">.</span><span class="nx">forEach</span><span class="p">((</span><span class="nx">person</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">person</span><span class="p">.</span><span class="nx">fn</span><span class="p">);</span>
@@ -3833,8 +3784,8 @@
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">friendsOfPerson1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ldoDataset</span>
 </span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">usingType</span><span class="p">(</span><span class="nx">FoafProfileShapeType</span><span class="p">)</span>
 </span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">  </span><span class="p">.</span><span class="nx">matchSubject</span><span class="p">(</span>
-</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">    </span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">),</span>
-</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">    </span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://xmlns.com/foaf/0.1/knows&quot;</span><span class="p">)</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">    </span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">),</span>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">    </span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://xmlns.com/foaf/0.1/knows"</span><span class="p">),</span>
 </span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">  </span><span class="p">);</span>
 </span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="nx">friendsOfPerson1</span><span class="p">.</span><span class="nx">forEach</span><span class="p">((</span><span class="nx">person</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">person</span><span class="p">.</span><span class="nx">fn</span><span class="p">);</span>
@@ -3850,12 +3801,10 @@
 <li><code>inputData</code>: Initial data matching the type</li>
 </ul>
 <h4 id="usage_4">Usage</h4>
-<div class="language-typescript highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ldoDataset</span>
-</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">usingType</span><span class="p">(</span><span class="nx">FoafProfileShapeType</span><span class="p">)</span>
-</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromJson</span><span class="p">({</span>
-</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="w">    </span><span class="s2">&quot;@id&quot;</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;http://example.com/Person2&quot;</span><span class="p">,</span>
-</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="w">    </span><span class="nx">fn</span><span class="o">:</span><span class="w"> </span><span class="kt">set</span><span class="p">(</span><span class="s2">&quot;Jane Doe&quot;</span><span class="p">),</span>
-</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="w">  </span><span class="p">});</span>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ldoDataset</span><span class="p">.</span><span class="nx">usingType</span><span class="p">(</span><span class="nx">FoafProfileShapeType</span><span class="p">).</span><span class="nx">fromJson</span><span class="p">({</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">  </span><span class="s2">"@id"</span><span class="o">:</span><span class="w"> </span><span class="s2">"http://example.com/Person2"</span><span class="p">,</span>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">  </span><span class="nx">fn</span><span class="o">:</span><span class="w"> </span><span class="kt">set</span><span class="p">(</span><span class="s2">"Jane Doe"</span><span class="p">),</span>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="p">});</span>
 </span></code></pre></div>
 <hr />
 <h3 id="write"><code>write</code></h3>
@@ -3868,13 +3817,14 @@
 <li><code>...graphs</code>: any number of Graph Nodes or string URIs that all add operations will be put in.</li>
 </ul>
 <h4 id="usage_5">Usage</h4>
-<div class="language-typescript highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ldoDataset</span><span class="p">.</span><span class="nx">usingType</span><span class="p">(</span><span class="nx">FoafShapeType</span><span class="p">)</span>
-</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/ExampleGraph&quot;</span><span class="p">))</span>
-</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">));</span>
-</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">push</span><span class="p">(</span><span class="s2">&quot;Jack&quot;</span><span class="p">);</span>
-</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">dataset</span><span class="p">.</span><span class="nx">toString</span><span class="p">());</span>
-</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="c1">// Logs:</span>
-</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Jack&quot; &lt;http://example.com/ExampleGraph&gt; .</span>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ldoDataset</span>
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">usingType</span><span class="p">(</span><span class="nx">FoafShapeType</span><span class="p">)</span>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="w">  </span><span class="p">.</span><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/ExampleGraph"</span><span class="p">))</span>
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">));</span>
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">push</span><span class="p">(</span><span class="s2">"Jack"</span><span class="p">);</span>
+</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">dataset</span><span class="p">.</span><span class="nx">toString</span><span class="p">());</span>
+</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a><span class="c1">// Logs:</span>
+</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "Jack" &lt;http://example.com/ExampleGraph&gt; .</span>
 </span></code></pre></div>
 <hr />
 <h3 id="setlanguagepreferences"><code>setLanguagePreferences</code></h3>
@@ -3886,12 +3836,14 @@
 <h4 id="usage_6">Usage</h4>
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="c1">// Read Spansih first, then Korean, then language strings with no language</span>
 </span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="c1">// New writes are in Spanish</span>
-</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="p">[</span><span class="s2">&quot;es&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;ko&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;@none&quot;</span><span class="p">]</span>
-</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>
-</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="c1">// Read any language other than french, then french</span>
-</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="c1">// New writes are in French</span>
-</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="p">[</span><span class="s2">&quot;@other&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;fr&quot;</span><span class="p">]</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="p">[</span><span class="s2">"es"</span><span class="p">,</span><span class="w"> </span><span class="s2">"ko"</span><span class="p">,</span><span class="w"> </span><span class="s2">"@none"</span><span class="p">][</span>
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="w">  </span><span class="c1">// Read any language other than french, then french</span>
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="w">  </span><span class="c1">// New writes are in French</span>
+</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="w">  </span><span class="p">(</span><span class="s2">"@other"</span><span class="p">,</span><span class="w"> </span><span class="s2">"fr"</span><span class="p">)</span>
+</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="p">];</span>
 </span></code></pre></div>
+
+
 
 
 
@@ -3975,8 +3927,8 @@
   </div>
   
     Documentation made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
     </a>
   
 </div>
@@ -3986,7 +3938,7 @@
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -3994,10 +3946,15 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.instant", "navigation.tracking", "navigation.sections", "navigation.indexes", "navigation.footer", "toc.follow", "search.suggest", "search.highlight"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"current": "1.0.0-alpha.X", "provider": "mike"}}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["navigation.instant","navigation.tracking","navigation.sections","navigation.indexes","navigation.footer","toc.follow","search.suggest","search.highlight"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"current":"1.0.0-alpha.X","provider":"mike"}}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.6e080b7b.min.js"></script>
+      
       
     
   </body>

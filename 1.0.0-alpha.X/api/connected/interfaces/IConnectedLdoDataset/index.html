@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -11,6 +13,8 @@
         <link rel="canonical" href="https://ldo.js.org/1.0.0-alpha.X/api/connected/interfaces/IConnectedLdoDataset/">
       
       
+      
+      
         <link rel="prev" href="../../classes/ConnectedLdoBuilder/">
       
       
@@ -21,7 +25,7 @@
       
       
       <link rel="icon" href="../../../../assets/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+      <meta name="generator" content="zensical-0.1.6">
     
     
       
@@ -29,10 +33,16 @@
       
     
     
-      <link rel="stylesheet" href="../../../../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      <link rel="stylesheet" href="../../../../assets/stylesheets/classic/main.616b03a6.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
       
       
 
@@ -46,12 +56,12 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
-    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -62,6 +72,8 @@
   
     
     
+      
+    
     
     
     
@@ -70,14 +82,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#interface-iconnectedldodatasetplugins" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -96,12 +105,13 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href="../../../.." title="Linked Data Objects (LDO)" class="md-header__button md-logo" aria-label="Linked Data Objects (LDO)" data-md-component="logo">
       
-  <img src="../../../../assets/Logo-40.png" alt="logo">
+  <img src="../../../../assets/Logo-40.png" alt="Linked Data Objects (LDO)">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -121,23 +131,49 @@
     </div>
     
       
+        <form class="md-header__option" data-md-component="palette">
+  
     
     
     
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
     
     
-      <div class="md-header__source">
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
         <a href="https://github.com/o-development/ldo" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
   </div>
 </a>
-      </div>
-    
+      
+    </div>
   </nav>
   
 </header>
@@ -165,7 +201,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href="../../../.." title="Linked Data Objects (LDO)" class="md-nav__button md-logo" aria-label="Linked Data Objects (LDO)" data-md-component="logo">
       
-  <img src="../../../../assets/Logo-40.png" alt="logo">
+  <img src="../../../../assets/Logo-40.png" alt="Linked Data Objects (LDO)">
 
     </a>
     Linked Data Objects (LDO)
@@ -175,7 +211,7 @@
       <a href="https://github.com/o-development/ldo" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -232,8 +268,7 @@
   <span class="md-ellipsis">
     
   
-    Guides
-  
+  Guides
 
     
   </span>
@@ -249,21 +284,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_1">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Guides
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_1">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Guides
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -276,8 +311,7 @@
   <span class="md-ellipsis">
     
   
-    For Raw Rdf
-  
+  For Raw Rdf
 
     
   </span>
@@ -288,10 +322,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -304,8 +338,7 @@
   <span class="md-ellipsis">
     
   
-    For Solid
-  
+  For Solid
 
     
   </span>
@@ -316,10 +349,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -332,8 +365,7 @@
   <span class="md-ellipsis">
     
   
-    For NextGraph
-  
+  For NextGraph
 
     
   </span>
@@ -344,10 +376,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -360,8 +392,7 @@
   <span class="md-ellipsis">
     
   
-    For Solid+React
-  
+  For Solid+React
 
     
   </span>
@@ -372,10 +403,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -408,8 +439,7 @@
   <span class="md-ellipsis">
     
   
-    Advanced Data Manipulation
-  
+  Advanced Data Manipulation
 
     
   </span>
@@ -420,29 +450,16 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_1_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Advanced Data Manipulation
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-          </ul>
-        </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -497,8 +514,7 @@
   <span class="md-ellipsis">
     
   
-    API
-  
+  API
 
     
   </span>
@@ -514,21 +530,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    API
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  API
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -567,8 +583,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/cli
-  
+  @ldo/cli
 
     
   </span>
@@ -584,21 +599,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/cli
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/cli
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -611,8 +626,7 @@
   <span class="md-ellipsis">
     
   
-    init
-  
+  init
 
     
   </span>
@@ -623,10 +637,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -639,8 +653,7 @@
   <span class="md-ellipsis">
     
   
-    build
-  
+  build
 
     
   </span>
@@ -651,10 +664,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -667,8 +680,7 @@
   <span class="md-ellipsis">
     
   
-    create
-  
+  create
 
     
   </span>
@@ -679,18 +691,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -759,8 +772,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/ldo
-  
+  @ldo/ldo
 
     
   </span>
@@ -776,21 +788,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/ldo
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/ldo
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -803,8 +815,7 @@
   <span class="md-ellipsis">
     
   
-    LdoBase
-  
+  LdoBase
 
     
   </span>
@@ -815,10 +826,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -831,8 +842,7 @@
   <span class="md-ellipsis">
     
   
-    ShapeType
-  
+  ShapeType
 
     
   </span>
@@ -843,10 +853,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -859,8 +869,7 @@
   <span class="md-ellipsis">
     
   
-    parseRdf
-  
+  parseRdf
 
     
   </span>
@@ -871,10 +880,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -887,8 +896,7 @@
   <span class="md-ellipsis">
     
   
-    createLdoDatasetFactory
-  
+  createLdoDatasetFactory
 
     
   </span>
@@ -899,10 +907,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -915,8 +923,7 @@
   <span class="md-ellipsis">
     
   
-    LdoDatasetFactory
-  
+  LdoDatasetFactory
 
     
   </span>
@@ -927,10 +934,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -943,8 +950,7 @@
   <span class="md-ellipsis">
     
   
-    createLdoDataset
-  
+  createLdoDataset
 
     
   </span>
@@ -955,10 +961,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -971,8 +977,7 @@
   <span class="md-ellipsis">
     
   
-    LdoDataset
-  
+  LdoDataset
 
     
   </span>
@@ -983,10 +988,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -999,8 +1004,7 @@
   <span class="md-ellipsis">
     
   
-    LdoBuilder
-  
+  LdoBuilder
 
     
   </span>
@@ -1011,10 +1015,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1027,8 +1031,7 @@
   <span class="md-ellipsis">
     
   
-    toTurtle
-  
+  toTurtle
 
     
   </span>
@@ -1039,10 +1042,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1055,8 +1058,7 @@
   <span class="md-ellipsis">
     
   
-    toNTriples
-  
+  toNTriples
 
     
   </span>
@@ -1067,10 +1069,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1083,8 +1085,7 @@
   <span class="md-ellipsis">
     
   
-    serialize
-  
+  serialize
 
     
   </span>
@@ -1095,10 +1096,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1111,8 +1112,7 @@
   <span class="md-ellipsis">
     
   
-    transactions
-  
+  transactions
 
     
   </span>
@@ -1123,10 +1123,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1139,8 +1139,7 @@
   <span class="md-ellipsis">
     
   
-    toSparqlUpdate
-  
+  toSparqlUpdate
 
     
   </span>
@@ -1151,10 +1150,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1167,8 +1166,7 @@
   <span class="md-ellipsis">
     
   
-    languageOf
-  
+  languageOf
 
     
   </span>
@@ -1179,10 +1177,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1195,8 +1193,7 @@
   <span class="md-ellipsis">
     
   
-    setLanguagePreferences
-  
+  setLanguagePreferences
 
     
   </span>
@@ -1207,10 +1204,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1223,8 +1220,7 @@
   <span class="md-ellipsis">
     
   
-    graphOf
-  
+  graphOf
 
     
   </span>
@@ -1235,10 +1231,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1251,8 +1247,7 @@
   <span class="md-ellipsis">
     
   
-    write
-  
+  write
 
     
   </span>
@@ -1263,10 +1258,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1279,8 +1274,7 @@
   <span class="md-ellipsis">
     
   
-    getDataset
-  
+  getDataset
 
     
   </span>
@@ -1291,18 +1285,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -1387,8 +1382,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/connected
-  
+  @ldo/connected
 
     
   </span>
@@ -1404,21 +1398,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/connected
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_2_4">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/connected
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1431,8 +1425,7 @@
   <span class="md-ellipsis">
     
   
-    createConnectedLdoDataset
-  
+  createConnectedLdoDataset
 
     
   </span>
@@ -1443,10 +1436,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1459,8 +1452,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoDataset
-  
+  ConnectedLdoDataset
 
     
   </span>
@@ -1471,10 +1463,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1487,8 +1479,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoTransactionDataset
-  
+  ConnectedLdoTransactionDataset
 
     
   </span>
@@ -1499,10 +1490,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1515,8 +1506,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoBuilder
-  
+  ConnectedLdoBuilder
 
     
   </span>
@@ -1527,10 +1517,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -1539,7 +1529,9 @@
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
       
       
         
@@ -1552,8 +1544,7 @@
   <span class="md-ellipsis">
     
   
-    IConnectedLdoDataset
-  
+  IConnectedLdoDataset
 
     
   </span>
@@ -1563,15 +1554,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="./" class="md-nav__link md-nav__link--active">
+      <a href="././" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    IConnectedLdoDataset
-  
+  IConnectedLdoDataset
 
     
   </span>
@@ -1582,7 +1572,8 @@
       
         
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -1591,16 +1582,16 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
   <a href="#type-parameters" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -1609,9 +1600,9 @@
         <li class="md-nav__item">
   <a href="#hierarchy" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Hierarchy
-      
+      </span>
     </span>
   </a>
   
@@ -1620,9 +1611,9 @@
         <li class="md-nav__item">
   <a href="#implemented-by" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Implemented by
-      
+      </span>
     </span>
   </a>
   
@@ -1631,9 +1622,9 @@
         <li class="md-nav__item">
   <a href="#properties" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Properties
-      
+      </span>
     </span>
   </a>
   
@@ -1643,9 +1634,9 @@
           <li class="md-nav__item">
   <a href="#dataset" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         dataset
-      
+      </span>
     </span>
   </a>
   
@@ -1655,9 +1646,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -1666,9 +1657,9 @@
           <li class="md-nav__item">
   <a href="#defined-in" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -1682,9 +1673,9 @@
           <li class="md-nav__item">
   <a href="#datasetcorefactory" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         datasetCoreFactory
-      
+      </span>
     </span>
   </a>
   
@@ -1694,9 +1685,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -1705,9 +1696,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -1721,9 +1712,9 @@
           <li class="md-nav__item">
   <a href="#datasetfactory" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         datasetFactory
-      
+      </span>
     </span>
   </a>
   
@@ -1733,9 +1724,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -1744,9 +1735,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -1760,9 +1751,9 @@
           <li class="md-nav__item">
   <a href="#eventemitter" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         eventEmitter
-      
+      </span>
     </span>
   </a>
   
@@ -1772,9 +1763,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -1783,9 +1774,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -1799,9 +1790,9 @@
           <li class="md-nav__item">
   <a href="#transactiondatasetfactory" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         transactionDatasetFactory
-      
+      </span>
     </span>
   </a>
   
@@ -1811,9 +1802,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -1822,9 +1813,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -1843,9 +1834,9 @@
         <li class="md-nav__item">
   <a href="#accessors" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Accessors
-      
+      </span>
     </span>
   </a>
   
@@ -1855,9 +1846,9 @@
           <li class="md-nav__item">
   <a href="#size" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         size
-      
+      </span>
     </span>
   </a>
   
@@ -1867,9 +1858,9 @@
           <li class="md-nav__item">
   <a href="#returns" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -1878,9 +1869,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -1889,9 +1880,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -1910,9 +1901,9 @@
         <li class="md-nav__item">
   <a href="#methods" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Methods
-      
+      </span>
     </span>
   </a>
   
@@ -1922,9 +1913,9 @@
           <li class="md-nav__item">
   <a href="#iterator" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         [iterator]
-      
+      </span>
     </span>
   </a>
   
@@ -1934,9 +1925,9 @@
           <li class="md-nav__item">
   <a href="#returns_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -1945,9 +1936,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -1956,9 +1947,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -1972,9 +1963,9 @@
           <li class="md-nav__item">
   <a href="#add" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         add
-      
+      </span>
     </span>
   </a>
   
@@ -1984,9 +1975,9 @@
           <li class="md-nav__item">
   <a href="#parameters" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -1995,9 +1986,9 @@
           <li class="md-nav__item">
   <a href="#returns_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2006,9 +1997,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_7" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2017,9 +2008,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_7" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2033,9 +2024,9 @@
           <li class="md-nav__item">
   <a href="#addall" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         addAll
-      
+      </span>
     </span>
   </a>
   
@@ -2045,9 +2036,9 @@
           <li class="md-nav__item">
   <a href="#parameters_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2056,9 +2047,9 @@
           <li class="md-nav__item">
   <a href="#returns_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2067,9 +2058,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_8" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2078,9 +2069,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_8" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2094,9 +2085,9 @@
           <li class="md-nav__item">
   <a href="#addlistener" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         addListener
-      
+      </span>
     </span>
   </a>
   
@@ -2106,9 +2097,9 @@
           <li class="md-nav__item">
   <a href="#parameters_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2117,9 +2108,9 @@
           <li class="md-nav__item">
   <a href="#returns_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2128,9 +2119,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_9" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2139,9 +2130,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_9" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2155,9 +2146,9 @@
           <li class="md-nav__item">
   <a href="#bulk" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         bulk
-      
+      </span>
     </span>
   </a>
   
@@ -2167,9 +2158,9 @@
           <li class="md-nav__item">
   <a href="#parameters_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2178,9 +2169,9 @@
           <li class="md-nav__item">
   <a href="#returns_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2189,9 +2180,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_10" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2200,9 +2191,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_10" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2216,9 +2207,9 @@
           <li class="md-nav__item">
   <a href="#contains" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         contains
-      
+      </span>
     </span>
   </a>
   
@@ -2228,9 +2219,9 @@
           <li class="md-nav__item">
   <a href="#parameters_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2239,9 +2230,9 @@
           <li class="md-nav__item">
   <a href="#returns_6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2250,9 +2241,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_11" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2261,9 +2252,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_11" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2277,9 +2268,9 @@
           <li class="md-nav__item">
   <a href="#createresource" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         createResource
-      
+      </span>
     </span>
   </a>
   
@@ -2289,9 +2280,9 @@
           <li class="md-nav__item">
   <a href="#type-parameters_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2300,9 +2291,9 @@
           <li class="md-nav__item">
   <a href="#parameters_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2311,9 +2302,9 @@
           <li class="md-nav__item">
   <a href="#returns_7" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2322,9 +2313,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_12" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2338,9 +2329,9 @@
           <li class="md-nav__item">
   <a href="#delete" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         delete
-      
+      </span>
     </span>
   </a>
   
@@ -2350,9 +2341,9 @@
           <li class="md-nav__item">
   <a href="#parameters_6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2361,9 +2352,9 @@
           <li class="md-nav__item">
   <a href="#returns_8" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2372,9 +2363,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_12" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2383,9 +2374,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_13" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2399,9 +2390,9 @@
           <li class="md-nav__item">
   <a href="#deletematches" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         deleteMatches
-      
+      </span>
     </span>
   </a>
   
@@ -2411,9 +2402,9 @@
           <li class="md-nav__item">
   <a href="#parameters_7" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2422,9 +2413,9 @@
           <li class="md-nav__item">
   <a href="#returns_9" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2433,9 +2424,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_13" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2444,9 +2435,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_14" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2460,9 +2451,9 @@
           <li class="md-nav__item">
   <a href="#difference" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         difference
-      
+      </span>
     </span>
   </a>
   
@@ -2472,9 +2463,9 @@
           <li class="md-nav__item">
   <a href="#parameters_8" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2483,9 +2474,9 @@
           <li class="md-nav__item">
   <a href="#returns_10" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2494,9 +2485,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_14" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2505,9 +2496,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_15" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2521,9 +2512,9 @@
           <li class="md-nav__item">
   <a href="#emit" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         emit
-      
+      </span>
     </span>
   </a>
   
@@ -2533,9 +2524,9 @@
           <li class="md-nav__item">
   <a href="#parameters_9" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2544,9 +2535,9 @@
           <li class="md-nav__item">
   <a href="#returns_11" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2555,9 +2546,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_15" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2566,9 +2557,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_16" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2582,9 +2573,9 @@
           <li class="md-nav__item">
   <a href="#equals" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         equals
-      
+      </span>
     </span>
   </a>
   
@@ -2594,9 +2585,9 @@
           <li class="md-nav__item">
   <a href="#parameters_10" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2605,9 +2596,9 @@
           <li class="md-nav__item">
   <a href="#returns_12" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2616,9 +2607,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_16" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2627,9 +2618,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_17" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2643,9 +2634,9 @@
           <li class="md-nav__item">
   <a href="#eventnames" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         eventNames
-      
+      </span>
     </span>
   </a>
   
@@ -2655,9 +2646,9 @@
           <li class="md-nav__item">
   <a href="#returns_13" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2666,9 +2657,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_17" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2677,9 +2668,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_18" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2693,9 +2684,9 @@
           <li class="md-nav__item">
   <a href="#every" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         every
-      
+      </span>
     </span>
   </a>
   
@@ -2705,9 +2696,9 @@
           <li class="md-nav__item">
   <a href="#parameters_11" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2716,9 +2707,9 @@
           <li class="md-nav__item">
   <a href="#returns_14" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2727,9 +2718,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_18" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2738,9 +2729,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_19" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2754,9 +2745,9 @@
           <li class="md-nav__item">
   <a href="#filter" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         filter
-      
+      </span>
     </span>
   </a>
   
@@ -2766,9 +2757,9 @@
           <li class="md-nav__item">
   <a href="#parameters_12" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2777,9 +2768,9 @@
           <li class="md-nav__item">
   <a href="#returns_15" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2788,9 +2779,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_19" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2799,9 +2790,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_20" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2815,9 +2806,9 @@
           <li class="md-nav__item">
   <a href="#foreach" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         forEach
-      
+      </span>
     </span>
   </a>
   
@@ -2827,9 +2818,9 @@
           <li class="md-nav__item">
   <a href="#parameters_13" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2838,9 +2829,9 @@
           <li class="md-nav__item">
   <a href="#returns_16" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2849,9 +2840,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_20" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -2860,9 +2851,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_21" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2876,9 +2867,9 @@
           <li class="md-nav__item">
   <a href="#forgetallresources" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         forgetAllResources
-      
+      </span>
     </span>
   </a>
   
@@ -2888,9 +2879,9 @@
           <li class="md-nav__item">
   <a href="#returns_17" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2899,9 +2890,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_22" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2915,9 +2906,9 @@
           <li class="md-nav__item">
   <a href="#forgetresource" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         forgetResource
-      
+      </span>
     </span>
   </a>
   
@@ -2927,9 +2918,9 @@
           <li class="md-nav__item">
   <a href="#parameters_14" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -2938,9 +2929,9 @@
           <li class="md-nav__item">
   <a href="#returns_18" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2949,9 +2940,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_23" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -2965,9 +2956,9 @@
           <li class="md-nav__item">
   <a href="#getfetchedresources" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         getFetchedResources
-      
+      </span>
     </span>
   </a>
   
@@ -2977,9 +2968,9 @@
           <li class="md-nav__item">
   <a href="#returns_19" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -2988,9 +2979,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_24" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3004,9 +2995,9 @@
           <li class="md-nav__item">
   <a href="#getmaxlisteners" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         getMaxListeners
-      
+      </span>
     </span>
   </a>
   
@@ -3016,9 +3007,9 @@
           <li class="md-nav__item">
   <a href="#returns_20" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3027,9 +3018,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_21" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3038,9 +3029,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_25" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3054,9 +3045,9 @@
           <li class="md-nav__item">
   <a href="#getresource" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         getResource
-      
+      </span>
     </span>
   </a>
   
@@ -3066,9 +3057,9 @@
           <li class="md-nav__item">
   <a href="#type-parameters_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3077,9 +3068,9 @@
           <li class="md-nav__item">
   <a href="#parameters_15" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3088,9 +3079,9 @@
           <li class="md-nav__item">
   <a href="#returns_21" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3099,9 +3090,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_26" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3115,9 +3106,9 @@
           <li class="md-nav__item">
   <a href="#getresources" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         getResources
-      
+      </span>
     </span>
   </a>
   
@@ -3127,9 +3118,9 @@
           <li class="md-nav__item">
   <a href="#returns_22" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3138,9 +3129,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_27" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3154,9 +3145,9 @@
           <li class="md-nav__item">
   <a href="#has" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         has
-      
+      </span>
     </span>
   </a>
   
@@ -3166,9 +3157,9 @@
           <li class="md-nav__item">
   <a href="#parameters_16" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3177,9 +3168,9 @@
           <li class="md-nav__item">
   <a href="#returns_23" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3188,9 +3179,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_22" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3199,9 +3190,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_28" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3215,9 +3206,9 @@
           <li class="md-nav__item">
   <a href="#import" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         import
-      
+      </span>
     </span>
   </a>
   
@@ -3227,9 +3218,9 @@
           <li class="md-nav__item">
   <a href="#parameters_17" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3238,9 +3229,9 @@
           <li class="md-nav__item">
   <a href="#returns_24" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3249,9 +3240,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_23" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3260,9 +3251,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_29" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3276,9 +3267,9 @@
           <li class="md-nav__item">
   <a href="#intersection" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         intersection
-      
+      </span>
     </span>
   </a>
   
@@ -3288,9 +3279,9 @@
           <li class="md-nav__item">
   <a href="#parameters_18" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3299,9 +3290,9 @@
           <li class="md-nav__item">
   <a href="#returns_25" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3310,9 +3301,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_24" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3321,9 +3312,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_30" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3337,9 +3328,9 @@
           <li class="md-nav__item">
   <a href="#listenercount" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         listenerCount
-      
+      </span>
     </span>
   </a>
   
@@ -3349,9 +3340,9 @@
           <li class="md-nav__item">
   <a href="#parameters_19" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3360,9 +3351,9 @@
           <li class="md-nav__item">
   <a href="#returns_26" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3371,9 +3362,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_25" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3382,9 +3373,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_31" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3398,9 +3389,9 @@
           <li class="md-nav__item">
   <a href="#listeners" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         listeners
-      
+      </span>
     </span>
   </a>
   
@@ -3410,9 +3401,9 @@
           <li class="md-nav__item">
   <a href="#parameters_20" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3421,9 +3412,9 @@
           <li class="md-nav__item">
   <a href="#returns_27" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3432,9 +3423,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_26" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3443,9 +3434,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_32" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3459,9 +3450,9 @@
           <li class="md-nav__item">
   <a href="#map" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         map
-      
+      </span>
     </span>
   </a>
   
@@ -3471,9 +3462,9 @@
           <li class="md-nav__item">
   <a href="#parameters_21" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3482,9 +3473,9 @@
           <li class="md-nav__item">
   <a href="#returns_28" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3493,9 +3484,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_27" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3504,9 +3495,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_33" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3520,9 +3511,9 @@
           <li class="md-nav__item">
   <a href="#match" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         match
-      
+      </span>
     </span>
   </a>
   
@@ -3532,9 +3523,9 @@
           <li class="md-nav__item">
   <a href="#parameters_22" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3543,9 +3534,9 @@
           <li class="md-nav__item">
   <a href="#returns_29" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3554,9 +3545,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_28" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3565,9 +3556,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_34" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3581,9 +3572,9 @@
           <li class="md-nav__item">
   <a href="#off" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         off
-      
+      </span>
     </span>
   </a>
   
@@ -3593,9 +3584,9 @@
           <li class="md-nav__item">
   <a href="#parameters_23" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3604,9 +3595,9 @@
           <li class="md-nav__item">
   <a href="#returns_30" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3615,9 +3606,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_29" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3626,9 +3617,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_35" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3642,9 +3633,9 @@
           <li class="md-nav__item">
   <a href="#on" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         on
-      
+      </span>
     </span>
   </a>
   
@@ -3654,9 +3645,9 @@
           <li class="md-nav__item">
   <a href="#parameters_24" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3665,9 +3656,9 @@
           <li class="md-nav__item">
   <a href="#returns_31" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3676,9 +3667,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_30" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3687,9 +3678,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_36" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3703,9 +3694,9 @@
           <li class="md-nav__item">
   <a href="#once" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         once
-      
+      </span>
     </span>
   </a>
   
@@ -3715,9 +3706,9 @@
           <li class="md-nav__item">
   <a href="#parameters_25" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3726,9 +3717,9 @@
           <li class="md-nav__item">
   <a href="#returns_32" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3737,9 +3728,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_31" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3748,9 +3739,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_37" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3764,9 +3755,9 @@
           <li class="md-nav__item">
   <a href="#prependlistener" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         prependListener
-      
+      </span>
     </span>
   </a>
   
@@ -3776,9 +3767,9 @@
           <li class="md-nav__item">
   <a href="#parameters_26" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3787,9 +3778,9 @@
           <li class="md-nav__item">
   <a href="#returns_33" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3798,9 +3789,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_32" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3809,9 +3800,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_38" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3825,9 +3816,9 @@
           <li class="md-nav__item">
   <a href="#prependoncelistener" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         prependOnceListener
-      
+      </span>
     </span>
   </a>
   
@@ -3837,9 +3828,9 @@
           <li class="md-nav__item">
   <a href="#parameters_27" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3848,9 +3839,9 @@
           <li class="md-nav__item">
   <a href="#returns_34" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3859,9 +3850,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_33" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3870,9 +3861,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_39" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3886,9 +3877,9 @@
           <li class="md-nav__item">
   <a href="#rawlisteners" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         rawListeners
-      
+      </span>
     </span>
   </a>
   
@@ -3898,9 +3889,9 @@
           <li class="md-nav__item">
   <a href="#parameters_28" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3909,9 +3900,9 @@
           <li class="md-nav__item">
   <a href="#returns_35" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3920,9 +3911,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_34" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -3931,9 +3922,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_40" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3947,9 +3938,9 @@
           <li class="md-nav__item">
   <a href="#reduce" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         reduce
-      
+      </span>
     </span>
   </a>
   
@@ -3959,9 +3950,9 @@
           <li class="md-nav__item">
   <a href="#type-parameters_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3970,9 +3961,9 @@
           <li class="md-nav__item">
   <a href="#parameters_29" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3981,9 +3972,9 @@
           <li class="md-nav__item">
   <a href="#returns_36" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -3992,9 +3983,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_35" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4003,9 +3994,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_41" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4019,9 +4010,9 @@
           <li class="md-nav__item">
   <a href="#removealllisteners" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         removeAllListeners
-      
+      </span>
     </span>
   </a>
   
@@ -4031,9 +4022,9 @@
           <li class="md-nav__item">
   <a href="#parameters_30" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -4042,9 +4033,9 @@
           <li class="md-nav__item">
   <a href="#returns_37" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4053,9 +4044,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_36" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4064,9 +4055,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_42" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4080,9 +4071,9 @@
           <li class="md-nav__item">
   <a href="#removelistener" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         removeListener
-      
+      </span>
     </span>
   </a>
   
@@ -4092,9 +4083,9 @@
           <li class="md-nav__item">
   <a href="#parameters_31" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -4103,9 +4094,9 @@
           <li class="md-nav__item">
   <a href="#returns_38" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4114,9 +4105,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_37" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4125,9 +4116,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_43" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4141,9 +4132,9 @@
           <li class="md-nav__item">
   <a href="#removelistenerfromallevents" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         removeListenerFromAllEvents
-      
+      </span>
     </span>
   </a>
   
@@ -4153,9 +4144,9 @@
           <li class="md-nav__item">
   <a href="#parameters_32" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -4164,9 +4155,9 @@
           <li class="md-nav__item">
   <a href="#returns_39" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4175,9 +4166,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_38" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4186,9 +4177,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_44" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4202,9 +4193,9 @@
           <li class="md-nav__item">
   <a href="#setcontext" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         setContext
-      
+      </span>
     </span>
   </a>
   
@@ -4214,9 +4205,9 @@
           <li class="md-nav__item">
   <a href="#type-parameters_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -4225,9 +4216,9 @@
           <li class="md-nav__item">
   <a href="#parameters_33" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -4236,9 +4227,9 @@
           <li class="md-nav__item">
   <a href="#returns_40" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4247,9 +4238,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_45" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4263,9 +4254,9 @@
           <li class="md-nav__item">
   <a href="#setmaxlisteners" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         setMaxListeners
-      
+      </span>
     </span>
   </a>
   
@@ -4275,9 +4266,9 @@
           <li class="md-nav__item">
   <a href="#parameters_34" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -4286,9 +4277,9 @@
           <li class="md-nav__item">
   <a href="#returns_41" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4297,9 +4288,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_39" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4308,9 +4299,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_46" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4324,9 +4315,9 @@
           <li class="md-nav__item">
   <a href="#some" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         some
-      
+      </span>
     </span>
   </a>
   
@@ -4336,9 +4327,9 @@
           <li class="md-nav__item">
   <a href="#parameters_35" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -4347,9 +4338,9 @@
           <li class="md-nav__item">
   <a href="#returns_42" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4358,9 +4349,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_40" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4369,9 +4360,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_47" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4385,9 +4376,9 @@
           <li class="md-nav__item">
   <a href="#starttransaction" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         startTransaction
-      
+      </span>
     </span>
   </a>
   
@@ -4397,9 +4388,9 @@
           <li class="md-nav__item">
   <a href="#returns_43" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4408,9 +4399,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_41" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4419,9 +4410,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_48" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4435,9 +4426,9 @@
           <li class="md-nav__item">
   <a href="#toarray" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         toArray
-      
+      </span>
     </span>
   </a>
   
@@ -4447,9 +4438,9 @@
           <li class="md-nav__item">
   <a href="#returns_44" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4458,9 +4449,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_42" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4469,9 +4460,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_49" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4485,9 +4476,9 @@
           <li class="md-nav__item">
   <a href="#tocanonical" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         toCanonical
-      
+      </span>
     </span>
   </a>
   
@@ -4497,9 +4488,9 @@
           <li class="md-nav__item">
   <a href="#returns_45" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4508,9 +4499,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_43" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4519,9 +4510,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_50" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4535,9 +4526,9 @@
           <li class="md-nav__item">
   <a href="#tostream" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         toStream
-      
+      </span>
     </span>
   </a>
   
@@ -4547,9 +4538,9 @@
           <li class="md-nav__item">
   <a href="#returns_46" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4558,9 +4549,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_44" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4569,9 +4560,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_51" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4585,9 +4576,9 @@
           <li class="md-nav__item">
   <a href="#tostring" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         toString
-      
+      </span>
     </span>
   </a>
   
@@ -4597,9 +4588,9 @@
           <li class="md-nav__item">
   <a href="#returns_47" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4608,9 +4599,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_45" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4619,9 +4610,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_52" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4635,9 +4626,9 @@
           <li class="md-nav__item">
   <a href="#union" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         union
-      
+      </span>
     </span>
   </a>
   
@@ -4647,9 +4638,9 @@
           <li class="md-nav__item">
   <a href="#parameters_36" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -4658,9 +4649,9 @@
           <li class="md-nav__item">
   <a href="#returns_48" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4669,9 +4660,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_46" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -4680,9 +4671,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_53" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4696,9 +4687,9 @@
           <li class="md-nav__item">
   <a href="#usingtype" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         usingType
-      
+      </span>
     </span>
   </a>
   
@@ -4708,9 +4699,9 @@
           <li class="md-nav__item">
   <a href="#type-parameters_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -4719,9 +4710,9 @@
           <li class="md-nav__item">
   <a href="#parameters_37" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -4730,9 +4721,9 @@
           <li class="md-nav__item">
   <a href="#returns_49" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -4741,9 +4732,9 @@
           <li class="md-nav__item">
   <a href="#overrides" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Overrides
-      
+      </span>
     </span>
   </a>
   
@@ -4752,9 +4743,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_54" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -4777,10 +4768,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4793,8 +4784,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedPlugin
-  
+  ConnectedPlugin
 
     
   </span>
@@ -4805,10 +4795,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4821,8 +4811,7 @@
   <span class="md-ellipsis">
     
   
-    Resource
-  
+  Resource
 
     
   </span>
@@ -4833,10 +4822,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4849,8 +4838,7 @@
   <span class="md-ellipsis">
     
   
-    changeData
-  
+  changeData
 
     
   </span>
@@ -4861,10 +4849,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4877,8 +4865,7 @@
   <span class="md-ellipsis">
     
   
-    commitData
-  
+  commitData
 
     
   </span>
@@ -4889,10 +4876,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4905,8 +4892,7 @@
   <span class="md-ellipsis">
     
   
-    SuccessResult
-  
+  SuccessResult
 
     
   </span>
@@ -4917,10 +4903,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4933,8 +4919,7 @@
   <span class="md-ellipsis">
     
   
-    AbsentReadSuccess
-  
+  AbsentReadSuccess
 
     
   </span>
@@ -4945,10 +4930,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4961,8 +4946,7 @@
   <span class="md-ellipsis">
     
   
-    AggregateSuccess
-  
+  AggregateSuccess
 
     
   </span>
@@ -4973,10 +4957,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4989,8 +4973,7 @@
   <span class="md-ellipsis">
     
   
-    IgnoredInvalidUpdateSuccess
-  
+  IgnoredInvalidUpdateSuccess
 
     
   </span>
@@ -5001,10 +4984,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5017,8 +5000,7 @@
   <span class="md-ellipsis">
     
   
-    ReadSuccess
-  
+  ReadSuccess
 
     
   </span>
@@ -5029,10 +5011,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5045,8 +5027,7 @@
   <span class="md-ellipsis">
     
   
-    ResourceSuccess
-  
+  ResourceSuccess
 
     
   </span>
@@ -5057,10 +5038,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5073,8 +5054,7 @@
   <span class="md-ellipsis">
     
   
-    Unfetched
-  
+  Unfetched
 
     
   </span>
@@ -5085,10 +5065,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5101,8 +5081,7 @@
   <span class="md-ellipsis">
     
   
-    UpdateDefaultGraphSuccess
-  
+  UpdateDefaultGraphSuccess
 
     
   </span>
@@ -5113,10 +5092,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5129,8 +5108,7 @@
   <span class="md-ellipsis">
     
   
-    UpdateSuccess
-  
+  UpdateSuccess
 
     
   </span>
@@ -5141,10 +5119,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5157,8 +5135,7 @@
   <span class="md-ellipsis">
     
   
-    ErrorResult
-  
+  ErrorResult
 
     
   </span>
@@ -5169,10 +5146,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5185,8 +5162,7 @@
   <span class="md-ellipsis">
     
   
-    AggregateError
-  
+  AggregateError
 
     
   </span>
@@ -5197,10 +5173,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5213,8 +5189,7 @@
   <span class="md-ellipsis">
     
   
-    DisconnectedAttemptingReconnectError
-  
+  DisconnectedAttemptingReconnectError
 
     
   </span>
@@ -5225,10 +5200,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5241,8 +5216,7 @@
   <span class="md-ellipsis">
     
   
-    InvalidUriError
-  
+  InvalidUriError
 
     
   </span>
@@ -5253,10 +5227,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5269,8 +5243,7 @@
   <span class="md-ellipsis">
     
   
-    ResourceError
-  
+  ResourceError
 
     
   </span>
@@ -5281,10 +5254,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5297,8 +5270,7 @@
   <span class="md-ellipsis">
     
   
-    UnexpectedResourceError
-  
+  UnexpectedResourceError
 
     
   </span>
@@ -5309,10 +5281,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5325,8 +5297,7 @@
   <span class="md-ellipsis">
     
   
-    UnsupportedNotificationError
-  
+  UnsupportedNotificationError
 
     
   </span>
@@ -5337,18 +5308,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5393,8 +5365,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/connected-solid
-  
+  @ldo/connected-solid
 
     
   </span>
@@ -5410,21 +5381,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/connected-solid
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_5">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/connected-solid
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -5437,8 +5408,7 @@
   <span class="md-ellipsis">
     
   
-    createSolidLdoDataset
-  
+  createSolidLdoDataset
 
     
   </span>
@@ -5449,10 +5419,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5465,8 +5435,7 @@
   <span class="md-ellipsis">
     
   
-    SolidResource
-  
+  SolidResource
 
     
   </span>
@@ -5477,10 +5446,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5493,8 +5462,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLeafUri
-  
+  SolidLeafUri
 
     
   </span>
@@ -5505,10 +5473,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5521,8 +5489,7 @@
   <span class="md-ellipsis">
     
   
-    SolidContainerUri
-  
+  SolidContainerUri
 
     
   </span>
@@ -5533,10 +5500,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5549,8 +5516,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLeaf
-  
+  SolidLeaf
 
     
   </span>
@@ -5561,10 +5527,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5577,8 +5543,7 @@
   <span class="md-ellipsis">
     
   
-    SolidContainer
-  
+  SolidContainer
 
     
   </span>
@@ -5589,18 +5554,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5663,8 +5629,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/solid-react
-  
+  @ldo/solid-react
 
     
   </span>
@@ -5680,21 +5645,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/solid-react
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_6">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/solid-react
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -5707,8 +5672,7 @@
   <span class="md-ellipsis">
     
   
-    BrowserSolidLdoProvider
-  
+  BrowserSolidLdoProvider
 
     
   </span>
@@ -5719,10 +5683,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5735,8 +5699,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLdoProvider
-  
+  SolidLdoProvider
 
     
   </span>
@@ -5747,10 +5710,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5763,8 +5726,7 @@
   <span class="md-ellipsis">
     
   
-    useLdo
-  
+  useLdo
 
     
   </span>
@@ -5775,10 +5737,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5791,8 +5753,7 @@
   <span class="md-ellipsis">
     
   
-    useResource
-  
+  useResource
 
     
   </span>
@@ -5803,10 +5764,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5819,8 +5780,7 @@
   <span class="md-ellipsis">
     
   
-    useRootContainer
-  
+  useRootContainer
 
     
   </span>
@@ -5831,10 +5791,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5847,8 +5807,7 @@
   <span class="md-ellipsis">
     
   
-    useSolidAuth
-  
+  useSolidAuth
 
     
   </span>
@@ -5859,10 +5818,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5875,8 +5834,7 @@
   <span class="md-ellipsis">
     
   
-    useSubject
-  
+  useSubject
 
     
   </span>
@@ -5887,10 +5845,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5903,8 +5861,7 @@
   <span class="md-ellipsis">
     
   
-    useMatchSubject
-  
+  useMatchSubject
 
     
   </span>
@@ -5915,10 +5872,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5931,8 +5888,7 @@
   <span class="md-ellipsis">
     
   
-    useMatchObject
-  
+  useMatchObject
 
     
   </span>
@@ -5943,10 +5899,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5959,8 +5915,7 @@
   <span class="md-ellipsis">
     
   
-    useSubscribeToResource
-  
+  useSubscribeToResource
 
     
   </span>
@@ -5971,10 +5926,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -5987,8 +5942,7 @@
   <span class="md-ellipsis">
     
   
-    useLinkQuery
-  
+  useLinkQuery
 
     
   </span>
@@ -5999,10 +5953,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6015,8 +5969,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeDataset
-  
+  useChangeDataset
 
     
   </span>
@@ -6027,10 +5980,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6043,8 +5996,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeSubject
-  
+  useChangeSubject
 
     
   </span>
@@ -6055,10 +6007,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6071,8 +6023,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeMatchSubject
-  
+  useChangeMatchSubject
 
     
   </span>
@@ -6083,10 +6034,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -6099,8 +6050,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeMatchObject
-  
+  useChangeMatchObject
 
     
   </span>
@@ -6111,18 +6061,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -6167,8 +6119,7 @@
   <span class="md-ellipsis">
     
   
-    Blog
-  
+  Blog
 
     
   </span>
@@ -6184,21 +6135,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Blog
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Blog
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -6228,8 +6179,7 @@
   <span class="md-ellipsis">
     
   
-    Archive
-  
+  Archive
 
     
   </span>
@@ -6239,23 +6189,21 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Archive
-  
+  Archive
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -6266,8 +6214,7 @@
   <span class="md-ellipsis">
     
   
-    2025
-  
+  2025
 
     
   </span>
@@ -6278,18 +6225,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -6305,10 +6254,12 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -6317,16 +6268,16 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
   <a href="#type-parameters" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -6335,9 +6286,9 @@
         <li class="md-nav__item">
   <a href="#hierarchy" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Hierarchy
-      
+      </span>
     </span>
   </a>
   
@@ -6346,9 +6297,9 @@
         <li class="md-nav__item">
   <a href="#implemented-by" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Implemented by
-      
+      </span>
     </span>
   </a>
   
@@ -6357,9 +6308,9 @@
         <li class="md-nav__item">
   <a href="#properties" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Properties
-      
+      </span>
     </span>
   </a>
   
@@ -6369,9 +6320,9 @@
           <li class="md-nav__item">
   <a href="#dataset" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         dataset
-      
+      </span>
     </span>
   </a>
   
@@ -6381,9 +6332,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6392,9 +6343,9 @@
           <li class="md-nav__item">
   <a href="#defined-in" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -6408,9 +6359,9 @@
           <li class="md-nav__item">
   <a href="#datasetcorefactory" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         datasetCoreFactory
-      
+      </span>
     </span>
   </a>
   
@@ -6420,9 +6371,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6431,9 +6382,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -6447,9 +6398,9 @@
           <li class="md-nav__item">
   <a href="#datasetfactory" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         datasetFactory
-      
+      </span>
     </span>
   </a>
   
@@ -6459,9 +6410,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6470,9 +6421,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -6486,9 +6437,9 @@
           <li class="md-nav__item">
   <a href="#eventemitter" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         eventEmitter
-      
+      </span>
     </span>
   </a>
   
@@ -6498,9 +6449,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6509,9 +6460,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -6525,9 +6476,9 @@
           <li class="md-nav__item">
   <a href="#transactiondatasetfactory" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         transactionDatasetFactory
-      
+      </span>
     </span>
   </a>
   
@@ -6537,9 +6488,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6548,9 +6499,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -6569,9 +6520,9 @@
         <li class="md-nav__item">
   <a href="#accessors" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Accessors
-      
+      </span>
     </span>
   </a>
   
@@ -6581,9 +6532,9 @@
           <li class="md-nav__item">
   <a href="#size" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         size
-      
+      </span>
     </span>
   </a>
   
@@ -6593,9 +6544,9 @@
           <li class="md-nav__item">
   <a href="#returns" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -6604,9 +6555,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6615,9 +6566,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -6636,9 +6587,9 @@
         <li class="md-nav__item">
   <a href="#methods" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Methods
-      
+      </span>
     </span>
   </a>
   
@@ -6648,9 +6599,9 @@
           <li class="md-nav__item">
   <a href="#iterator" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         [iterator]
-      
+      </span>
     </span>
   </a>
   
@@ -6660,9 +6611,9 @@
           <li class="md-nav__item">
   <a href="#returns_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -6671,9 +6622,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6682,9 +6633,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -6698,9 +6649,9 @@
           <li class="md-nav__item">
   <a href="#add" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         add
-      
+      </span>
     </span>
   </a>
   
@@ -6710,9 +6661,9 @@
           <li class="md-nav__item">
   <a href="#parameters" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -6721,9 +6672,9 @@
           <li class="md-nav__item">
   <a href="#returns_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -6732,9 +6683,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_7" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6743,9 +6694,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_7" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -6759,9 +6710,9 @@
           <li class="md-nav__item">
   <a href="#addall" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         addAll
-      
+      </span>
     </span>
   </a>
   
@@ -6771,9 +6722,9 @@
           <li class="md-nav__item">
   <a href="#parameters_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -6782,9 +6733,9 @@
           <li class="md-nav__item">
   <a href="#returns_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -6793,9 +6744,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_8" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6804,9 +6755,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_8" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -6820,9 +6771,9 @@
           <li class="md-nav__item">
   <a href="#addlistener" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         addListener
-      
+      </span>
     </span>
   </a>
   
@@ -6832,9 +6783,9 @@
           <li class="md-nav__item">
   <a href="#parameters_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -6843,9 +6794,9 @@
           <li class="md-nav__item">
   <a href="#returns_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -6854,9 +6805,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_9" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6865,9 +6816,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_9" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -6881,9 +6832,9 @@
           <li class="md-nav__item">
   <a href="#bulk" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         bulk
-      
+      </span>
     </span>
   </a>
   
@@ -6893,9 +6844,9 @@
           <li class="md-nav__item">
   <a href="#parameters_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -6904,9 +6855,9 @@
           <li class="md-nav__item">
   <a href="#returns_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -6915,9 +6866,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_10" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6926,9 +6877,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_10" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -6942,9 +6893,9 @@
           <li class="md-nav__item">
   <a href="#contains" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         contains
-      
+      </span>
     </span>
   </a>
   
@@ -6954,9 +6905,9 @@
           <li class="md-nav__item">
   <a href="#parameters_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -6965,9 +6916,9 @@
           <li class="md-nav__item">
   <a href="#returns_6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -6976,9 +6927,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_11" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -6987,9 +6938,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_11" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7003,9 +6954,9 @@
           <li class="md-nav__item">
   <a href="#createresource" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         createResource
-      
+      </span>
     </span>
   </a>
   
@@ -7015,9 +6966,9 @@
           <li class="md-nav__item">
   <a href="#type-parameters_1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7026,9 +6977,9 @@
           <li class="md-nav__item">
   <a href="#parameters_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7037,9 +6988,9 @@
           <li class="md-nav__item">
   <a href="#returns_7" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7048,9 +6999,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_12" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7064,9 +7015,9 @@
           <li class="md-nav__item">
   <a href="#delete" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         delete
-      
+      </span>
     </span>
   </a>
   
@@ -7076,9 +7027,9 @@
           <li class="md-nav__item">
   <a href="#parameters_6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7087,9 +7038,9 @@
           <li class="md-nav__item">
   <a href="#returns_8" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7098,9 +7049,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_12" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7109,9 +7060,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_13" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7125,9 +7076,9 @@
           <li class="md-nav__item">
   <a href="#deletematches" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         deleteMatches
-      
+      </span>
     </span>
   </a>
   
@@ -7137,9 +7088,9 @@
           <li class="md-nav__item">
   <a href="#parameters_7" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7148,9 +7099,9 @@
           <li class="md-nav__item">
   <a href="#returns_9" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7159,9 +7110,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_13" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7170,9 +7121,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_14" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7186,9 +7137,9 @@
           <li class="md-nav__item">
   <a href="#difference" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         difference
-      
+      </span>
     </span>
   </a>
   
@@ -7198,9 +7149,9 @@
           <li class="md-nav__item">
   <a href="#parameters_8" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7209,9 +7160,9 @@
           <li class="md-nav__item">
   <a href="#returns_10" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7220,9 +7171,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_14" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7231,9 +7182,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_15" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7247,9 +7198,9 @@
           <li class="md-nav__item">
   <a href="#emit" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         emit
-      
+      </span>
     </span>
   </a>
   
@@ -7259,9 +7210,9 @@
           <li class="md-nav__item">
   <a href="#parameters_9" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7270,9 +7221,9 @@
           <li class="md-nav__item">
   <a href="#returns_11" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7281,9 +7232,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_15" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7292,9 +7243,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_16" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7308,9 +7259,9 @@
           <li class="md-nav__item">
   <a href="#equals" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         equals
-      
+      </span>
     </span>
   </a>
   
@@ -7320,9 +7271,9 @@
           <li class="md-nav__item">
   <a href="#parameters_10" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7331,9 +7282,9 @@
           <li class="md-nav__item">
   <a href="#returns_12" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7342,9 +7293,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_16" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7353,9 +7304,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_17" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7369,9 +7320,9 @@
           <li class="md-nav__item">
   <a href="#eventnames" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         eventNames
-      
+      </span>
     </span>
   </a>
   
@@ -7381,9 +7332,9 @@
           <li class="md-nav__item">
   <a href="#returns_13" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7392,9 +7343,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_17" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7403,9 +7354,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_18" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7419,9 +7370,9 @@
           <li class="md-nav__item">
   <a href="#every" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         every
-      
+      </span>
     </span>
   </a>
   
@@ -7431,9 +7382,9 @@
           <li class="md-nav__item">
   <a href="#parameters_11" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7442,9 +7393,9 @@
           <li class="md-nav__item">
   <a href="#returns_14" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7453,9 +7404,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_18" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7464,9 +7415,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_19" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7480,9 +7431,9 @@
           <li class="md-nav__item">
   <a href="#filter" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         filter
-      
+      </span>
     </span>
   </a>
   
@@ -7492,9 +7443,9 @@
           <li class="md-nav__item">
   <a href="#parameters_12" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7503,9 +7454,9 @@
           <li class="md-nav__item">
   <a href="#returns_15" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7514,9 +7465,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_19" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7525,9 +7476,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_20" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7541,9 +7492,9 @@
           <li class="md-nav__item">
   <a href="#foreach" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         forEach
-      
+      </span>
     </span>
   </a>
   
@@ -7553,9 +7504,9 @@
           <li class="md-nav__item">
   <a href="#parameters_13" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7564,9 +7515,9 @@
           <li class="md-nav__item">
   <a href="#returns_16" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7575,9 +7526,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_20" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7586,9 +7537,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_21" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7602,9 +7553,9 @@
           <li class="md-nav__item">
   <a href="#forgetallresources" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         forgetAllResources
-      
+      </span>
     </span>
   </a>
   
@@ -7614,9 +7565,9 @@
           <li class="md-nav__item">
   <a href="#returns_17" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7625,9 +7576,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_22" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7641,9 +7592,9 @@
           <li class="md-nav__item">
   <a href="#forgetresource" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         forgetResource
-      
+      </span>
     </span>
   </a>
   
@@ -7653,9 +7604,9 @@
           <li class="md-nav__item">
   <a href="#parameters_14" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7664,9 +7615,9 @@
           <li class="md-nav__item">
   <a href="#returns_18" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7675,9 +7626,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_23" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7691,9 +7642,9 @@
           <li class="md-nav__item">
   <a href="#getfetchedresources" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         getFetchedResources
-      
+      </span>
     </span>
   </a>
   
@@ -7703,9 +7654,9 @@
           <li class="md-nav__item">
   <a href="#returns_19" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7714,9 +7665,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_24" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7730,9 +7681,9 @@
           <li class="md-nav__item">
   <a href="#getmaxlisteners" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         getMaxListeners
-      
+      </span>
     </span>
   </a>
   
@@ -7742,9 +7693,9 @@
           <li class="md-nav__item">
   <a href="#returns_20" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7753,9 +7704,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_21" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7764,9 +7715,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_25" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7780,9 +7731,9 @@
           <li class="md-nav__item">
   <a href="#getresource" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         getResource
-      
+      </span>
     </span>
   </a>
   
@@ -7792,9 +7743,9 @@
           <li class="md-nav__item">
   <a href="#type-parameters_2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7803,9 +7754,9 @@
           <li class="md-nav__item">
   <a href="#parameters_15" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7814,9 +7765,9 @@
           <li class="md-nav__item">
   <a href="#returns_21" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7825,9 +7776,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_26" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7841,9 +7792,9 @@
           <li class="md-nav__item">
   <a href="#getresources" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         getResources
-      
+      </span>
     </span>
   </a>
   
@@ -7853,9 +7804,9 @@
           <li class="md-nav__item">
   <a href="#returns_22" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7864,9 +7815,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_27" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7880,9 +7831,9 @@
           <li class="md-nav__item">
   <a href="#has" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         has
-      
+      </span>
     </span>
   </a>
   
@@ -7892,9 +7843,9 @@
           <li class="md-nav__item">
   <a href="#parameters_16" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7903,9 +7854,9 @@
           <li class="md-nav__item">
   <a href="#returns_23" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7914,9 +7865,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_22" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7925,9 +7876,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_28" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -7941,9 +7892,9 @@
           <li class="md-nav__item">
   <a href="#import" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         import
-      
+      </span>
     </span>
   </a>
   
@@ -7953,9 +7904,9 @@
           <li class="md-nav__item">
   <a href="#parameters_17" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -7964,9 +7915,9 @@
           <li class="md-nav__item">
   <a href="#returns_24" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -7975,9 +7926,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_23" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -7986,9 +7937,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_29" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8002,9 +7953,9 @@
           <li class="md-nav__item">
   <a href="#intersection" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         intersection
-      
+      </span>
     </span>
   </a>
   
@@ -8014,9 +7965,9 @@
           <li class="md-nav__item">
   <a href="#parameters_18" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8025,9 +7976,9 @@
           <li class="md-nav__item">
   <a href="#returns_25" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8036,9 +7987,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_24" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8047,9 +7998,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_30" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8063,9 +8014,9 @@
           <li class="md-nav__item">
   <a href="#listenercount" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         listenerCount
-      
+      </span>
     </span>
   </a>
   
@@ -8075,9 +8026,9 @@
           <li class="md-nav__item">
   <a href="#parameters_19" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8086,9 +8037,9 @@
           <li class="md-nav__item">
   <a href="#returns_26" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8097,9 +8048,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_25" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8108,9 +8059,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_31" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8124,9 +8075,9 @@
           <li class="md-nav__item">
   <a href="#listeners" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         listeners
-      
+      </span>
     </span>
   </a>
   
@@ -8136,9 +8087,9 @@
           <li class="md-nav__item">
   <a href="#parameters_20" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8147,9 +8098,9 @@
           <li class="md-nav__item">
   <a href="#returns_27" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8158,9 +8109,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_26" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8169,9 +8120,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_32" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8185,9 +8136,9 @@
           <li class="md-nav__item">
   <a href="#map" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         map
-      
+      </span>
     </span>
   </a>
   
@@ -8197,9 +8148,9 @@
           <li class="md-nav__item">
   <a href="#parameters_21" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8208,9 +8159,9 @@
           <li class="md-nav__item">
   <a href="#returns_28" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8219,9 +8170,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_27" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8230,9 +8181,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_33" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8246,9 +8197,9 @@
           <li class="md-nav__item">
   <a href="#match" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         match
-      
+      </span>
     </span>
   </a>
   
@@ -8258,9 +8209,9 @@
           <li class="md-nav__item">
   <a href="#parameters_22" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8269,9 +8220,9 @@
           <li class="md-nav__item">
   <a href="#returns_29" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8280,9 +8231,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_28" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8291,9 +8242,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_34" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8307,9 +8258,9 @@
           <li class="md-nav__item">
   <a href="#off" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         off
-      
+      </span>
     </span>
   </a>
   
@@ -8319,9 +8270,9 @@
           <li class="md-nav__item">
   <a href="#parameters_23" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8330,9 +8281,9 @@
           <li class="md-nav__item">
   <a href="#returns_30" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8341,9 +8292,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_29" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8352,9 +8303,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_35" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8368,9 +8319,9 @@
           <li class="md-nav__item">
   <a href="#on" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         on
-      
+      </span>
     </span>
   </a>
   
@@ -8380,9 +8331,9 @@
           <li class="md-nav__item">
   <a href="#parameters_24" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8391,9 +8342,9 @@
           <li class="md-nav__item">
   <a href="#returns_31" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8402,9 +8353,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_30" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8413,9 +8364,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_36" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8429,9 +8380,9 @@
           <li class="md-nav__item">
   <a href="#once" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         once
-      
+      </span>
     </span>
   </a>
   
@@ -8441,9 +8392,9 @@
           <li class="md-nav__item">
   <a href="#parameters_25" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8452,9 +8403,9 @@
           <li class="md-nav__item">
   <a href="#returns_32" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8463,9 +8414,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_31" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8474,9 +8425,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_37" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8490,9 +8441,9 @@
           <li class="md-nav__item">
   <a href="#prependlistener" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         prependListener
-      
+      </span>
     </span>
   </a>
   
@@ -8502,9 +8453,9 @@
           <li class="md-nav__item">
   <a href="#parameters_26" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8513,9 +8464,9 @@
           <li class="md-nav__item">
   <a href="#returns_33" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8524,9 +8475,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_32" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8535,9 +8486,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_38" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8551,9 +8502,9 @@
           <li class="md-nav__item">
   <a href="#prependoncelistener" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         prependOnceListener
-      
+      </span>
     </span>
   </a>
   
@@ -8563,9 +8514,9 @@
           <li class="md-nav__item">
   <a href="#parameters_27" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8574,9 +8525,9 @@
           <li class="md-nav__item">
   <a href="#returns_34" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8585,9 +8536,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_33" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8596,9 +8547,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_39" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8612,9 +8563,9 @@
           <li class="md-nav__item">
   <a href="#rawlisteners" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         rawListeners
-      
+      </span>
     </span>
   </a>
   
@@ -8624,9 +8575,9 @@
           <li class="md-nav__item">
   <a href="#parameters_28" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8635,9 +8586,9 @@
           <li class="md-nav__item">
   <a href="#returns_35" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8646,9 +8597,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_34" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8657,9 +8608,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_40" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8673,9 +8624,9 @@
           <li class="md-nav__item">
   <a href="#reduce" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         reduce
-      
+      </span>
     </span>
   </a>
   
@@ -8685,9 +8636,9 @@
           <li class="md-nav__item">
   <a href="#type-parameters_3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8696,9 +8647,9 @@
           <li class="md-nav__item">
   <a href="#parameters_29" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8707,9 +8658,9 @@
           <li class="md-nav__item">
   <a href="#returns_36" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8718,9 +8669,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_35" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8729,9 +8680,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_41" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8745,9 +8696,9 @@
           <li class="md-nav__item">
   <a href="#removealllisteners" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         removeAllListeners
-      
+      </span>
     </span>
   </a>
   
@@ -8757,9 +8708,9 @@
           <li class="md-nav__item">
   <a href="#parameters_30" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8768,9 +8719,9 @@
           <li class="md-nav__item">
   <a href="#returns_37" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8779,9 +8730,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_36" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8790,9 +8741,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_42" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8806,9 +8757,9 @@
           <li class="md-nav__item">
   <a href="#removelistener" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         removeListener
-      
+      </span>
     </span>
   </a>
   
@@ -8818,9 +8769,9 @@
           <li class="md-nav__item">
   <a href="#parameters_31" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8829,9 +8780,9 @@
           <li class="md-nav__item">
   <a href="#returns_38" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8840,9 +8791,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_37" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8851,9 +8802,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_43" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8867,9 +8818,9 @@
           <li class="md-nav__item">
   <a href="#removelistenerfromallevents" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         removeListenerFromAllEvents
-      
+      </span>
     </span>
   </a>
   
@@ -8879,9 +8830,9 @@
           <li class="md-nav__item">
   <a href="#parameters_32" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8890,9 +8841,9 @@
           <li class="md-nav__item">
   <a href="#returns_39" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8901,9 +8852,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_38" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -8912,9 +8863,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_44" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8928,9 +8879,9 @@
           <li class="md-nav__item">
   <a href="#setcontext" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         setContext
-      
+      </span>
     </span>
   </a>
   
@@ -8940,9 +8891,9 @@
           <li class="md-nav__item">
   <a href="#type-parameters_4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8951,9 +8902,9 @@
           <li class="md-nav__item">
   <a href="#parameters_33" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -8962,9 +8913,9 @@
           <li class="md-nav__item">
   <a href="#returns_40" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -8973,9 +8924,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_45" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -8989,9 +8940,9 @@
           <li class="md-nav__item">
   <a href="#setmaxlisteners" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         setMaxListeners
-      
+      </span>
     </span>
   </a>
   
@@ -9001,9 +8952,9 @@
           <li class="md-nav__item">
   <a href="#parameters_34" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -9012,9 +8963,9 @@
           <li class="md-nav__item">
   <a href="#returns_41" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -9023,9 +8974,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_39" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -9034,9 +8985,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_46" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -9050,9 +9001,9 @@
           <li class="md-nav__item">
   <a href="#some" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         some
-      
+      </span>
     </span>
   </a>
   
@@ -9062,9 +9013,9 @@
           <li class="md-nav__item">
   <a href="#parameters_35" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -9073,9 +9024,9 @@
           <li class="md-nav__item">
   <a href="#returns_42" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -9084,9 +9035,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_40" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -9095,9 +9046,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_47" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -9111,9 +9062,9 @@
           <li class="md-nav__item">
   <a href="#starttransaction" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         startTransaction
-      
+      </span>
     </span>
   </a>
   
@@ -9123,9 +9074,9 @@
           <li class="md-nav__item">
   <a href="#returns_43" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -9134,9 +9085,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_41" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -9145,9 +9096,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_48" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -9161,9 +9112,9 @@
           <li class="md-nav__item">
   <a href="#toarray" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         toArray
-      
+      </span>
     </span>
   </a>
   
@@ -9173,9 +9124,9 @@
           <li class="md-nav__item">
   <a href="#returns_44" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -9184,9 +9135,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_42" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -9195,9 +9146,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_49" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -9211,9 +9162,9 @@
           <li class="md-nav__item">
   <a href="#tocanonical" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         toCanonical
-      
+      </span>
     </span>
   </a>
   
@@ -9223,9 +9174,9 @@
           <li class="md-nav__item">
   <a href="#returns_45" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -9234,9 +9185,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_43" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -9245,9 +9196,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_50" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -9261,9 +9212,9 @@
           <li class="md-nav__item">
   <a href="#tostream" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         toStream
-      
+      </span>
     </span>
   </a>
   
@@ -9273,9 +9224,9 @@
           <li class="md-nav__item">
   <a href="#returns_46" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -9284,9 +9235,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_44" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -9295,9 +9246,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_51" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -9311,9 +9262,9 @@
           <li class="md-nav__item">
   <a href="#tostring" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         toString
-      
+      </span>
     </span>
   </a>
   
@@ -9323,9 +9274,9 @@
           <li class="md-nav__item">
   <a href="#returns_47" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -9334,9 +9285,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_45" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -9345,9 +9296,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_52" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -9361,9 +9312,9 @@
           <li class="md-nav__item">
   <a href="#union" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         union
-      
+      </span>
     </span>
   </a>
   
@@ -9373,9 +9324,9 @@
           <li class="md-nav__item">
   <a href="#parameters_36" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -9384,9 +9335,9 @@
           <li class="md-nav__item">
   <a href="#returns_48" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -9395,9 +9346,9 @@
           <li class="md-nav__item">
   <a href="#inherited-from_46" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Inherited from
-      
+      </span>
     </span>
   </a>
   
@@ -9406,9 +9357,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_53" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -9422,9 +9373,9 @@
           <li class="md-nav__item">
   <a href="#usingtype" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         usingType
-      
+      </span>
     </span>
   </a>
   
@@ -9434,9 +9385,9 @@
           <li class="md-nav__item">
   <a href="#type-parameters_5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -9445,9 +9396,9 @@
           <li class="md-nav__item">
   <a href="#parameters_37" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Parameters
-      
+      </span>
     </span>
   </a>
   
@@ -9456,9 +9407,9 @@
           <li class="md-nav__item">
   <a href="#returns_49" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Returns
-      
+      </span>
     </span>
   </a>
   
@@ -9467,9 +9418,9 @@
           <li class="md-nav__item">
   <a href="#overrides" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Overrides
-      
+      </span>
     </span>
   </a>
   
@@ -9478,9 +9429,9 @@
           <li class="md-nav__item">
   <a href="#defined-in_54" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -9508,9 +9459,9 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
-
 
   
   
@@ -9522,13 +9473,13 @@ added functionality of keeping track of fetched remote Resources.</p>
 <p>It is recommended to use the <a href="../../functions/createConnectedLdoDataset/">createConnectedLdoDataset</a> to
 initialize this class.</p>
 <p><strong><code>Example</code></strong></p>
-<div class="language-typescript highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">createConnectedLdoDataset</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;@ldo/connected&quot;</span><span class="p">;</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">ProfileShapeType</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;./_ldo/profile.shapeTypes.ts&quot;</span>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">createConnectedLdoDataset</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"@ldo/connected"</span><span class="p">;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">ProfileShapeType</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"./_ldo/profile.shapeTypes.ts"</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="c1">// At least one plugin needs to be provided to a ConnectedLdoDataset. In this</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="c1">// example we&#39;ll use both the Solid and NextGraph plugins.</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">solidConnectedPlugin</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;@ldo/connected-solid&quot;</span><span class="p">;</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">nextGraphConnectedPlugin</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;@ldo/connected-nextgraph&quot;</span><span class="p">;</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="c1">// example we'll use both the Solid and NextGraph plugins.</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">solidConnectedPlugin</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"@ldo/connected-solid"</span><span class="p">;</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">nextGraphConnectedPlugin</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"@ldo/connected-nextgraph"</span><span class="p">;</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="c1">// ...</span>
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
@@ -9538,12 +9489,12 @@ initialize this class.</p>
 </span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="p">]);</span>
 </span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>
 </span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="kd">const</span><span class="w"> </span><span class="nx">profileDocument</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">connectedLdoDataset</span>
-</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">  </span><span class="p">.</span><span class="nx">getResource</span><span class="p">(</span><span class="s2">&quot;https://example.com/profile&quot;</span><span class="p">);</span>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">  </span><span class="p">.</span><span class="nx">getResource</span><span class="p">(</span><span class="s2">"https://example.com/profile"</span><span class="p">);</span>
 </span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="k">await</span><span class="w"> </span><span class="nx">profileDocument</span><span class="p">.</span><span class="nx">read</span><span class="p">();</span>
 </span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>
 </span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="kd">const</span><span class="w"> </span><span class="nx">profile</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">connectedLdoDataset</span>
 </span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="w">  </span><span class="p">.</span><span class="nx">using</span><span class="p">(</span><span class="nx">ProfileShapeType</span><span class="p">)</span>
-</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="p">(</span><span class="s2">&quot;https://example.com/profile#me&quot;</span><span class="p">);</span>
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="p">(</span><span class="s2">"https://example.com/profile#me"</span><span class="p">);</span>
 </span></code></pre></div>
 <h2 id="type-parameters">Type parameters</h2>
 <table>
@@ -9562,9 +9513,11 @@ initialize this class.</p>
 </table>
 <h2 id="hierarchy">Hierarchy</h2>
 <ul>
-<li><code>LdoDataset</code></li>
-</ul>
+<li>
+<p><code>LdoDataset</code></p>
 <p>↳ <strong><code>IConnectedLdoDataset</code></strong></p>
+</li>
+</ul>
 <h2 id="implemented-by">Implemented by</h2>
 <ul>
 <li><a href="../../classes/ConnectedLdoDataset/"><code>ConnectedLdoDataset</code></a></li>
@@ -9797,7 +9750,7 @@ initialize this class.</p>
 <p>A created resource or an error</p>
 <p><strong><code>Example</code></strong></p>
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">profileDocument</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">connectedLdoDataset</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">createResource</span><span class="p">(</span><span class="s2">&quot;solid&quot;</span><span class="p">);</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">createResource</span><span class="p">(</span><span class="s2">"solid"</span><span class="p">);</span>
 </span></code></pre></div>
 <h4 id="defined-in_12">Defined in</h4>
 <p><a href="https://github.com/o-development/ldo/blob/2085e12f9f1a1b9db0429a041343e0568e3bede9/packages/connected/src/types/IConnectedLdoDataset.ts#L124">packages/connected/src/types/IConnectedLdoDataset.ts:124</a></p>
@@ -10054,7 +10007,7 @@ initialize this class.</p>
 <p><code>boolean</code></p>
 <p>true if the resource was present before removal</p>
 <p><strong><code>Example</code></strong></p>
-<div class="language-typescript highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nx">connectedLdoDataset</span><span class="p">.</span><span class="nx">forgetResource</span><span class="p">(</span><span class="s2">&quot;https://example.com/resource.ttl&quot;</span><span class="p">);</span>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nx">connectedLdoDataset</span><span class="p">.</span><span class="nx">forgetResource</span><span class="p">(</span><span class="s2">"https://example.com/resource.ttl"</span><span class="p">);</span>
 </span></code></pre></div>
 <h4 id="defined-in_23">Defined in</h4>
 <p><a href="https://github.com/o-development/ldo/blob/2085e12f9f1a1b9db0429a041343e0568e3bede9/packages/connected/src/types/IConnectedLdoDataset.ts#L142">packages/connected/src/types/IConnectedLdoDataset.ts:142</a></p>
@@ -10135,7 +10088,7 @@ fetched or in the process of fetching as well as some information about it.</p>
 <p>a Resource</p>
 <p><strong><code>Example</code></strong></p>
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">profileDocument</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">connectedLdoDataset</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">getResource</span><span class="p">(</span><span class="s2">&quot;https://example.com/profile&quot;</span><span class="p">);</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">getResource</span><span class="p">(</span><span class="s2">"https://example.com/profile"</span><span class="p">);</span>
 </span></code></pre></div>
 <h4 id="defined-in_26">Defined in</h4>
 <p><a href="https://github.com/o-development/ldo/blob/2085e12f9f1a1b9db0429a041343e0568e3bede9/packages/connected/src/types/IConnectedLdoDataset.ts#L73">packages/connected/src/types/IConnectedLdoDataset.ts:73</a></p>
@@ -10180,7 +10133,7 @@ it was referenced.</p>
 <p>packages/dataset/dist/ExtendedDataset.d.ts:29</p>
 <hr />
 <h3 id="import">import</h3>
-<p>▸ <strong>import</strong>(<code>stream</code>): <code>Promise</code>\&lt;<a href="./"><code>IConnectedLdoDataset</code></a>\&lt;<code>Plugins</code>&gt;&gt;</p>
+<p>▸ <strong>import</strong>(<code>stream</code>): <code>Promise</code>\&lt;<a href="../IConnectedLdoDataset/"><code>IConnectedLdoDataset</code></a>\&lt;<code>Plugins</code>&gt;&gt;</p>
 <h4 id="parameters_17">Parameters</h4>
 <table>
 <thead>
@@ -10197,7 +10150,7 @@ it was referenced.</p>
 </tbody>
 </table>
 <h4 id="returns_24">Returns</h4>
-<p><code>Promise</code>\&lt;<a href="./"><code>IConnectedLdoDataset</code></a>\&lt;<code>Plugins</code>&gt;&gt;</p>
+<p><code>Promise</code>\&lt;<a href="../IConnectedLdoDataset/"><code>IConnectedLdoDataset</code></a>\&lt;<code>Plugins</code>&gt;&gt;</p>
 <h4 id="inherited-from_23">Inherited from</h4>
 <p>LdoDataset.import</p>
 <h4 id="defined-in_29">Defined in</h4>
@@ -10834,6 +10787,8 @@ it was referenced.</p>
 
 
 
+
+
                 
               </article>
             </div>
@@ -10905,8 +10860,8 @@ it was referenced.</p>
   </div>
   
     Documentation made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
     </a>
   
 </div>
@@ -10916,7 +10871,7 @@ it was referenced.</p>
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -10924,10 +10879,15 @@ it was referenced.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.instant", "navigation.tracking", "navigation.sections", "navigation.indexes", "navigation.footer", "toc.follow", "search.suggest", "search.highlight"], "search": "../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"current": "1.0.0-alpha.X", "provider": "mike"}}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../../..","features":["navigation.instant","navigation.tracking","navigation.sections","navigation.indexes","navigation.footer","toc.follow","search.suggest","search.highlight"],"redirect":null,"search":"../../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"current":"1.0.0-alpha.X","provider":"mike"}}</script>
     
     
-      <script src="../../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../../../assets/javascripts/bundle.6e080b7b.min.js"></script>
+      
       
     
   </body>

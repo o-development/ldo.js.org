@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -11,6 +13,8 @@
         <link rel="canonical" href="https://ldo.js.org/1.0.0-alpha.X/guides/advanced_data_manipulation/">
       
       
+      
+      
         <link rel="prev" href="../solid_react/">
       
       
@@ -21,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+      <meta name="generator" content="zensical-0.1.6">
     
     
       
@@ -29,10 +33,16 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      <link rel="stylesheet" href="../../assets/stylesheets/classic/main.616b03a6.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
       
       
 
@@ -46,12 +56,12 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -62,6 +72,8 @@
   
     
     
+      
+    
     
     
     
@@ -70,14 +82,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#advanced-data-manipulation-guide" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -96,12 +105,13 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href="../.." title="Linked Data Objects (LDO)" class="md-header__button md-logo" aria-label="Linked Data Objects (LDO)" data-md-component="logo">
       
-  <img src="../../assets/Logo-40.png" alt="logo">
+  <img src="../../assets/Logo-40.png" alt="Linked Data Objects (LDO)">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -121,23 +131,49 @@
     </div>
     
       
+        <form class="md-header__option" data-md-component="palette">
+  
     
     
     
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
     
     
-      <div class="md-header__source">
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
         <a href="https://github.com/o-development/ldo" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
   </div>
 </a>
-      </div>
-    
+      
+    </div>
   </nav>
   
 </header>
@@ -165,7 +201,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href="../.." title="Linked Data Objects (LDO)" class="md-nav__button md-logo" aria-label="Linked Data Objects (LDO)" data-md-component="logo">
       
-  <img src="../../assets/Logo-40.png" alt="logo">
+  <img src="../../assets/Logo-40.png" alt="Linked Data Objects (LDO)">
 
     </a>
     Linked Data Objects (LDO)
@@ -175,7 +211,7 @@
       <a href="https://github.com/o-development/ldo" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -234,8 +270,7 @@
   <span class="md-ellipsis">
     
   
-    Guides
-  
+  Guides
 
     
   </span>
@@ -251,21 +286,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_1">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Guides
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_1">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Guides
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -278,8 +313,7 @@
   <span class="md-ellipsis">
     
   
-    For Raw Rdf
-  
+  For Raw Rdf
 
     
   </span>
@@ -290,10 +324,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -306,8 +340,7 @@
   <span class="md-ellipsis">
     
   
-    For Solid
-  
+  For Solid
 
     
   </span>
@@ -318,10 +351,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -334,8 +367,7 @@
   <span class="md-ellipsis">
     
   
-    For NextGraph
-  
+  For NextGraph
 
     
   </span>
@@ -346,10 +378,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -362,8 +394,7 @@
   <span class="md-ellipsis">
     
   
-    For Solid+React
-  
+  For Solid+React
 
     
   </span>
@@ -374,10 +405,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -405,15 +436,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="./" class="md-nav__link md-nav__link--active">
+            <a href="././" class="md-nav__link md-nav__link--active">
               
   
   
   <span class="md-ellipsis">
     
   
-    Advanced Data Manipulation
-  
+  Advanced Data Manipulation
 
     
   </span>
@@ -424,29 +454,16 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_6_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_1_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Advanced Data Manipulation
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-          </ul>
-        </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -499,8 +516,7 @@
   <span class="md-ellipsis">
     
   
-    API
-  
+  API
 
     
   </span>
@@ -516,21 +532,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    API
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  API
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -569,8 +585,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/cli
-  
+  @ldo/cli
 
     
   </span>
@@ -586,21 +601,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/cli
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/cli
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -613,8 +628,7 @@
   <span class="md-ellipsis">
     
   
-    init
-  
+  init
 
     
   </span>
@@ -625,10 +639,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -641,8 +655,7 @@
   <span class="md-ellipsis">
     
   
-    build
-  
+  build
 
     
   </span>
@@ -653,10 +666,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -669,8 +682,7 @@
   <span class="md-ellipsis">
     
   
-    create
-  
+  create
 
     
   </span>
@@ -681,18 +693,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -761,8 +774,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/ldo
-  
+  @ldo/ldo
 
     
   </span>
@@ -778,21 +790,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/ldo
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/ldo
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -805,8 +817,7 @@
   <span class="md-ellipsis">
     
   
-    LdoBase
-  
+  LdoBase
 
     
   </span>
@@ -817,10 +828,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -833,8 +844,7 @@
   <span class="md-ellipsis">
     
   
-    ShapeType
-  
+  ShapeType
 
     
   </span>
@@ -845,10 +855,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -861,8 +871,7 @@
   <span class="md-ellipsis">
     
   
-    parseRdf
-  
+  parseRdf
 
     
   </span>
@@ -873,10 +882,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -889,8 +898,7 @@
   <span class="md-ellipsis">
     
   
-    createLdoDatasetFactory
-  
+  createLdoDatasetFactory
 
     
   </span>
@@ -901,10 +909,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -917,8 +925,7 @@
   <span class="md-ellipsis">
     
   
-    LdoDatasetFactory
-  
+  LdoDatasetFactory
 
     
   </span>
@@ -929,10 +936,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -945,8 +952,7 @@
   <span class="md-ellipsis">
     
   
-    createLdoDataset
-  
+  createLdoDataset
 
     
   </span>
@@ -957,10 +963,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -973,8 +979,7 @@
   <span class="md-ellipsis">
     
   
-    LdoDataset
-  
+  LdoDataset
 
     
   </span>
@@ -985,10 +990,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1001,8 +1006,7 @@
   <span class="md-ellipsis">
     
   
-    LdoBuilder
-  
+  LdoBuilder
 
     
   </span>
@@ -1013,10 +1017,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1029,8 +1033,7 @@
   <span class="md-ellipsis">
     
   
-    toTurtle
-  
+  toTurtle
 
     
   </span>
@@ -1041,10 +1044,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1057,8 +1060,7 @@
   <span class="md-ellipsis">
     
   
-    toNTriples
-  
+  toNTriples
 
     
   </span>
@@ -1069,10 +1071,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1085,8 +1087,7 @@
   <span class="md-ellipsis">
     
   
-    serialize
-  
+  serialize
 
     
   </span>
@@ -1097,10 +1098,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1113,8 +1114,7 @@
   <span class="md-ellipsis">
     
   
-    transactions
-  
+  transactions
 
     
   </span>
@@ -1125,10 +1125,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1141,8 +1141,7 @@
   <span class="md-ellipsis">
     
   
-    toSparqlUpdate
-  
+  toSparqlUpdate
 
     
   </span>
@@ -1153,10 +1152,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1169,8 +1168,7 @@
   <span class="md-ellipsis">
     
   
-    languageOf
-  
+  languageOf
 
     
   </span>
@@ -1181,10 +1179,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1197,8 +1195,7 @@
   <span class="md-ellipsis">
     
   
-    setLanguagePreferences
-  
+  setLanguagePreferences
 
     
   </span>
@@ -1209,10 +1206,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1225,8 +1222,7 @@
   <span class="md-ellipsis">
     
   
-    graphOf
-  
+  graphOf
 
     
   </span>
@@ -1237,10 +1233,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1253,8 +1249,7 @@
   <span class="md-ellipsis">
     
   
-    write
-  
+  write
 
     
   </span>
@@ -1265,10 +1260,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1281,8 +1276,7 @@
   <span class="md-ellipsis">
     
   
-    getDataset
-  
+  getDataset
 
     
   </span>
@@ -1293,18 +1287,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1387,8 +1382,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/connected
-  
+  @ldo/connected
 
     
   </span>
@@ -1404,21 +1398,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/connected
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/connected
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1431,8 +1425,7 @@
   <span class="md-ellipsis">
     
   
-    createConnectedLdoDataset
-  
+  createConnectedLdoDataset
 
     
   </span>
@@ -1443,10 +1436,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1459,8 +1452,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoDataset
-  
+  ConnectedLdoDataset
 
     
   </span>
@@ -1471,10 +1463,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1487,8 +1479,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoTransactionDataset
-  
+  ConnectedLdoTransactionDataset
 
     
   </span>
@@ -1499,10 +1490,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1515,8 +1506,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoBuilder
-  
+  ConnectedLdoBuilder
 
     
   </span>
@@ -1527,10 +1517,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1543,8 +1533,7 @@
   <span class="md-ellipsis">
     
   
-    IConnectedLdoDataset
-  
+  IConnectedLdoDataset
 
     
   </span>
@@ -1555,10 +1544,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1571,8 +1560,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedPlugin
-  
+  ConnectedPlugin
 
     
   </span>
@@ -1583,10 +1571,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1599,8 +1587,7 @@
   <span class="md-ellipsis">
     
   
-    Resource
-  
+  Resource
 
     
   </span>
@@ -1611,10 +1598,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1627,8 +1614,7 @@
   <span class="md-ellipsis">
     
   
-    changeData
-  
+  changeData
 
     
   </span>
@@ -1639,10 +1625,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1655,8 +1641,7 @@
   <span class="md-ellipsis">
     
   
-    commitData
-  
+  commitData
 
     
   </span>
@@ -1667,10 +1652,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1683,8 +1668,7 @@
   <span class="md-ellipsis">
     
   
-    SuccessResult
-  
+  SuccessResult
 
     
   </span>
@@ -1695,10 +1679,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1711,8 +1695,7 @@
   <span class="md-ellipsis">
     
   
-    AbsentReadSuccess
-  
+  AbsentReadSuccess
 
     
   </span>
@@ -1723,10 +1706,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1739,8 +1722,7 @@
   <span class="md-ellipsis">
     
   
-    AggregateSuccess
-  
+  AggregateSuccess
 
     
   </span>
@@ -1751,10 +1733,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1767,8 +1749,7 @@
   <span class="md-ellipsis">
     
   
-    IgnoredInvalidUpdateSuccess
-  
+  IgnoredInvalidUpdateSuccess
 
     
   </span>
@@ -1779,10 +1760,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1795,8 +1776,7 @@
   <span class="md-ellipsis">
     
   
-    ReadSuccess
-  
+  ReadSuccess
 
     
   </span>
@@ -1807,10 +1787,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1823,8 +1803,7 @@
   <span class="md-ellipsis">
     
   
-    ResourceSuccess
-  
+  ResourceSuccess
 
     
   </span>
@@ -1835,10 +1814,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1851,8 +1830,7 @@
   <span class="md-ellipsis">
     
   
-    Unfetched
-  
+  Unfetched
 
     
   </span>
@@ -1863,10 +1841,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1879,8 +1857,7 @@
   <span class="md-ellipsis">
     
   
-    UpdateDefaultGraphSuccess
-  
+  UpdateDefaultGraphSuccess
 
     
   </span>
@@ -1891,10 +1868,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1907,8 +1884,7 @@
   <span class="md-ellipsis">
     
   
-    UpdateSuccess
-  
+  UpdateSuccess
 
     
   </span>
@@ -1919,10 +1895,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1935,8 +1911,7 @@
   <span class="md-ellipsis">
     
   
-    ErrorResult
-  
+  ErrorResult
 
     
   </span>
@@ -1947,10 +1922,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1963,8 +1938,7 @@
   <span class="md-ellipsis">
     
   
-    AggregateError
-  
+  AggregateError
 
     
   </span>
@@ -1975,10 +1949,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1991,8 +1965,7 @@
   <span class="md-ellipsis">
     
   
-    DisconnectedAttemptingReconnectError
-  
+  DisconnectedAttemptingReconnectError
 
     
   </span>
@@ -2003,10 +1976,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2019,8 +1992,7 @@
   <span class="md-ellipsis">
     
   
-    InvalidUriError
-  
+  InvalidUriError
 
     
   </span>
@@ -2031,10 +2003,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2047,8 +2019,7 @@
   <span class="md-ellipsis">
     
   
-    ResourceError
-  
+  ResourceError
 
     
   </span>
@@ -2059,10 +2030,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2075,8 +2046,7 @@
   <span class="md-ellipsis">
     
   
-    UnexpectedResourceError
-  
+  UnexpectedResourceError
 
     
   </span>
@@ -2087,10 +2057,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2103,8 +2073,7 @@
   <span class="md-ellipsis">
     
   
-    UnsupportedNotificationError
-  
+  UnsupportedNotificationError
 
     
   </span>
@@ -2115,18 +2084,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2171,8 +2141,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/connected-solid
-  
+  @ldo/connected-solid
 
     
   </span>
@@ -2188,21 +2157,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/connected-solid
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_5">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/connected-solid
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2215,8 +2184,7 @@
   <span class="md-ellipsis">
     
   
-    createSolidLdoDataset
-  
+  createSolidLdoDataset
 
     
   </span>
@@ -2227,10 +2195,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2243,8 +2211,7 @@
   <span class="md-ellipsis">
     
   
-    SolidResource
-  
+  SolidResource
 
     
   </span>
@@ -2255,10 +2222,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2271,8 +2238,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLeafUri
-  
+  SolidLeafUri
 
     
   </span>
@@ -2283,10 +2249,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2299,8 +2265,7 @@
   <span class="md-ellipsis">
     
   
-    SolidContainerUri
-  
+  SolidContainerUri
 
     
   </span>
@@ -2311,10 +2276,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2327,8 +2292,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLeaf
-  
+  SolidLeaf
 
     
   </span>
@@ -2339,10 +2303,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2355,8 +2319,7 @@
   <span class="md-ellipsis">
     
   
-    SolidContainer
-  
+  SolidContainer
 
     
   </span>
@@ -2367,18 +2330,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2441,8 +2405,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/solid-react
-  
+  @ldo/solid-react
 
     
   </span>
@@ -2458,21 +2421,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/solid-react
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_6">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/solid-react
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2485,8 +2448,7 @@
   <span class="md-ellipsis">
     
   
-    BrowserSolidLdoProvider
-  
+  BrowserSolidLdoProvider
 
     
   </span>
@@ -2497,10 +2459,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2513,8 +2475,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLdoProvider
-  
+  SolidLdoProvider
 
     
   </span>
@@ -2525,10 +2486,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2541,8 +2502,7 @@
   <span class="md-ellipsis">
     
   
-    useLdo
-  
+  useLdo
 
     
   </span>
@@ -2553,10 +2513,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2569,8 +2529,7 @@
   <span class="md-ellipsis">
     
   
-    useResource
-  
+  useResource
 
     
   </span>
@@ -2581,10 +2540,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2597,8 +2556,7 @@
   <span class="md-ellipsis">
     
   
-    useRootContainer
-  
+  useRootContainer
 
     
   </span>
@@ -2609,10 +2567,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2625,8 +2583,7 @@
   <span class="md-ellipsis">
     
   
-    useSolidAuth
-  
+  useSolidAuth
 
     
   </span>
@@ -2637,10 +2594,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2653,8 +2610,7 @@
   <span class="md-ellipsis">
     
   
-    useSubject
-  
+  useSubject
 
     
   </span>
@@ -2665,10 +2621,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2681,8 +2637,7 @@
   <span class="md-ellipsis">
     
   
-    useMatchSubject
-  
+  useMatchSubject
 
     
   </span>
@@ -2693,10 +2648,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2709,8 +2664,7 @@
   <span class="md-ellipsis">
     
   
-    useMatchObject
-  
+  useMatchObject
 
     
   </span>
@@ -2721,10 +2675,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2737,8 +2691,7 @@
   <span class="md-ellipsis">
     
   
-    useSubscribeToResource
-  
+  useSubscribeToResource
 
     
   </span>
@@ -2749,10 +2702,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2765,8 +2718,7 @@
   <span class="md-ellipsis">
     
   
-    useLinkQuery
-  
+  useLinkQuery
 
     
   </span>
@@ -2777,10 +2729,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2793,8 +2745,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeDataset
-  
+  useChangeDataset
 
     
   </span>
@@ -2805,10 +2756,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2821,8 +2772,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeSubject
-  
+  useChangeSubject
 
     
   </span>
@@ -2833,10 +2783,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2849,8 +2799,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeMatchSubject
-  
+  useChangeMatchSubject
 
     
   </span>
@@ -2861,10 +2810,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2877,8 +2826,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeMatchObject
-  
+  useChangeMatchObject
 
     
   </span>
@@ -2889,18 +2837,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -2945,8 +2895,7 @@
   <span class="md-ellipsis">
     
   
-    Blog
-  
+  Blog
 
     
   </span>
@@ -2962,21 +2911,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Blog
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Blog
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -3006,8 +2955,7 @@
   <span class="md-ellipsis">
     
   
-    Archive
-  
+  Archive
 
     
   </span>
@@ -3017,23 +2965,21 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Archive
-  
+  Archive
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -3044,8 +2990,7 @@
   <span class="md-ellipsis">
     
   
-    2025
-  
+  2025
 
     
   </span>
@@ -3056,18 +3001,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -3083,10 +3030,12 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -3095,16 +3044,16 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
   <a href="#changing-an-objects-id" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Changing an Object's Id
-      
+      </span>
     </span>
   </a>
   
@@ -3113,9 +3062,9 @@
         <li class="md-nav__item">
   <a href="#removing-an-object-connection" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Removing an Object Connection
-      
+      </span>
     </span>
   </a>
   
@@ -3124,9 +3073,9 @@
         <li class="md-nav__item">
   <a href="#deleting-an-entire-object" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Deleting an Entire Object
-      
+      </span>
     </span>
   </a>
   
@@ -3135,9 +3084,9 @@
         <li class="md-nav__item">
   <a href="#using-blank-nodes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Using Blank Nodes
-      
+      </span>
     </span>
   </a>
   
@@ -3146,9 +3095,9 @@
         <li class="md-nav__item">
   <a href="#writing-information-to-a-specific-graph" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Writing Information to a Specific Graph
-      
+      </span>
     </span>
   </a>
   
@@ -3158,9 +3107,9 @@
           <li class="md-nav__item">
   <a href="#jsonlddatasetproxywritegraphs" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        jsonldDatasetProxy(...).write(...graphs)
-      
+      <span class="md-typeset">
+        <code>jsonldDatasetProxy(...).write(...graphs)</code>
+      </span>
     </span>
   </a>
   
@@ -3169,9 +3118,9 @@
           <li class="md-nav__item">
   <a href="#writegraphsusingjsonlddatasetproxies" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        write(...graphs).using(...jsonldDatasetProxies)
-      
+      <span class="md-typeset">
+        <code>write(...graphs).using(...jsonldDatasetProxies)</code>
+      </span>
     </span>
   </a>
   
@@ -3180,9 +3129,9 @@
           <li class="md-nav__item">
   <a href="#writegraphsusingcopyjsonlddatasetproxies" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        write(...graphs).usingCopy(...jsonldDatasetProxies)
-      
+      <span class="md-typeset">
+        <code>write(...graphs).usingCopy(...jsonldDatasetProxies)</code>
+      </span>
     </span>
   </a>
   
@@ -3191,9 +3140,9 @@
           <li class="md-nav__item">
   <a href="#detecting-the-graph-of-specific-information" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Detecting the graph of specific information
-      
+      </span>
     </span>
   </a>
   
@@ -3207,9 +3156,9 @@
         <li class="md-nav__item">
   <a href="#managing-language-tags" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Managing Language Tags
-      
+      </span>
     </span>
   </a>
   
@@ -3219,9 +3168,9 @@
           <li class="md-nav__item">
   <a href="#language-preferences" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Language Preferences
-      
+      </span>
     </span>
   </a>
   
@@ -3230,9 +3179,9 @@
           <li class="md-nav__item">
   <a href="#setlanguagepreferenceslanguagepreferencesusingjsonlddatasetproxies" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        setLanguagePreferences(...languagePreferences).using(...jsonldDatasetProxies)
-      
+      <span class="md-typeset">
+        <code>setLanguagePreferences(...languagePreferences).using(...jsonldDatasetProxies)</code>
+      </span>
     </span>
   </a>
   
@@ -3241,9 +3190,9 @@
           <li class="md-nav__item">
   <a href="#setlanguagepreferenceslanguagepreferencesusingcopyjsonlddatasetproxies" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        setLanguagePreferences(...languagePreferences).usingCopy(...jsonldDatasetProxies)
-      
+      <span class="md-typeset">
+        <code>setLanguagePreferences(...languagePreferences).usingCopy(...jsonldDatasetProxies)</code>
+      </span>
     </span>
   </a>
   
@@ -3252,9 +3201,9 @@
           <li class="md-nav__item">
   <a href="#languageofjsonlddatasetproxy-key" class="md-nav__link">
     <span class="md-ellipsis">
-      
-        languageOf(jsonldDatasetProxy, key)
-      
+      <span class="md-typeset">
+        <code>languageOf(jsonldDatasetProxy, key)</code>
+      </span>
     </span>
   </a>
   
@@ -3277,9 +3226,9 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
-
 
   
   
@@ -3295,7 +3244,7 @@
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="sb">  @prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="sb">  example:Person1</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="sb">    foaf:name &quot;Alice&quot;^^xsd:string;</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="sb">    foaf:name "Alice"^^xsd:string;</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="sb">    foaf:bestFriend example:Person2.</span>
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="sb">  example:Person2</span>
@@ -3304,11 +3253,11 @@
 </span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">(</span>
 </span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">  </span><span class="nx">dataset</span><span class="p">,</span>
 </span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">  </span><span class="nx">PersonContext</span>
-</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">))</span>
-</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="nx">person</span><span class="p">[</span><span class="s2">&quot;@id&quot;</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;http://example.com/NewPersonId&quot;</span><span class="p">;</span>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">))</span>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="nx">person</span><span class="p">[</span><span class="s2">"@id"</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"http://example.com/NewPersonId"</span><span class="p">;</span>
 </span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">dataset</span><span class="p">.</span><span class="nx">toString</span><span class="p">());</span>
 </span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="c1">// &lt;http://example.com/Person2&gt; &lt;http://xmlns.com/foaf/0.1/bestFriend&gt; &lt;http://example.com/NewPersonId&gt; .</span>
-</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="c1">// &lt;http://example.com/NewPersonId&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Alice&quot; .</span>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="c1">// &lt;http://example.com/NewPersonId&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "Alice" .</span>
 </span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="c1">// &lt;http://example.com/NewPersonId&gt; &lt;http://xmlns.com/foaf/0.1/bestFriend&gt; &lt;http://example.com/Person2&gt; .</span>
 </span></code></pre></div>
 <h2 id="removing-an-object-connection">Removing an Object Connection</h2>
@@ -3319,21 +3268,21 @@
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="sb">  @prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .</span>
 </span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="sb">  example:Person1</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="sb">    foaf:name &quot;Alice&quot;^^xsd:string;</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="sb">    foaf:name "Alice"^^xsd:string;</span>
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="sb">    foaf:bestFriend example:Person2.</span>
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>
 </span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="sb">  example:Person2</span>
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="sb">    foaf:name &quot;Bob&quot;^^xsd:string;</span>
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="sb">    foaf:name "Bob"^^xsd:string;</span>
 </span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="sb">    foaf:bestFriend example:Person1.</span>
 </span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="sb">`</span><span class="p">);</span>
 </span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">(</span>
 </span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a><span class="w">  </span><span class="nx">dataset</span><span class="p">,</span>
 </span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="w">  </span><span class="nx">PersonContext</span>
-</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">));</span>
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">));</span>
 </span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="nx">person</span><span class="p">.</span><span class="nx">bestFriend</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">undefined</span><span class="p">;</span>
 </span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">dataset</span><span class="p">.</span><span class="nx">toString</span><span class="p">());</span>
-</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Alice&quot; .</span>
-</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a><span class="c1">// &lt;http://example.com/Person2&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Bob&quot; .</span>
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "Alice" .</span>
+</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a><span class="c1">// &lt;http://example.com/Person2&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "Bob" .</span>
 </span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a><span class="c1">// &lt;http://example.com/Person2&gt; &lt;http://xmlns.com/foaf/0.1/bestFriend&gt; &lt;http://example.com/Person1&gt; .</span>
 </span></code></pre></div>
 <h2 id="deleting-an-entire-object">Deleting an Entire Object</h2>
@@ -3344,20 +3293,20 @@
 </span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="sb">  @prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .</span>
 </span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>
 </span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="sb">  example:Person1</span>
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="sb">    foaf:name &quot;Alice&quot;^^xsd:string;</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="sb">    foaf:name "Alice"^^xsd:string;</span>
 </span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="sb">    foaf:bestFriend example:Person2.</span>
 </span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>
 </span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="sb">  example:Person2</span>
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="sb">    foaf:name &quot;Bob&quot;^^xsd:string;</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="sb">    foaf:name "Bob"^^xsd:string;</span>
 </span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="sb">    foaf:bestFriend example:Person1.</span>
 </span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="sb">`</span><span class="p">);</span>
 </span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">(</span>
 </span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="w">  </span><span class="nx">dataset</span><span class="p">,</span>
 </span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="w">  </span><span class="nx">PersonContext</span>
-</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">));</span>
-</span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="ow">delete</span><span class="w"> </span><span class="nx">person</span><span class="p">[</span><span class="s2">&quot;@id&quot;</span><span class="p">];</span>
+</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">));</span>
+</span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="ow">delete</span><span class="w"> </span><span class="nx">person</span><span class="p">[</span><span class="s2">"@id"</span><span class="p">];</span>
 </span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">dataset</span><span class="p">.</span><span class="nx">toString</span><span class="p">());</span>
-</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a><span class="c1">// &lt;http://example.com/Person2&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Bob&quot; .</span>
+</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a><span class="c1">// &lt;http://example.com/Person2&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "Bob" .</span>
 </span></code></pre></div></p>
 <h2 id="using-blank-nodes">Using Blank Nodes</h2>
 <p>If you want to create an object with a blankNode subject, simply omit the <code>@id</code> field when you're making the object.
@@ -3365,13 +3314,13 @@
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">(</span>
 </span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nx">dataset</span><span class="p">,</span>
 </span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span><span class="nx">PersonContext</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">));</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">));</span>
 </span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="nx">person</span><span class="p">.</span><span class="nx">bestFriend</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">  </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="kt">set</span><span class="p">(</span><span class="s2">&quot;Charlie&quot;</span><span class="p">),</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">  </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="kt">set</span><span class="p">(</span><span class="s2">"Charlie"</span><span class="p">),</span>
 </span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="p">};</span>
 </span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">dataset</span><span class="p">.</span><span class="nx">toString</span><span class="p">());</span>
 </span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/bestFriend&gt; _:b1 .</span>
-</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="c1">// _:b1 &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Charlie&quot; .</span>
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="c1">// _:b1 &lt;http://xmlns.com/foaf/0.1/name&gt; "Charlie" .</span>
 </span></code></pre></div></p>
 <p>If your dataset has blank nodes and you want to assign that blank node as a triple's object, you can retrieve it from the JSONLD Dataset Proxy and assign it.
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">dataset</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">serializedToDataset</span><span class="p">(</span><span class="sb">`</span>
@@ -3381,18 +3330,18 @@
 </span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>
 </span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="sb">  example:Person1</span>
 </span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="sb">    foaf:knows [</span>
-</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="sb">      foaf:name &quot;Alice&quot;^^xsd:string;</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="sb">      foaf:name "Alice"^^xsd:string;</span>
 </span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="sb">    ].</span>
 </span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="sb">`</span><span class="p">);</span>
 </span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">(</span>
 </span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="w">  </span><span class="nx">dataset</span><span class="p">,</span>
 </span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="w">  </span><span class="nx">PersonContext</span><span class="p">,</span>
-</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">));</span>
+</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">));</span>
 </span><span id="__span-4-15"><a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>
 </span><span id="__span-4-16"><a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a><span class="kd">const</span><span class="w"> </span><span class="nx">alice</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">person</span><span class="p">.</span><span class="nx">knows</span><span class="o">?</span><span class="p">.</span><span class="nx">toArray</span><span class="p">()[</span><span class="mf">0</span><span class="p">];</span>
 </span><span id="__span-4-17"><a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a><span class="nx">person</span><span class="p">.</span><span class="nx">bestFriend</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">alice</span><span class="p">;</span>
 </span><span id="__span-4-18"><a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">dataset</span><span class="p">.</span><span class="nx">toString</span><span class="p">());</span>
-</span><span id="__span-4-19"><a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a><span class="c1">// _:n3-0 &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Alice&quot; .</span>
+</span><span id="__span-4-19"><a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a><span class="c1">// _:n3-0 &lt;http://xmlns.com/foaf/0.1/name&gt; "Alice" .</span>
 </span><span id="__span-4-20"><a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/knows&gt; _:n3-0 .</span>
 </span><span id="__span-4-21"><a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/bestFriend&gt; _:n3-0 .</span>
 </span></code></pre></div></p>
@@ -3402,76 +3351,76 @@
 <h4 id="jsonlddatasetproxywritegraphs"><code>jsonldDatasetProxy(...).write(...graphs)</code></h4>
 <p>The write graph can be set upon creating a jsonld dataset proxy by using the <code>write</code> method. This method takes in any number of graphs.</p>
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">(</span><span class="nx">dataset</span><span class="p">,</span><span class="w"> </span><span class="nx">PersonContext</span><span class="p">)</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/ExampleGraph&quot;</span><span class="p">))</span>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">));</span>
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;Jack&quot;</span><span class="p">);</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="p">.</span><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/ExampleGraph"</span><span class="p">))</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">));</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"Jack"</span><span class="p">);</span>
 </span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">dataset</span><span class="p">.</span><span class="nx">toString</span><span class="p">());</span>
 </span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="c1">// Logs:</span>
-</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Jack&quot; &lt;http://example.com/ExampleGraph&gt; .</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "Jack" &lt;http://example.com/ExampleGraph&gt; .</span>
 </span></code></pre></div>
 <h3 id="writegraphsusingjsonlddatasetproxies"><code>write(...graphs).using(...jsonldDatasetProxies)</code></h3>
 <p>The <code>write(...).using(...)</code> function lets you define the graphs you wish to write to using specific jsonldDatasetProxies.</p>
-<div class="language-typescript highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="k">import</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">write</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;jsonld-dataset-proxy&quot;</span><span class="p">;</span>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="k">import</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">write</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"jsonld-dataset-proxy"</span><span class="p">;</span>
 </span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
 </span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">(</span>
 </span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">  </span><span class="nx">dataset</span><span class="p">,</span>
 </span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="w">  </span><span class="nx">PersonContext</span>
-</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">));</span>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">));</span>
 </span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="c1">// Now all additions with person1 will be on ExampleGraph1</span>
-</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/ExampleGraph1&quot;</span><span class="p">)).</span><span class="nx">using</span><span class="p">(</span><span class="nx">person1</span><span class="p">);</span>
-</span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;Jack&quot;</span><span class="p">);</span>
+</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/ExampleGraph1"</span><span class="p">)).</span><span class="nx">using</span><span class="p">(</span><span class="nx">person1</span><span class="p">);</span>
+</span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"Jack"</span><span class="p">);</span>
 </span><span id="__span-6-10"><a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="c1">// Now all additions with person1 will be on ExampleGraph2</span>
-</span><span id="__span-6-11"><a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/ExampleGraph2&quot;</span><span class="p">)).</span><span class="nx">using</span><span class="p">(</span><span class="nx">person1</span><span class="p">);</span>
-</span><span id="__span-6-12"><a id="__codelineno-6-12" name="__codelineno-6-12" href="#__codelineno-6-12"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;Spicer&quot;</span><span class="p">);</span>
+</span><span id="__span-6-11"><a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/ExampleGraph2"</span><span class="p">)).</span><span class="nx">using</span><span class="p">(</span><span class="nx">person1</span><span class="p">);</span>
+</span><span id="__span-6-12"><a id="__codelineno-6-12" name="__codelineno-6-12" href="#__codelineno-6-12"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"Spicer"</span><span class="p">);</span>
 </span><span id="__span-6-13"><a id="__codelineno-6-13" name="__codelineno-6-13" href="#__codelineno-6-13"></a>
 </span><span id="__span-6-14"><a id="__codelineno-6-14" name="__codelineno-6-14" href="#__codelineno-6-14"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">dataset</span><span class="p">.</span><span class="nx">toString</span><span class="p">());</span>
 </span><span id="__span-6-15"><a id="__codelineno-6-15" name="__codelineno-6-15" href="#__codelineno-6-15"></a><span class="c1">// Logs:</span>
-</span><span id="__span-6-16"><a id="__codelineno-6-16" name="__codelineno-6-16" href="#__codelineno-6-16"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Jack&quot; &lt;http://example.com/ExampleGraph1&gt; .</span>
-</span><span id="__span-6-17"><a id="__codelineno-6-17" name="__codelineno-6-17" href="#__codelineno-6-17"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Spicer&quot; &lt;http://example.com/ExampleGraph2&gt; .</span>
+</span><span id="__span-6-16"><a id="__codelineno-6-16" name="__codelineno-6-16" href="#__codelineno-6-16"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "Jack" &lt;http://example.com/ExampleGraph1&gt; .</span>
+</span><span id="__span-6-17"><a id="__codelineno-6-17" name="__codelineno-6-17" href="#__codelineno-6-17"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "Spicer" &lt;http://example.com/ExampleGraph2&gt; .</span>
 </span></code></pre></div>
 <p>The function also returns an <code>end</code> function that will reset the graph to what it was before. This is useful for nesting graph modifications.</p>
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">(</span>
 </span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">  </span><span class="nx">dataset</span><span class="p">,</span>
 </span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">  </span><span class="nx">PersonContext</span>
-</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">));</span>
-</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;default&quot;</span><span class="p">);</span>
-</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="kd">const</span><span class="w"> </span><span class="nx">end1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Graph1&quot;</span><span class="p">)).</span><span class="nx">using</span><span class="p">(</span><span class="nx">person1</span><span class="p">);</span>
-</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;1&quot;</span><span class="p">);</span>
-</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="kd">const</span><span class="w"> </span><span class="nx">end2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Graph2&quot;</span><span class="p">)).</span><span class="nx">using</span><span class="p">(</span><span class="nx">person1</span><span class="p">);</span>
-</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;2&quot;</span><span class="p">);</span>
-</span><span id="__span-7-10"><a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="kd">const</span><span class="w"> </span><span class="nx">end3</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Graph3&quot;</span><span class="p">)).</span><span class="nx">using</span><span class="p">(</span><span class="nx">person1</span><span class="p">);</span>
-</span><span id="__span-7-11"><a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;3&quot;</span><span class="p">);</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">));</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"default"</span><span class="p">);</span>
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="kd">const</span><span class="w"> </span><span class="nx">end1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Graph1"</span><span class="p">)).</span><span class="nx">using</span><span class="p">(</span><span class="nx">person1</span><span class="p">);</span>
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"1"</span><span class="p">);</span>
+</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="kd">const</span><span class="w"> </span><span class="nx">end2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Graph2"</span><span class="p">)).</span><span class="nx">using</span><span class="p">(</span><span class="nx">person1</span><span class="p">);</span>
+</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"2"</span><span class="p">);</span>
+</span><span id="__span-7-10"><a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="kd">const</span><span class="w"> </span><span class="nx">end3</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">write</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Graph3"</span><span class="p">)).</span><span class="nx">using</span><span class="p">(</span><span class="nx">person1</span><span class="p">);</span>
+</span><span id="__span-7-11"><a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"3"</span><span class="p">);</span>
 </span><span id="__span-7-12"><a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a><span class="nx">end3</span><span class="p">();</span>
-</span><span id="__span-7-13"><a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;2 again&quot;</span><span class="p">);</span>
+</span><span id="__span-7-13"><a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"2 again"</span><span class="p">);</span>
 </span><span id="__span-7-14"><a id="__codelineno-7-14" name="__codelineno-7-14" href="#__codelineno-7-14"></a><span class="nx">end2</span><span class="p">();</span>
-</span><span id="__span-7-15"><a id="__codelineno-7-15" name="__codelineno-7-15" href="#__codelineno-7-15"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;1 again&quot;</span><span class="p">);</span>
+</span><span id="__span-7-15"><a id="__codelineno-7-15" name="__codelineno-7-15" href="#__codelineno-7-15"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"1 again"</span><span class="p">);</span>
 </span><span id="__span-7-16"><a id="__codelineno-7-16" name="__codelineno-7-16" href="#__codelineno-7-16"></a><span class="nx">end1</span><span class="p">();</span>
-</span><span id="__span-7-17"><a id="__codelineno-7-17" name="__codelineno-7-17" href="#__codelineno-7-17"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;default again&quot;</span><span class="p">);</span>
+</span><span id="__span-7-17"><a id="__codelineno-7-17" name="__codelineno-7-17" href="#__codelineno-7-17"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"default again"</span><span class="p">);</span>
 </span><span id="__span-7-18"><a id="__codelineno-7-18" name="__codelineno-7-18" href="#__codelineno-7-18"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">dataset</span><span class="p">.</span><span class="nx">toString</span><span class="p">());</span>
 </span><span id="__span-7-19"><a id="__codelineno-7-19" name="__codelineno-7-19" href="#__codelineno-7-19"></a><span class="c1">// Logs:</span>
-</span><span id="__span-7-20"><a id="__codelineno-7-20" name="__codelineno-7-20" href="#__codelineno-7-20"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;default&quot; .</span>
-</span><span id="__span-7-21"><a id="__codelineno-7-21" name="__codelineno-7-21" href="#__codelineno-7-21"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;default again&quot; .</span>
-</span><span id="__span-7-22"><a id="__codelineno-7-22" name="__codelineno-7-22" href="#__codelineno-7-22"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;1&quot; &lt;http://example.com/Graph1&gt; .</span>
-</span><span id="__span-7-23"><a id="__codelineno-7-23" name="__codelineno-7-23" href="#__codelineno-7-23"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;1 again&quot; &lt;http://example.com/Graph1&gt; .</span>
-</span><span id="__span-7-24"><a id="__codelineno-7-24" name="__codelineno-7-24" href="#__codelineno-7-24"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;2&quot; &lt;http://example.com/Graph2&gt; .</span>
-</span><span id="__span-7-25"><a id="__codelineno-7-25" name="__codelineno-7-25" href="#__codelineno-7-25"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;2 again&quot; &lt;http://example.com/Graph2&gt; .</span>
-</span><span id="__span-7-26"><a id="__codelineno-7-26" name="__codelineno-7-26" href="#__codelineno-7-26"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;3&quot; &lt;http://example.com/Graph3&gt; .</span>
+</span><span id="__span-7-20"><a id="__codelineno-7-20" name="__codelineno-7-20" href="#__codelineno-7-20"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "default" .</span>
+</span><span id="__span-7-21"><a id="__codelineno-7-21" name="__codelineno-7-21" href="#__codelineno-7-21"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "default again" .</span>
+</span><span id="__span-7-22"><a id="__codelineno-7-22" name="__codelineno-7-22" href="#__codelineno-7-22"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "1" &lt;http://example.com/Graph1&gt; .</span>
+</span><span id="__span-7-23"><a id="__codelineno-7-23" name="__codelineno-7-23" href="#__codelineno-7-23"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "1 again" &lt;http://example.com/Graph1&gt; .</span>
+</span><span id="__span-7-24"><a id="__codelineno-7-24" name="__codelineno-7-24" href="#__codelineno-7-24"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "2" &lt;http://example.com/Graph2&gt; .</span>
+</span><span id="__span-7-25"><a id="__codelineno-7-25" name="__codelineno-7-25" href="#__codelineno-7-25"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "2 again" &lt;http://example.com/Graph2&gt; .</span>
+</span><span id="__span-7-26"><a id="__codelineno-7-26" name="__codelineno-7-26" href="#__codelineno-7-26"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "3" &lt;http://example.com/Graph3&gt; .</span>
 </span></code></pre></div>
 <h3 id="writegraphsusingcopyjsonlddatasetproxies"><code>write(...graphs).usingCopy(...jsonldDatasetProxies)</code></h3>
 <p>If you would like a new variable to write to without modifying the original Jsonld Dataset Proxy, you can use <code>write(...).usingCopy(...)</code>.</p>
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">person1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">(</span>
 </span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">  </span><span class="nx">dataset</span><span class="p">,</span>
 </span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">  </span><span class="nx">PersonContext</span>
-</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Person1&quot;</span><span class="p">));</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="p">).</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IPerson</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Person1"</span><span class="p">));</span>
 </span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="kd">const</span><span class="w"> </span><span class="p">[</span><span class="nx">person1WritingToNewGraph</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">write</span><span class="p">(</span>
-</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">  </span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/NewGraph&quot;</span><span class="p">)</span>
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">  </span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/NewGraph"</span><span class="p">)</span>
 </span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="p">).</span><span class="nx">usingCopy</span><span class="p">(</span><span class="nx">person1</span><span class="p">);</span>
-</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="nx">person1WritingToNewGraph</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;Brandon&quot;</span><span class="p">);</span>
-</span><span id="__span-8-9"><a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;Sanderson&quot;</span><span class="p">);</span>
+</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="nx">person1WritingToNewGraph</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"Brandon"</span><span class="p">);</span>
+</span><span id="__span-8-9"><a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="nx">person1</span><span class="p">.</span><span class="nx">name</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"Sanderson"</span><span class="p">);</span>
 </span><span id="__span-8-10"><a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">dataset</span><span class="p">.</span><span class="nx">toString</span><span class="p">());</span>
 </span><span id="__span-8-11"><a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a><span class="c1">// Logs:</span>
-</span><span id="__span-8-12"><a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Brandon&quot; &lt;http://example.com/NewGraph&gt; .</span>
-</span><span id="__span-8-13"><a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; &quot;Sanderson&quot; .</span>
+</span><span id="__span-8-12"><a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "Brandon" &lt;http://example.com/NewGraph&gt; .</span>
+</span><span id="__span-8-13"><a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a><span class="c1">// &lt;http://example.com/Person1&gt; &lt;http://xmlns.com/foaf/0.1/name&gt; "Sanderson" .</span>
 </span></code></pre></div>
 <h3 id="detecting-the-graph-of-specific-information">Detecting the graph of specific information</h3>
 <p>The graph of specific information can be detected using the <code>graphOf(subject, predicate, object)</code> function. The <code>graphOf</code> function takes in two to three arguments.</p>
@@ -3480,8 +3429,8 @@
 <li><code>predicate</code>: A string key</li>
 <li><code>object?</code>: An optional parameter that represents the direct object of a statement. This could be a Jsonld Dataset Proxy or a value to differentiate the part of an LdSet to check.</li>
 </ul>
-<div class="language-typescript highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="nx">graphOf</span><span class="p">(</span><span class="nx">person</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;name&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;Bob&quot;</span><span class="p">);</span><span class="w"> </span><span class="c1">// returns defaultGraph()</span>
-</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="nx">graphOf</span><span class="p">(</span><span class="nx">person</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;age&quot;</span><span class="p">);</span><span class="w"> </span><span class="c1">// returns defaultGraph()</span>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="nx">graphOf</span><span class="p">(</span><span class="nx">person</span><span class="p">,</span><span class="w"> </span><span class="s2">"name"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Bob"</span><span class="p">);</span><span class="w"> </span><span class="c1">// returns defaultGraph()</span>
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="nx">graphOf</span><span class="p">(</span><span class="nx">person</span><span class="p">,</span><span class="w"> </span><span class="s2">"age"</span><span class="p">);</span><span class="w"> </span><span class="c1">// returns defaultGraph()</span>
 </span></code></pre></div>
 <h2 id="managing-language-tags">Managing Language Tags</h2>
 <p>RDF includes a special attribute for string literals called a <a href="https://www.w3.org/TR/rdf11-concepts/#section-Graph-Literal">language tag</a>. Language tags let developers provide string representations for many different translations and JSON-LD Dataset Proxy helps you manage them.</p>
@@ -3494,15 +3443,15 @@
 </span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="sb">  @prefix ns: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .</span>
 </span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>
 </span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="sb">  example:Hospital</span>
-</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="sb">    rdfs:label &quot;Hospital&quot;^^ns:langString;</span>
-</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="sb">    rdfs:label &quot;Hôpital&quot;@fr;</span>
-</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a><span class="sb">    rdfs:label &quot;병원&quot;@ko;</span>
-</span><span id="__span-10-11"><a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a><span class="sb">    rdfs:description &quot;Heals patients&quot;^^ns:langString;</span>
-</span><span id="__span-10-12"><a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a><span class="sb">    rdfs:description &quot;Has doctors&quot;^^ns:langString;</span>
-</span><span id="__span-10-13"><a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a><span class="sb">    rdfs:description &quot;Guérit les malades&quot;@fr;</span>
-</span><span id="__span-10-14"><a id="__codelineno-10-14" name="__codelineno-10-14" href="#__codelineno-10-14"></a><span class="sb">    rdfs:description &quot;A des médecins&quot;@fr;</span>
-</span><span id="__span-10-15"><a id="__codelineno-10-15" name="__codelineno-10-15" href="#__codelineno-10-15"></a><span class="sb">    rdfs:description &quot;환자를 치료하다&quot;@ko;</span>
-</span><span id="__span-10-16"><a id="__codelineno-10-16" name="__codelineno-10-16" href="#__codelineno-10-16"></a><span class="sb">    rdfs:description &quot;의사 있음&quot;@ko.</span>
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="sb">    rdfs:label "Hospital"^^ns:langString;</span>
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="sb">    rdfs:label "Hôpital"@fr;</span>
+</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a><span class="sb">    rdfs:label "병원"@ko;</span>
+</span><span id="__span-10-11"><a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a><span class="sb">    rdfs:description "Heals patients"^^ns:langString;</span>
+</span><span id="__span-10-12"><a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a><span class="sb">    rdfs:description "Has doctors"^^ns:langString;</span>
+</span><span id="__span-10-13"><a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a><span class="sb">    rdfs:description "Guérit les malades"@fr;</span>
+</span><span id="__span-10-14"><a id="__codelineno-10-14" name="__codelineno-10-14" href="#__codelineno-10-14"></a><span class="sb">    rdfs:description "A des médecins"@fr;</span>
+</span><span id="__span-10-15"><a id="__codelineno-10-15" name="__codelineno-10-15" href="#__codelineno-10-15"></a><span class="sb">    rdfs:description "환자를 치료하다"@ko;</span>
+</span><span id="__span-10-16"><a id="__codelineno-10-16" name="__codelineno-10-16" href="#__codelineno-10-16"></a><span class="sb">    rdfs:description "의사 있음"@ko.</span>
 </span><span id="__span-10-17"><a id="__codelineno-10-17" name="__codelineno-10-17" href="#__codelineno-10-17"></a><span class="sb">`</span><span class="p">;</span>
 </span><span id="__span-10-18"><a id="__codelineno-10-18" name="__codelineno-10-18" href="#__codelineno-10-18"></a>
 </span><span id="__span-10-19"><a id="__codelineno-10-19" name="__codelineno-10-19" href="#__codelineno-10-19"></a><span class="c1">// Typescript Typing</span>
@@ -3514,13 +3463,13 @@
 </span><span id="__span-10-25"><a id="__codelineno-10-25" name="__codelineno-10-25" href="#__codelineno-10-25"></a><span class="c1">// Define JSON-LD Context</span>
 </span><span id="__span-10-26"><a id="__codelineno-10-26" name="__codelineno-10-26" href="#__codelineno-10-26"></a><span class="kd">const</span><span class="w"> </span><span class="nx">PersonContext</span><span class="o">:</span><span class="w"> </span><span class="kt">ContextDefinition</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-10-27"><a id="__codelineno-10-27" name="__codelineno-10-27" href="#__codelineno-10-27"></a><span class="w">  </span><span class="nx">label</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-10-28"><a id="__codelineno-10-28" name="__codelineno-10-28" href="#__codelineno-10-28"></a><span class="w">    </span><span class="s2">&quot;@id&quot;</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;http://www.w3.org/2000/01/rdf-schema#label&quot;</span><span class="p">,</span>
-</span><span id="__span-10-29"><a id="__codelineno-10-29" name="__codelineno-10-29" href="#__codelineno-10-29"></a><span class="w">    </span><span class="s2">&quot;@type&quot;</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;http://www.w3.org/1999/02/22-rdf-syntax-ns#langString&quot;</span><span class="p">,</span>
+</span><span id="__span-10-28"><a id="__codelineno-10-28" name="__codelineno-10-28" href="#__codelineno-10-28"></a><span class="w">    </span><span class="s2">"@id"</span><span class="o">:</span><span class="w"> </span><span class="s2">"http://www.w3.org/2000/01/rdf-schema#label"</span><span class="p">,</span>
+</span><span id="__span-10-29"><a id="__codelineno-10-29" name="__codelineno-10-29" href="#__codelineno-10-29"></a><span class="w">    </span><span class="s2">"@type"</span><span class="o">:</span><span class="w"> </span><span class="s2">"http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"</span><span class="p">,</span>
 </span><span id="__span-10-30"><a id="__codelineno-10-30" name="__codelineno-10-30" href="#__codelineno-10-30"></a><span class="w">  </span><span class="p">},</span>
 </span><span id="__span-10-31"><a id="__codelineno-10-31" name="__codelineno-10-31" href="#__codelineno-10-31"></a><span class="w">  </span><span class="nx">description</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-10-32"><a id="__codelineno-10-32" name="__codelineno-10-32" href="#__codelineno-10-32"></a><span class="w">    </span><span class="s2">&quot;@id&quot;</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;http://www.w3.org/2000/01/rdf-schema#description&quot;</span><span class="p">,</span>
-</span><span id="__span-10-33"><a id="__codelineno-10-33" name="__codelineno-10-33" href="#__codelineno-10-33"></a><span class="w">    </span><span class="s2">&quot;@type&quot;</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;http://www.w3.org/1999/02/22-rdf-syntax-ns#langString&quot;</span><span class="p">,</span>
-</span><span id="__span-10-34"><a id="__codelineno-10-34" name="__codelineno-10-34" href="#__codelineno-10-34"></a><span class="w">    </span><span class="s2">&quot;@container&quot;</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;@set&quot;</span><span class="p">,</span>
+</span><span id="__span-10-32"><a id="__codelineno-10-32" name="__codelineno-10-32" href="#__codelineno-10-32"></a><span class="w">    </span><span class="s2">"@id"</span><span class="o">:</span><span class="w"> </span><span class="s2">"http://www.w3.org/2000/01/rdf-schema#description"</span><span class="p">,</span>
+</span><span id="__span-10-33"><a id="__codelineno-10-33" name="__codelineno-10-33" href="#__codelineno-10-33"></a><span class="w">    </span><span class="s2">"@type"</span><span class="o">:</span><span class="w"> </span><span class="s2">"http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"</span><span class="p">,</span>
+</span><span id="__span-10-34"><a id="__codelineno-10-34" name="__codelineno-10-34" href="#__codelineno-10-34"></a><span class="w">    </span><span class="s2">"@container"</span><span class="o">:</span><span class="w"> </span><span class="s2">"@set"</span><span class="p">,</span>
 </span><span id="__span-10-35"><a id="__codelineno-10-35" name="__codelineno-10-35" href="#__codelineno-10-35"></a><span class="w">  </span><span class="p">},</span>
 </span><span id="__span-10-36"><a id="__codelineno-10-36" name="__codelineno-10-36" href="#__codelineno-10-36"></a><span class="p">};</span>
 </span></code></pre></div>
@@ -3530,52 +3479,52 @@
 <p>For read operations, the JSON-LD Dataset Proxy will search for values in order of the preference. Write operations will choose the first language in the language preference, unless that language is <code>@other</code>, in which case it will choose the next language.</p>
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c1">// Read Spansih first, then Korean, then language strings with no language</span>
 </span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="c1">// New writes are in Spanish</span>
-</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="p">[</span><span class="s2">&quot;es&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;ko&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;@none&quot;</span><span class="p">]</span>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="p">[</span><span class="s2">"es"</span><span class="p">,</span><span class="w"> </span><span class="s2">"ko"</span><span class="p">,</span><span class="w"> </span><span class="s2">"@none"</span><span class="p">]</span>
 </span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>
 </span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="c1">// Read any language other than french, then french</span>
 </span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="c1">// New writes are in French</span>
-</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="p">[</span><span class="s2">&quot;@other&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;fr&quot;</span><span class="p">]</span>
+</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="p">[</span><span class="s2">"@other"</span><span class="p">,</span><span class="w"> </span><span class="s2">"fr"</span><span class="p">]</span>
 </span></code></pre></div>
 <p>Language preferences can be set when a JSON-LD Dataset Proxy is created using the <code>setLanguagePreferences</code> method.</p>
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="c1">// Create a dataset loaded with initial data</span>
 </span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">dataset</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">serializedToDataset</span><span class="p">(</span><span class="nx">initialData</span><span class="p">);</span>
 </span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="c1">// Make a JSONLD Dataset Proxy</span>
 </span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="kd">const</span><span class="w"> </span><span class="nx">hospitalInfo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">jsonldDatasetProxy</span><span class="p">(</span><span class="nx">dataset</span><span class="p">,</span><span class="w"> </span><span class="nx">PersonContext</span><span class="p">)</span>
-</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="w">  </span><span class="p">.</span><span class="nx">setLanguagePreferences</span><span class="p">(</span><span class="s2">&quot;es&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;ko&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;@none&quot;</span><span class="p">)</span>
-</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IThing</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">&quot;http://example.com/Hospital&quot;</span><span class="p">));</span>
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="w">  </span><span class="p">.</span><span class="nx">setLanguagePreferences</span><span class="p">(</span><span class="s2">"es"</span><span class="p">,</span><span class="w"> </span><span class="s2">"ko"</span><span class="p">,</span><span class="w"> </span><span class="s2">"@none"</span><span class="p">)</span>
+</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="w">  </span><span class="p">.</span><span class="nx">fromSubject</span><span class="o">&lt;</span><span class="nx">IThing</span><span class="o">&gt;</span><span class="p">(</span><span class="nx">namedNode</span><span class="p">(</span><span class="s2">"http://example.com/Hospital"</span><span class="p">));</span>
 </span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a>
-</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">label</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs &quot;병원&quot;</span>
-</span><span id="__span-12-9"><a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">size</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs &quot;2&quot; for the 2 korean entries</span>
-</span><span id="__span-12-10"><a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">toArray</span><span class="p">()[</span><span class="mf">0</span><span class="p">]);</span><span class="w"> </span><span class="c1">// Logs &quot;환자를 치료하다&quot;</span>
-</span><span id="__span-12-11"><a id="__codelineno-12-11" name="__codelineno-12-11" href="#__codelineno-12-11"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">toArray</span><span class="p">()[</span><span class="mf">1</span><span class="p">]);</span><span class="w"> </span><span class="c1">// Logs &quot;의사 있음&quot;</span>
+</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">label</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs "병원"</span>
+</span><span id="__span-12-9"><a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">size</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs "2" for the 2 korean entries</span>
+</span><span id="__span-12-10"><a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">toArray</span><span class="p">()[</span><span class="mf">0</span><span class="p">]);</span><span class="w"> </span><span class="c1">// Logs "환자를 치료하다"</span>
+</span><span id="__span-12-11"><a id="__codelineno-12-11" name="__codelineno-12-11" href="#__codelineno-12-11"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">toArray</span><span class="p">()[</span><span class="mf">1</span><span class="p">]);</span><span class="w"> </span><span class="c1">// Logs "의사 있음"</span>
 </span><span id="__span-12-12"><a id="__codelineno-12-12" name="__codelineno-12-12" href="#__codelineno-12-12"></a>
 </span><span id="__span-12-13"><a id="__codelineno-12-13" name="__codelineno-12-13" href="#__codelineno-12-13"></a><span class="c1">// Adds a string to the description in spanish, because spanish if the first</span>
 </span><span id="__span-12-14"><a id="__codelineno-12-14" name="__codelineno-12-14" href="#__codelineno-12-14"></a><span class="c1">// language in the language preference</span>
-</span><span id="__span-12-15"><a id="__codelineno-12-15" name="__codelineno-12-15" href="#__codelineno-12-15"></a><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;Cura a las pacientes&quot;</span><span class="p">);</span>
+</span><span id="__span-12-15"><a id="__codelineno-12-15" name="__codelineno-12-15" href="#__codelineno-12-15"></a><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"Cura a las pacientes"</span><span class="p">);</span>
 </span><span id="__span-12-16"><a id="__codelineno-12-16" name="__codelineno-12-16" href="#__codelineno-12-16"></a>
 </span><span id="__span-12-17"><a id="__codelineno-12-17" name="__codelineno-12-17" href="#__codelineno-12-17"></a><span class="c1">// Now that a spanish entry exists, JSON-LD dataset proxy focuses on that</span>
-</span><span id="__span-12-18"><a id="__codelineno-12-18" name="__codelineno-12-18" href="#__codelineno-12-18"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">size</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs &quot;1&quot; for the 1 spanish entry</span>
-</span><span id="__span-12-19"><a id="__codelineno-12-19" name="__codelineno-12-19" href="#__codelineno-12-19"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">toArray</span><span class="p">()[</span><span class="mf">0</span><span class="p">]);</span><span class="w"> </span><span class="c1">// Logs &quot;Cura a las pacientes&quot;</span>
+</span><span id="__span-12-18"><a id="__codelineno-12-18" name="__codelineno-12-18" href="#__codelineno-12-18"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">size</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs "1" for the 1 spanish entry</span>
+</span><span id="__span-12-19"><a id="__codelineno-12-19" name="__codelineno-12-19" href="#__codelineno-12-19"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">description</span><span class="p">.</span><span class="nx">toArray</span><span class="p">()[</span><span class="mf">0</span><span class="p">]);</span><span class="w"> </span><span class="c1">// Logs "Cura a las pacientes"</span>
 </span></code></pre></div>
 <h3 id="setlanguagepreferenceslanguagepreferencesusingjsonlddatasetproxies"><code>setLanguagePreferences(...languagePreferences).using(...jsonldDatasetProxies)</code></h3>
 <p>The <code>setLanguagePreferences(...).using(...)</code> function sets the language preferences for a set of JSON-LD Dataset Proxies. It follows roughly the same paridigms as the <code>write(...).using(...)</code> function.</p>
-<div class="language-typescript highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">setLanguagePreferences</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;jsonld-dataset-proxy&quot;</span><span class="p">;</span>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">setLanguagePreferences</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"jsonld-dataset-proxy"</span><span class="p">;</span>
 </span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>
-</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="nx">setLanguagePreferences</span><span class="p">(</span><span class="s2">&quot;fr&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;ko&quot;</span><span class="p">).</span><span class="nx">using</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">);</span>
-</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">label</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs &quot;Hôpital&quot;</span>
-</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="nx">setLanguagePreferences</span><span class="p">(</span><span class="s2">&quot;@none&quot;</span><span class="p">).</span><span class="nx">using</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">);</span>
-</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">label</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs &quot;Hospital&quot;</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="nx">setLanguagePreferences</span><span class="p">(</span><span class="s2">"fr"</span><span class="p">,</span><span class="w"> </span><span class="s2">"ko"</span><span class="p">).</span><span class="nx">using</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">);</span>
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">label</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs "Hôpital"</span>
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="nx">setLanguagePreferences</span><span class="p">(</span><span class="s2">"@none"</span><span class="p">).</span><span class="nx">using</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">);</span>
+</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">.</span><span class="nx">label</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs "Hospital"</span>
 </span></code></pre></div>
 <h3 id="setlanguagepreferenceslanguagepreferencesusingcopyjsonlddatasetproxies"><code>setLanguagePreferences(...languagePreferences).usingCopy(...jsonldDatasetProxies)</code></h3>
 <p>The <code>setLanguagePreferences(...).usingCopy(...)</code> function returns a copy of the provided JSON-LD Dataset Proxies with the given language preferences. It follows roughly the same paridigms as the <code>write(...).usingCopy(...)</code> function.</p>
-<div class="language-typescript highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">setLanguagePreferences</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;jsonld-dataset-proxy&quot;</span><span class="p">;</span>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">setLanguagePreferences</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"jsonld-dataset-proxy"</span><span class="p">;</span>
 </span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>
 </span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="c1">// ...</span>
 </span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>
-</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a><span class="kd">const</span><span class="w"> </span><span class="p">[</span><span class="nx">frenchPreference</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">setLanguagePreferences</span><span class="p">(</span><span class="s2">&quot;fr&quot;</span><span class="p">).</span><span class="nx">usingCopy</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">);</span>
-</span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a><span class="kd">const</span><span class="w"> </span><span class="p">[</span><span class="nx">koreanPreference</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">setLanguagePreferences</span><span class="p">(</span><span class="s2">&quot;ko&quot;</span><span class="p">).</span><span class="nx">usingCopy</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">);</span>
-</span><span id="__span-14-7"><a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">frenchPreference</span><span class="p">.</span><span class="nx">label</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs &quot;Hôpital&quot;</span>
-</span><span id="__span-14-8"><a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">koreanPreference</span><span class="p">.</span><span class="nx">label</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs &quot;병원&quot;</span>
+</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a><span class="kd">const</span><span class="w"> </span><span class="p">[</span><span class="nx">frenchPreference</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">setLanguagePreferences</span><span class="p">(</span><span class="s2">"fr"</span><span class="p">).</span><span class="nx">usingCopy</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">);</span>
+</span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a><span class="kd">const</span><span class="w"> </span><span class="p">[</span><span class="nx">koreanPreference</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">setLanguagePreferences</span><span class="p">(</span><span class="s2">"ko"</span><span class="p">).</span><span class="nx">usingCopy</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">);</span>
+</span><span id="__span-14-7"><a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">frenchPreference</span><span class="p">.</span><span class="nx">label</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs "Hôpital"</span>
+</span><span id="__span-14-8"><a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">koreanPreference</span><span class="p">.</span><span class="nx">label</span><span class="p">);</span><span class="w"> </span><span class="c1">// Logs "병원"</span>
 </span></code></pre></div>
 <h3 id="languageofjsonlddatasetproxy-key"><code>languageOf(jsonldDatasetProxy, key)</code></h3>
 <p>The <code>languageOf</code> function lets you view and modify the languages more directly. <code>languageOf</code> takes two properties:</p>
@@ -3584,30 +3533,32 @@
 <li><code>key</code>: A key on the JSON-LD dataset proxy pointing to a language string.</li>
 </ul>
 <p>It returns a mapping of languages to strings or sets of strings depending on the cardinality of the JSON-LD context.</p>
-<div class="language-typescript highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">labelLanguages</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">languagesOf</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;label&quot;</span><span class="p">);</span>
-</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="c1">// labelLanguages: { &#39;@none&#39;: &#39;Hospital&#39;, fr: &#39;Hôpital&#39;, ko: &#39;병원&#39; }</span>
-</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="kd">const</span><span class="w"> </span><span class="nx">descriptionLanguages</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">languagesOf</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;description&quot;</span><span class="p">);</span>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">labelLanguages</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">languagesOf</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">,</span><span class="w"> </span><span class="s2">"label"</span><span class="p">);</span>
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="c1">// labelLanguages: { '@none': 'Hospital', fr: 'Hôpital', ko: '병원' }</span>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="kd">const</span><span class="w"> </span><span class="nx">descriptionLanguages</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">languagesOf</span><span class="p">(</span><span class="nx">hospitalInfo</span><span class="p">,</span><span class="w"> </span><span class="s2">"description"</span><span class="p">);</span>
 </span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="c1">// descriptionLanguages:</span>
 </span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="c1">// {</span>
-</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a><span class="c1">//   &#39;@none&#39;: Set(2) { &#39;Heals patients&#39;, &#39;Has doctors&#39; },</span>
-</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="c1">//   fr: Set(2) { &#39;Guérit les malades&#39;, &#39;A des médecins&#39; },</span>
-</span><span id="__span-15-8"><a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a><span class="c1">//   ko: Set(2) { &#39;환자를 치료하다&#39;, &#39;의사 있음&#39; }</span>
+</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a><span class="c1">//   '@none': Set(2) { 'Heals patients', 'Has doctors' },</span>
+</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="c1">//   fr: Set(2) { 'Guérit les malades', 'A des médecins' },</span>
+</span><span id="__span-15-8"><a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a><span class="c1">//   ko: Set(2) { '환자를 치료하다', '의사 있음' }</span>
 </span><span id="__span-15-9"><a id="__codelineno-15-9" name="__codelineno-15-9" href="#__codelineno-15-9"></a><span class="c1">// }</span>
 </span></code></pre></div>
 <p>You can also modify languauages by changing the mappings. Mappings with sets of strings follow the JavaScript <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"><code>Set</code> interface</a>.</p>
 <div class="language-typescript highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="c1">// Adds a Chinese label</span>
-</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="nx">labelLanguages</span><span class="p">.</span><span class="nx">zh</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;医院&quot;</span><span class="p">;</span>
-</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a><span class="c1">// Changes the no-language label from to &quot;Super Hospital&quot;</span>
-</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a><span class="nx">labelLanguages</span><span class="p">[</span><span class="s2">&quot;@none&quot;</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;Super Hospital&quot;</span><span class="p">;</span>
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="nx">labelLanguages</span><span class="p">.</span><span class="nx">zh</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"医院"</span><span class="p">;</span>
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a><span class="c1">// Changes the no-language label from to "Super Hospital"</span>
+</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a><span class="nx">labelLanguages</span><span class="p">[</span><span class="s2">"@none"</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Super Hospital"</span><span class="p">;</span>
 </span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a><span class="c1">// Removes the French label</span>
 </span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a><span class="ow">delete</span><span class="w"> </span><span class="nx">labelLanguages</span><span class="p">.</span><span class="nx">fr</span><span class="p">;</span>
 </span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a><span class="c1">// Adds a Hindi description</span>
-</span><span id="__span-16-8"><a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a><span class="nx">descriptionLanguages</span><span class="p">.</span><span class="nx">hi</span><span class="o">?</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">&quot;रोगियों को ठीक करता है&quot;</span><span class="p">);</span>
-</span><span id="__span-16-9"><a id="__codelineno-16-9" name="__codelineno-16-9" href="#__codelineno-16-9"></a><span class="c1">// Checks to see if the korean label contains &quot;의사 있음&quot;</span>
-</span><span id="__span-16-10"><a id="__codelineno-16-10" name="__codelineno-16-10" href="#__codelineno-16-10"></a><span class="nx">descriptionLanguages</span><span class="p">.</span><span class="nx">ko</span><span class="o">?</span><span class="p">.</span><span class="nx">has</span><span class="p">(</span><span class="s2">&quot;의사 있음&quot;</span><span class="p">);</span><span class="w"> </span><span class="c1">// returns true</span>
-</span><span id="__span-16-11"><a id="__codelineno-16-11" name="__codelineno-16-11" href="#__codelineno-16-11"></a><span class="c1">// Removes &quot;Has Doctors&quot; from the no-language description</span>
-</span><span id="__span-16-12"><a id="__codelineno-16-12" name="__codelineno-16-12" href="#__codelineno-16-12"></a><span class="nx">descriptionLanguages</span><span class="p">[</span><span class="s2">&quot;@none&quot;</span><span class="p">]</span><span class="o">?</span><span class="p">.</span><span class="ow">delete</span><span class="p">(</span><span class="s2">&quot;Has Doctors&quot;</span><span class="p">);</span>
+</span><span id="__span-16-8"><a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a><span class="nx">descriptionLanguages</span><span class="p">.</span><span class="nx">hi</span><span class="o">?</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="s2">"रोगियों को ठीक करता है"</span><span class="p">);</span>
+</span><span id="__span-16-9"><a id="__codelineno-16-9" name="__codelineno-16-9" href="#__codelineno-16-9"></a><span class="c1">// Checks to see if the korean label contains "의사 있음"</span>
+</span><span id="__span-16-10"><a id="__codelineno-16-10" name="__codelineno-16-10" href="#__codelineno-16-10"></a><span class="nx">descriptionLanguages</span><span class="p">.</span><span class="nx">ko</span><span class="o">?</span><span class="p">.</span><span class="nx">has</span><span class="p">(</span><span class="s2">"의사 있음"</span><span class="p">);</span><span class="w"> </span><span class="c1">// returns true</span>
+</span><span id="__span-16-11"><a id="__codelineno-16-11" name="__codelineno-16-11" href="#__codelineno-16-11"></a><span class="c1">// Removes "Has Doctors" from the no-language description</span>
+</span><span id="__span-16-12"><a id="__codelineno-16-12" name="__codelineno-16-12" href="#__codelineno-16-12"></a><span class="nx">descriptionLanguages</span><span class="p">[</span><span class="s2">"@none"</span><span class="p">]</span><span class="o">?</span><span class="p">.</span><span class="ow">delete</span><span class="p">(</span><span class="s2">"Has Doctors"</span><span class="p">);</span>
 </span></code></pre></div>
+
+
 
 
 
@@ -3691,8 +3642,8 @@
   </div>
   
     Documentation made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
     </a>
   
 </div>
@@ -3702,7 +3653,7 @@
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -3710,10 +3661,15 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.sections", "navigation.indexes", "navigation.footer", "toc.follow", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"current": "1.0.0-alpha.X", "provider": "mike"}}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.instant","navigation.tracking","navigation.sections","navigation.indexes","navigation.footer","toc.follow","search.suggest","search.highlight"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"current":"1.0.0-alpha.X","provider":"mike"}}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.6e080b7b.min.js"></script>
+      
       
     
   </body>

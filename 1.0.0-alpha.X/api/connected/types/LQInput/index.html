@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -13,11 +15,13 @@
       
       
       
+      
+      
         
       
       
       <link rel="icon" href="../../../../assets/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+      <meta name="generator" content="zensical-0.1.6">
     
     
       
@@ -25,10 +29,16 @@
       
     
     
-      <link rel="stylesheet" href="../../../../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      <link rel="stylesheet" href="../../../../assets/stylesheets/classic/main.616b03a6.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
       
       
 
@@ -42,12 +52,12 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
-    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -58,6 +68,8 @@
   
     
     
+      
+    
     
     
     
@@ -66,14 +78,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#type-alias-lqinputtype" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -92,12 +101,13 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href="../../../.." title="Linked Data Objects (LDO)" class="md-header__button md-logo" aria-label="Linked Data Objects (LDO)" data-md-component="logo">
       
-  <img src="../../../../assets/Logo-40.png" alt="logo">
+  <img src="../../../../assets/Logo-40.png" alt="Linked Data Objects (LDO)">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -117,23 +127,49 @@
     </div>
     
       
+        <form class="md-header__option" data-md-component="palette">
+  
     
     
     
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
     
     
-      <div class="md-header__source">
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
         <a href="https://github.com/o-development/ldo" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
   </div>
 </a>
-      </div>
-    
+      
+    </div>
   </nav>
   
 </header>
@@ -161,7 +197,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href="../../../.." title="Linked Data Objects (LDO)" class="md-nav__button md-logo" aria-label="Linked Data Objects (LDO)" data-md-component="logo">
       
-  <img src="../../../../assets/Logo-40.png" alt="logo">
+  <img src="../../../../assets/Logo-40.png" alt="Linked Data Objects (LDO)">
 
     </a>
     Linked Data Objects (LDO)
@@ -171,7 +207,7 @@
       <a href="https://github.com/o-development/ldo" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -228,8 +264,7 @@
   <span class="md-ellipsis">
     
   
-    Guides
-  
+  Guides
 
     
   </span>
@@ -245,21 +280,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_1">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Guides
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_1">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Guides
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -272,8 +307,7 @@
   <span class="md-ellipsis">
     
   
-    For Raw Rdf
-  
+  For Raw Rdf
 
     
   </span>
@@ -284,10 +318,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -300,8 +334,7 @@
   <span class="md-ellipsis">
     
   
-    For Solid
-  
+  For Solid
 
     
   </span>
@@ -312,10 +345,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -328,8 +361,7 @@
   <span class="md-ellipsis">
     
   
-    For NextGraph
-  
+  For NextGraph
 
     
   </span>
@@ -340,10 +372,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -356,8 +388,7 @@
   <span class="md-ellipsis">
     
   
-    For Solid+React
-  
+  For Solid+React
 
     
   </span>
@@ -368,10 +399,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -404,8 +435,7 @@
   <span class="md-ellipsis">
     
   
-    Advanced Data Manipulation
-  
+  Advanced Data Manipulation
 
     
   </span>
@@ -416,29 +446,16 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_1_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Advanced Data Manipulation
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
-          </ul>
-        </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -491,8 +508,7 @@
   <span class="md-ellipsis">
     
   
-    API
-  
+  API
 
     
   </span>
@@ -508,21 +524,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    API
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  API
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -561,8 +577,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/cli
-  
+  @ldo/cli
 
     
   </span>
@@ -578,21 +593,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/cli
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_2">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/cli
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -605,8 +620,7 @@
   <span class="md-ellipsis">
     
   
-    init
-  
+  init
 
     
   </span>
@@ -617,10 +631,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -633,8 +647,7 @@
   <span class="md-ellipsis">
     
   
-    build
-  
+  build
 
     
   </span>
@@ -645,10 +658,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -661,8 +674,7 @@
   <span class="md-ellipsis">
     
   
-    create
-  
+  create
 
     
   </span>
@@ -673,18 +685,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -753,8 +766,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/ldo
-  
+  @ldo/ldo
 
     
   </span>
@@ -770,21 +782,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/ldo
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/ldo
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -797,8 +809,7 @@
   <span class="md-ellipsis">
     
   
-    LdoBase
-  
+  LdoBase
 
     
   </span>
@@ -809,10 +820,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -825,8 +836,7 @@
   <span class="md-ellipsis">
     
   
-    ShapeType
-  
+  ShapeType
 
     
   </span>
@@ -837,10 +847,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -853,8 +863,7 @@
   <span class="md-ellipsis">
     
   
-    parseRdf
-  
+  parseRdf
 
     
   </span>
@@ -865,10 +874,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -881,8 +890,7 @@
   <span class="md-ellipsis">
     
   
-    createLdoDatasetFactory
-  
+  createLdoDatasetFactory
 
     
   </span>
@@ -893,10 +901,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -909,8 +917,7 @@
   <span class="md-ellipsis">
     
   
-    LdoDatasetFactory
-  
+  LdoDatasetFactory
 
     
   </span>
@@ -921,10 +928,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -937,8 +944,7 @@
   <span class="md-ellipsis">
     
   
-    createLdoDataset
-  
+  createLdoDataset
 
     
   </span>
@@ -949,10 +955,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -965,8 +971,7 @@
   <span class="md-ellipsis">
     
   
-    LdoDataset
-  
+  LdoDataset
 
     
   </span>
@@ -977,10 +982,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -993,8 +998,7 @@
   <span class="md-ellipsis">
     
   
-    LdoBuilder
-  
+  LdoBuilder
 
     
   </span>
@@ -1005,10 +1009,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1021,8 +1025,7 @@
   <span class="md-ellipsis">
     
   
-    toTurtle
-  
+  toTurtle
 
     
   </span>
@@ -1033,10 +1036,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1049,8 +1052,7 @@
   <span class="md-ellipsis">
     
   
-    toNTriples
-  
+  toNTriples
 
     
   </span>
@@ -1061,10 +1063,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1077,8 +1079,7 @@
   <span class="md-ellipsis">
     
   
-    serialize
-  
+  serialize
 
     
   </span>
@@ -1089,10 +1090,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1105,8 +1106,7 @@
   <span class="md-ellipsis">
     
   
-    transactions
-  
+  transactions
 
     
   </span>
@@ -1117,10 +1117,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1133,8 +1133,7 @@
   <span class="md-ellipsis">
     
   
-    toSparqlUpdate
-  
+  toSparqlUpdate
 
     
   </span>
@@ -1145,10 +1144,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1161,8 +1160,7 @@
   <span class="md-ellipsis">
     
   
-    languageOf
-  
+  languageOf
 
     
   </span>
@@ -1173,10 +1171,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1189,8 +1187,7 @@
   <span class="md-ellipsis">
     
   
-    setLanguagePreferences
-  
+  setLanguagePreferences
 
     
   </span>
@@ -1201,10 +1198,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1217,8 +1214,7 @@
   <span class="md-ellipsis">
     
   
-    graphOf
-  
+  graphOf
 
     
   </span>
@@ -1229,10 +1225,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1245,8 +1241,7 @@
   <span class="md-ellipsis">
     
   
-    write
-  
+  write
 
     
   </span>
@@ -1257,10 +1252,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1273,8 +1268,7 @@
   <span class="md-ellipsis">
     
   
-    getDataset
-  
+  getDataset
 
     
   </span>
@@ -1285,18 +1279,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1379,8 +1374,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/connected
-  
+  @ldo/connected
 
     
   </span>
@@ -1396,21 +1390,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/connected
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/connected
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -1423,8 +1417,7 @@
   <span class="md-ellipsis">
     
   
-    createConnectedLdoDataset
-  
+  createConnectedLdoDataset
 
     
   </span>
@@ -1435,10 +1428,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1451,8 +1444,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoDataset
-  
+  ConnectedLdoDataset
 
     
   </span>
@@ -1463,10 +1455,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1479,8 +1471,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoTransactionDataset
-  
+  ConnectedLdoTransactionDataset
 
     
   </span>
@@ -1491,10 +1482,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1507,8 +1498,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedLdoBuilder
-  
+  ConnectedLdoBuilder
 
     
   </span>
@@ -1519,10 +1509,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1535,8 +1525,7 @@
   <span class="md-ellipsis">
     
   
-    IConnectedLdoDataset
-  
+  IConnectedLdoDataset
 
     
   </span>
@@ -1547,10 +1536,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1563,8 +1552,7 @@
   <span class="md-ellipsis">
     
   
-    ConnectedPlugin
-  
+  ConnectedPlugin
 
     
   </span>
@@ -1575,10 +1563,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1591,8 +1579,7 @@
   <span class="md-ellipsis">
     
   
-    Resource
-  
+  Resource
 
     
   </span>
@@ -1603,10 +1590,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1619,8 +1606,7 @@
   <span class="md-ellipsis">
     
   
-    changeData
-  
+  changeData
 
     
   </span>
@@ -1631,10 +1617,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1647,8 +1633,7 @@
   <span class="md-ellipsis">
     
   
-    commitData
-  
+  commitData
 
     
   </span>
@@ -1659,10 +1644,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1675,8 +1660,7 @@
   <span class="md-ellipsis">
     
   
-    SuccessResult
-  
+  SuccessResult
 
     
   </span>
@@ -1687,10 +1671,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1703,8 +1687,7 @@
   <span class="md-ellipsis">
     
   
-    AbsentReadSuccess
-  
+  AbsentReadSuccess
 
     
   </span>
@@ -1715,10 +1698,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1731,8 +1714,7 @@
   <span class="md-ellipsis">
     
   
-    AggregateSuccess
-  
+  AggregateSuccess
 
     
   </span>
@@ -1743,10 +1725,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1759,8 +1741,7 @@
   <span class="md-ellipsis">
     
   
-    IgnoredInvalidUpdateSuccess
-  
+  IgnoredInvalidUpdateSuccess
 
     
   </span>
@@ -1771,10 +1752,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1787,8 +1768,7 @@
   <span class="md-ellipsis">
     
   
-    ReadSuccess
-  
+  ReadSuccess
 
     
   </span>
@@ -1799,10 +1779,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1815,8 +1795,7 @@
   <span class="md-ellipsis">
     
   
-    ResourceSuccess
-  
+  ResourceSuccess
 
     
   </span>
@@ -1827,10 +1806,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1843,8 +1822,7 @@
   <span class="md-ellipsis">
     
   
-    Unfetched
-  
+  Unfetched
 
     
   </span>
@@ -1855,10 +1833,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1871,8 +1849,7 @@
   <span class="md-ellipsis">
     
   
-    UpdateDefaultGraphSuccess
-  
+  UpdateDefaultGraphSuccess
 
     
   </span>
@@ -1883,10 +1860,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1899,8 +1876,7 @@
   <span class="md-ellipsis">
     
   
-    UpdateSuccess
-  
+  UpdateSuccess
 
     
   </span>
@@ -1911,10 +1887,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1927,8 +1903,7 @@
   <span class="md-ellipsis">
     
   
-    ErrorResult
-  
+  ErrorResult
 
     
   </span>
@@ -1939,10 +1914,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1955,8 +1930,7 @@
   <span class="md-ellipsis">
     
   
-    AggregateError
-  
+  AggregateError
 
     
   </span>
@@ -1967,10 +1941,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1983,8 +1957,7 @@
   <span class="md-ellipsis">
     
   
-    DisconnectedAttemptingReconnectError
-  
+  DisconnectedAttemptingReconnectError
 
     
   </span>
@@ -1995,10 +1968,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2011,8 +1984,7 @@
   <span class="md-ellipsis">
     
   
-    InvalidUriError
-  
+  InvalidUriError
 
     
   </span>
@@ -2023,10 +1995,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2039,8 +2011,7 @@
   <span class="md-ellipsis">
     
   
-    ResourceError
-  
+  ResourceError
 
     
   </span>
@@ -2051,10 +2022,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2067,8 +2038,7 @@
   <span class="md-ellipsis">
     
   
-    UnexpectedResourceError
-  
+  UnexpectedResourceError
 
     
   </span>
@@ -2079,10 +2049,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2095,8 +2065,7 @@
   <span class="md-ellipsis">
     
   
-    UnsupportedNotificationError
-  
+  UnsupportedNotificationError
 
     
   </span>
@@ -2107,18 +2076,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2163,8 +2133,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/connected-solid
-  
+  @ldo/connected-solid
 
     
   </span>
@@ -2180,21 +2149,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/connected-solid
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_5">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/connected-solid
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2207,8 +2176,7 @@
   <span class="md-ellipsis">
     
   
-    createSolidLdoDataset
-  
+  createSolidLdoDataset
 
     
   </span>
@@ -2219,10 +2187,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2235,8 +2203,7 @@
   <span class="md-ellipsis">
     
   
-    SolidResource
-  
+  SolidResource
 
     
   </span>
@@ -2247,10 +2214,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2263,8 +2230,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLeafUri
-  
+  SolidLeafUri
 
     
   </span>
@@ -2275,10 +2241,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2291,8 +2257,7 @@
   <span class="md-ellipsis">
     
   
-    SolidContainerUri
-  
+  SolidContainerUri
 
     
   </span>
@@ -2303,10 +2268,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2319,8 +2284,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLeaf
-  
+  SolidLeaf
 
     
   </span>
@@ -2331,10 +2295,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2347,8 +2311,7 @@
   <span class="md-ellipsis">
     
   
-    SolidContainer
-  
+  SolidContainer
 
     
   </span>
@@ -2359,18 +2322,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2433,8 +2397,7 @@
   <span class="md-ellipsis">
     
   
-    @ldo/solid-react
-  
+  @ldo/solid-react
 
     
   </span>
@@ -2450,21 +2413,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    @ldo/solid-react
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_6">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  @ldo/solid-react
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2477,8 +2440,7 @@
   <span class="md-ellipsis">
     
   
-    BrowserSolidLdoProvider
-  
+  BrowserSolidLdoProvider
 
     
   </span>
@@ -2489,10 +2451,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2505,8 +2467,7 @@
   <span class="md-ellipsis">
     
   
-    SolidLdoProvider
-  
+  SolidLdoProvider
 
     
   </span>
@@ -2517,10 +2478,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2533,8 +2494,7 @@
   <span class="md-ellipsis">
     
   
-    useLdo
-  
+  useLdo
 
     
   </span>
@@ -2545,10 +2505,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2561,8 +2521,7 @@
   <span class="md-ellipsis">
     
   
-    useResource
-  
+  useResource
 
     
   </span>
@@ -2573,10 +2532,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2589,8 +2548,7 @@
   <span class="md-ellipsis">
     
   
-    useRootContainer
-  
+  useRootContainer
 
     
   </span>
@@ -2601,10 +2559,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2617,8 +2575,7 @@
   <span class="md-ellipsis">
     
   
-    useSolidAuth
-  
+  useSolidAuth
 
     
   </span>
@@ -2629,10 +2586,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2645,8 +2602,7 @@
   <span class="md-ellipsis">
     
   
-    useSubject
-  
+  useSubject
 
     
   </span>
@@ -2657,10 +2613,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2673,8 +2629,7 @@
   <span class="md-ellipsis">
     
   
-    useMatchSubject
-  
+  useMatchSubject
 
     
   </span>
@@ -2685,10 +2640,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2701,8 +2656,7 @@
   <span class="md-ellipsis">
     
   
-    useMatchObject
-  
+  useMatchObject
 
     
   </span>
@@ -2713,10 +2667,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2729,8 +2683,7 @@
   <span class="md-ellipsis">
     
   
-    useSubscribeToResource
-  
+  useSubscribeToResource
 
     
   </span>
@@ -2741,10 +2694,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2757,8 +2710,7 @@
   <span class="md-ellipsis">
     
   
-    useLinkQuery
-  
+  useLinkQuery
 
     
   </span>
@@ -2769,10 +2721,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2785,8 +2737,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeDataset
-  
+  useChangeDataset
 
     
   </span>
@@ -2797,10 +2748,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2813,8 +2764,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeSubject
-  
+  useChangeSubject
 
     
   </span>
@@ -2825,10 +2775,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2841,8 +2791,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeMatchSubject
-  
+  useChangeMatchSubject
 
     
   </span>
@@ -2853,10 +2802,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2869,8 +2818,7 @@
   <span class="md-ellipsis">
     
   
-    useChangeMatchObject
-  
+  useChangeMatchObject
 
     
   </span>
@@ -2881,18 +2829,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -2937,8 +2887,7 @@
   <span class="md-ellipsis">
     
   
-    Blog
-  
+  Blog
 
     
   </span>
@@ -2954,21 +2903,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Blog
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Blog
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -2998,8 +2947,7 @@
   <span class="md-ellipsis">
     
   
-    Archive
-  
+  Archive
 
     
   </span>
@@ -3009,23 +2957,21 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Archive
-  
+  Archive
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
-  
-    
   
   
     <li class="md-nav__item">
@@ -3036,8 +2982,7 @@
   <span class="md-ellipsis">
     
   
-    2025
-  
+  2025
 
     
   </span>
@@ -3048,18 +2993,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -3075,10 +3022,12 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -3087,16 +3036,16 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
   <a href="#type-parameters" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type parameters
-      
+      </span>
     </span>
   </a>
   
@@ -3105,9 +3054,9 @@
         <li class="md-nav__item">
   <a href="#defined-in" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Defined in
-      
+      </span>
     </span>
   </a>
   
@@ -3125,9 +3074,9 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
-
 
   
   
@@ -3151,6 +3100,8 @@
 </table>
 <h4 id="defined-in">Defined in</h4>
 <p><a href="https://github.com/o-development/ldo/blob/2085e12f9f1a1b9db0429a041343e0568e3bede9/packages/connected/src/types/ILinkQuery.ts#L13">packages/connected/src/types/ILinkQuery.ts:13</a></p>
+
+
 
 
 
@@ -3196,8 +3147,8 @@
   </div>
   
     Documentation made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
     </a>
   
 </div>
@@ -3207,7 +3158,7 @@
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -3215,10 +3166,15 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.instant", "navigation.tracking", "navigation.sections", "navigation.indexes", "navigation.footer", "toc.follow", "search.suggest", "search.highlight"], "search": "../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"current": "1.0.0-alpha.X", "provider": "mike"}}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../../..","features":["navigation.instant","navigation.tracking","navigation.sections","navigation.indexes","navigation.footer","toc.follow","search.suggest","search.highlight"],"redirect":null,"search":"../../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"current":"1.0.0-alpha.X","provider":"mike"}}</script>
     
     
-      <script src="../../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../../../assets/javascripts/bundle.6e080b7b.min.js"></script>
+      
       
     
   </body>
