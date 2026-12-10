@@ -3631,10 +3631,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#liscense" class="md-nav__link">
+  <a href="#license" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Liscense
+        License
       </span>
     </span>
   </a>
@@ -3710,7 +3710,7 @@ If you already have generated ShapeTypes, you may install the `@ldo/ldo` and `@l
 </span><span id="__span-4-21"><a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a><span class="cm">   * ===========================================================================</span>
 </span><span id="__span-4-22"><a id="__codelineno-4-22" name="__codelineno-4-22" href="#__codelineno-4-22"></a><span class="cm">   */</span>
 </span><span id="__span-4-23"><a id="__codelineno-4-23" name="__codelineno-4-23" href="#__codelineno-4-23"></a><span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">connectedLdoDataset</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">createConnectedLdoDataset</span><span class="p">([</span>
-</span><span id="__span-4-24"><a id="__codelineno-4-24" name="__codelineno-4-24" href="#__codelineno-4-24"></a><span class="w">    </span><span class="nx">solidConncetedPlugin</span><span class="p">,</span>
+</span><span id="__span-4-24"><a id="__codelineno-4-24" name="__codelineno-4-24" href="#__codelineno-4-24"></a><span class="w">    </span><span class="nx">solidConnectedPlugin</span><span class="p">,</span>
 </span><span id="__span-4-25"><a id="__codelineno-4-25" name="__codelineno-4-25" href="#__codelineno-4-25"></a><span class="w">    </span><span class="nx">nextGraphConnectedPlugin</span>
 </span><span id="__span-4-26"><a id="__codelineno-4-26" name="__codelineno-4-26" href="#__codelineno-4-26"></a><span class="w">  </span><span class="p">]);</span>
 </span><span id="__span-4-27"><a id="__codelineno-4-27" name="__codelineno-4-27" href="#__codelineno-4-27"></a><span class="w">  </span><span class="c1">// Set context to be able to make authenticated requests</span>
@@ -3750,7 +3750,7 @@ If you already have generated ShapeTypes, you may install the `@ldo/ldo` and `@l
 </span><span id="__span-4-61"><a id="__codelineno-4-61" name="__codelineno-4-61" href="#__codelineno-4-61"></a>
 </span><span id="__span-4-62"><a id="__codelineno-4-62" name="__codelineno-4-62" href="#__codelineno-4-62"></a><span class="w">  </span><span class="c1">// @ldo/connected will never throw an error. Instead, it will return errors.</span>
 </span><span id="__span-4-63"><a id="__codelineno-4-63" name="__codelineno-4-63" href="#__codelineno-4-63"></a><span class="w">  </span><span class="c1">// This design decision was made to force you to handle any errors. It may</span>
-</span><span id="__span-4-64"><a id="__codelineno-4-64" name="__codelineno-4-64" href="#__codelineno-4-64"></a><span class="w">  </span><span class="c1">// seem a bit annoying at first, but it will result in more resiliant code.</span>
+</span><span id="__span-4-64"><a id="__codelineno-4-64" name="__codelineno-4-64" href="#__codelineno-4-64"></a><span class="w">  </span><span class="c1">// seem a bit annoying at first, but it will result in more resilient code.</span>
 </span><span id="__span-4-65"><a id="__codelineno-4-65" name="__codelineno-4-65" href="#__codelineno-4-65"></a><span class="w">  </span><span class="c1">// You can easily follow intellisense tooltips to see what kinds of errors</span>
 </span><span id="__span-4-66"><a id="__codelineno-4-66" name="__codelineno-4-66" href="#__codelineno-4-66"></a><span class="w">  </span><span class="c1">// each action can throw.</span>
 </span><span id="__span-4-67"><a id="__codelineno-4-67" name="__codelineno-4-67" href="#__codelineno-4-67"></a><span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">solidReadResult</span><span class="p">.</span><span class="nx">isError</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -3843,7 +3843,7 @@ If you already have generated ShapeTypes, you may install the `@ldo/ldo` and `@l
 </span><span id="__span-4-154"><a id="__codelineno-4-154" name="__codelineno-4-154" href="#__codelineno-4-154"></a><span class="w">  </span><span class="c1">// We create data in a similar way to the way we modify data. We can use the</span>
 </span><span id="__span-4-155"><a id="__codelineno-4-155" name="__codelineno-4-155" href="#__codelineno-4-155"></a><span class="w">  </span><span class="c1">// "createData" method.</span>
 </span><span id="__span-4-156"><a id="__codelineno-4-156" name="__codelineno-4-156" href="#__codelineno-4-156"></a><span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">cPost</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">solidLdoDataset</span><span class="p">.</span><span class="nx">createData</span><span class="p">(</span>
-</span><span id="__span-4-157"><a id="__codelineno-4-157" name="__codelineno-4-157" href="#__codelineno-4-157"></a><span class="w">    </span><span class="c1">// An LDO ShapeType saying that this is a social media psot</span>
+</span><span id="__span-4-157"><a id="__codelineno-4-157" name="__codelineno-4-157" href="#__codelineno-4-157"></a><span class="w">    </span><span class="c1">// An LDO ShapeType saying that this is a social media post</span>
 </span><span id="__span-4-158"><a id="__codelineno-4-158" name="__codelineno-4-158" href="#__codelineno-4-158"></a><span class="w">    </span><span class="nx">SocialMediaPostShapeType</span><span class="p">,</span>
 </span><span id="__span-4-159"><a id="__codelineno-4-159" name="__codelineno-4-159" href="#__codelineno-4-159"></a><span class="w">    </span><span class="c1">// The URI of the post (in this case we'll make it the same as the resource)</span>
 </span><span id="__span-4-160"><a id="__codelineno-4-160" name="__codelineno-4-160" href="#__codelineno-4-160"></a><span class="w">    </span><span class="nx">postResource</span><span class="p">.</span><span class="nx">uri</span><span class="p">,</span>
@@ -3919,7 +3919,7 @@ If you already have generated ShapeTypes, you may install the `@ldo/ldo` and `@l
 <p>This project was made possible by a grant from NGI Zero Entrust via nlnet. Learn more on the <a href="https://nlnet.nl/project/SolidUsableApps/">NLnet project page</a>.</p>
 <p><a href="https://nlnet.nl/"><img src="https://nlnet.nl/logo/banner.png" alt="nlnet foundation logo" width="300" /></a>
 <a href="https://nlnet.nl/"><img src="https://nlnet.nl/image/logos/NGI0Entrust_tag.svg" alt="NGI Zero Entrust Logo" width="300" /></a></p>
-<h2 id="liscense">Liscense</h2>
+<h2 id="license">License</h2>
 <p>MIT</p>
 
 

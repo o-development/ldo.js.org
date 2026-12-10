@@ -3940,7 +3940,7 @@
 
 
 <h1 id="ldo-for-solid-react-guide">LDO for Solid + React Guide</h1>
-<p>Solid separates the application from the storage, allowing users to put their data wherever they choose. Core to achieving this is application interoparability, the ability to use multiple apps on the same dataset. In order to make applications interoperable, Solid is standardized around RDF (Resource Description Framework), a standard for representing data. While RDF is extremely flexible, it is sometimes cumbersome to work with, that's where LDO (Linked Data Objects) comes in.</p>
+<p>Solid separates the application from the storage, allowing users to put their data wherever they choose. Core to achieving this is application interoperability, the ability to use multiple apps on the same dataset. In order to make applications interoperable, Solid is standardized around RDF (Resource Description Framework), a standard for representing data. While RDF is extremely flexible, it is sometimes cumbersome to work with, that's where LDO (Linked Data Objects) comes in.</p>
 <p>In this tutorial, we'll build a web application for Solid using React and LDO. LDO's react library, "@ldo/solid-react" is designed to make it easy to manipulate data on a Solid Pod.</p>
 <p>We'll be making a simple micro-blogging website that allows you to write notes and upload photos.</p>
 <p>This tutorial assumes that you are already familiar with React and the overall concepts associated with Solid.</p>
@@ -3951,7 +3951,7 @@
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nb">cd</span><span class="w"> </span>my-solid-app
 </span></code></pre></div>
 <h2 id="2-setting-up-a-basic-app-infrastructure">2. Setting up a basic app infrastructure</h2>
-<p>Before we can use LDO and connect to a Solid Pod, let's get the boilerplace React infrastructure out of the way. We'll set up a single page that renders your blog timeline and lets you make new posts, and we'll do this with 5 components:</p>
+<p>Before we can use LDO and connect to a Solid Pod, let's get the boilerplate React infrastructure out of the way. We'll set up a single page that renders your blog timeline and lets you make new posts, and we'll do this with 5 components:</p>
 <p><strong>App.tsx</strong>: Base of the application.
 <div class="language-tsx highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">import</span><span class="w"> </span><span class="nx">React</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">FunctionComponent</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'react'</span><span class="p">;</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">Header</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s1">'./Header'</span><span class="p">;</span>
@@ -4069,7 +4069,7 @@
 <h2 id="4-implementing-loginlogout-in-the-header">4. Implementing Login/Logout in the header</h2>
 <p>Setting up login for a Solid application is easy when you're using ldo's Solid React library. With the <code>useSolidAuth()</code> hook, you can get information and methods to setup login.</p>
 <p>In the component below, we use the <code>session</code> object for information about the current session including <code>session.isLoggedIn</code>, a boolean indicating if the user is currently logged in, and <code>session.webId</code> to get the current user's webId. These will automatically update and rerender the component if anything changes about the current session.</p>
-<p>Next we use the <code>login(issuer: string)</code> method to initiate a login. Because a Solid Pod could be anywhere onthe web, we first ask the user to enter their Solid issuer then provide that to the login function.</p>
+<p>Next we use the <code>login(issuer: string)</code> method to initiate a login. Because a Solid Pod could be anywhere on the web, we first ask the user to enter their Solid issuer then provide that to the login function.</p>
 <p>Finally, the <code>logout()</code> function lets you easily trigger a log out.</p>
 <p><strong>Header.tsx</strong>
 <div class="language-tsx highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="hll"><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">useSolidAuth</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">"@ldo/solid-react"</span><span class="p">;</span>
@@ -4141,7 +4141,7 @@
 </span></code></pre></div>
 <p>This command will install required libraries and creates two folders: the <code>_shapes</code> folder and the <code>_ldo</code> folder.</p>
 <p>If you look in the <code>_shapes</code> folder, you'll find a default file called <code>foafProfile.shex</code>. This is a ShEx shape that defines a very simplified profile object.</p>
-<p>If you look in the <code>_ldo</code> folder, you'll files generated from the shape. For example, <code>foafProfile.typings.ts</code> contains the Typescript typings associated with the shape, <code>foafProfile.context.ts</code> conatians a JSON-LD context for the shape, and <code>foafProfile.shapeTypes.ts</code> contains a shape type, a special object that groups all the information for a shape together. We'll be using ShapeTypes later in this tutorial.</p>
+<p>If you look in the <code>_ldo</code> folder, you'll files generated from the shape. For example, <code>foafProfile.typings.ts</code> contains the Typescript typings associated with the shape, <code>foafProfile.context.ts</code> contains a JSON-LD context for the shape, and <code>foafProfile.shapeTypes.ts</code> contains a shape type, a special object that groups all the information for a shape together. We'll be using ShapeTypes later in this tutorial.</p>
 <p>For our project, we want to use a Solid Profile, so let's delete the "foafProfile" ShEx shape and make a new file for our Solid profile.</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>rm<span class="w"> </span>./src/_shapes/foafProfile.shex
 </span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>touch<span class="w"> </span>./src/_shapes/solidProfile.shex
