@@ -643,6 +643,54 @@
         <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-react/useSubscribeToResource/</loc>
       </url>
       <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/createBrowserSolidVueComposables/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/provideBrowserSolidLdo/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useChangeDataset/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useChangeMatchObject/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useChangeMatchSubject/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useChangeSubject/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useLdo/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useLinkQuery/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useMatchObject/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useMatchSubject/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useResource/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useRootContainerFor/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useSolidAuth/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useSubject/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/api/solid-vue/useSubscribeToResource/</loc>
+      </url>
+      <url>
         <loc>https://ldo.js.org/1.0.0-alpha.X/api/subscribable-dataset/</loc>
       </url>
       <url>
@@ -677,6 +725,9 @@
       </url>
       <url>
         <loc>https://ldo.js.org/1.0.0-alpha.X/guides/solid_react/</loc>
+      </url>
+      <url>
+        <loc>https://ldo.js.org/1.0.0-alpha.X/guides/solid_vue/</loc>
       </url>
       <url>
         <loc>https://ldo.js.org/1.0.0-alpha.X/guides/stupid_easy/</loc>
