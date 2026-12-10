@@ -20,7 +20,7 @@ const profile = ldoBuilder
 ## Definition
 
 ```typescript
-class LdoBuilder<Type extends LdoBase> 
+class LdoBuilder<Type extends LdoBase>
 ```
 
 ---
@@ -35,12 +35,14 @@ constructor(
 ```
 
 #### Parameters
- - `jsonldDatasetProxyBuilder`: A [JsonldDatasetProxyBuilder](../jsonld-dataset-proxy/JsonldDatasetProxyBuilder.md)
- - `shapeType`: The [ShapeType](./ShapeType.md) for this builder
+
+- `jsonldDatasetProxyBuilder`: A `JsonldDatasetProxyBuilder`
+- `shapeType`: The [ShapeType](./ShapeType.md) for this builder
 
 ---
 
 ### `fromSubject`
+
 `fromSubject` lets you define a an `entryNode`, the place of entry for the graph. The object returned by `jsonldDatasetProxy` will represent the given node. This parameter accepts both `namedNode`s and `blankNode`s. `fromSubject` takes a generic type representing the typescript type of the given subject.
 
 ```
@@ -49,7 +51,7 @@ fromSubject(subject: SubjectNode | string): Type
 
 #### Properties
 
- - `subject`: The node to match
+- `subject`: The node to match
 
 #### Usage
 
@@ -62,6 +64,7 @@ const profile = ldoDataset
 ---
 
 ### `matchSubject`
+
 `matchSubject` returns a Jsonld Dataset Proxy representing all subjects in the dataset matching the given predicate, object, and graph.
 
 ```typescript
@@ -73,9 +76,10 @@ matchSubject(
 ```
 
 #### Parameters
- - `predicate` (Optional): A valid Predicate Node (NamedNode) or a string URI.
- - `object` (Optional): A valid object node (NamedNode, Blank Node, or Literal) or a string URI.
- - `graph` (Optional): A valid graph node (NamedNode or DefaultGraph) or a string URI.
+
+- `predicate` (Optional): A valid Predicate Node (NamedNode) or a string URI.
+- `object` (Optional): A valid object node (NamedNode, Blank Node, or Literal) or a string URI.
+- `graph` (Optional): A valid graph node (NamedNode or DefaultGraph) or a string URI.
 
 #### Usage
 
@@ -84,7 +88,7 @@ const profiles = ldoDataset
   .usingType(FoafProfileShapeType)
   .matchSubject(
     namedNode("http://www.w3.org/1999/02/22-rdf-syntax-ns#type"),
-    namedNode("http://xmlns.com/foaf/0.1/Person")
+    namedNode("http://xmlns.com/foaf/0.1/Person"),
   );
 profiles.forEach((person) => {
   console.log(person.fn);
@@ -94,6 +98,7 @@ profiles.forEach((person) => {
 ---
 
 ### `matchObject`
+
 `matchObject` returns a Jsonld Dataset Proxy representing all objects in the dataset matching the given subject, predicate, and graph.
 
 ```typescript
@@ -105,9 +110,10 @@ matchObject(
 ```
 
 #### Parameters
- - `subject` (Optional): A valid object node (NamedNode or Blank Node) or a string URI.
- - `predicate` (Optional): A valid Predicate Node (NamedNode) or a string URI.
- - `graph` (Optional): A valid graph node (NamedNode or DefaultGraph) or a string URI.
+
+- `subject` (Optional): A valid object node (NamedNode or Blank Node) or a string URI.
+- `predicate` (Optional): A valid Predicate Node (NamedNode) or a string URI.
+- `graph` (Optional): A valid graph node (NamedNode or DefaultGraph) or a string URI.
 
 #### Usage
 
@@ -116,7 +122,7 @@ const friendsOfPerson1 = ldoDataset
   .usingType(FoafProfileShapeType)
   .matchSubject(
     namedNode("http://example.com/Person1"),
-    namedNode("http://xmlns.com/foaf/0.1/knows")
+    namedNode("http://xmlns.com/foaf/0.1/knows"),
   );
 friendsOfPerson1.forEach((person) => {
   console.log(person.fn);
@@ -126,6 +132,7 @@ friendsOfPerson1.forEach((person) => {
 ---
 
 ### `fromJson`
+
 `fromJson` will take any regular Json, add the information to the dataset, and return a Jsonld Dataset Proxy representing the given data.
 
 ```typescript
@@ -134,16 +141,15 @@ fromJson(inputData: Type): Type
 
 #### Parameters
 
- - `inputData`: Initial data matching the type
+- `inputData`: Initial data matching the type
 
 #### Usage
+
 ```typescript
-const person2 = ldoDataset
-  .usingType(FoafProfileShapeType)
-  .fromJson({
-    "@id": "http://example.com/Person2",
-    fn: set("Jane Doe"),
-  });
+const person2 = ldoDataset.usingType(FoafProfileShapeType).fromJson({
+  "@id": "http://example.com/Person2",
+  fn: set("Jane Doe"),
+});
 ```
 
 ---
@@ -160,12 +166,13 @@ write(...graphs: (GraphNode | string)[]): LdoBuilder<Type>
 
 #### Parameters
 
- - `...graphs`: any number of Graph Nodes or string URIs that all add operations will be put in.
+- `...graphs`: any number of Graph Nodes or string URIs that all add operations will be put in.
 
 #### Usage
 
 ```typescript
-const person1 = ldoDataset.usingType(FoafShapeType)
+const person1 = ldoDataset
+  .usingType(FoafShapeType)
   .write(namedNode("http://example.com/ExampleGraph"))
   .fromSubject(namedNode("http://example.com/Person1"));
 person1.name.push("Jack");
@@ -181,16 +188,17 @@ console.log(dataset.toString());
 Sets the order of language preferences for Language Strings. Acceptable values are EITF language tags, "@none" and "@other"
 
 #### Parameters
- - `...languageOrdering`: The order languages will be selected. Acceptable values are EITF language tags, "@none" and "@other".
+
+- `...languageOrdering`: The order languages will be selected. Acceptable values are EITF language tags, "@none" and "@other".
 
 #### Usage
 
 ```typescript
 // Read Spansih first, then Korean, then language strings with no language
 // New writes are in Spanish
-["es", "ko", "@none"]
-
-// Read any language other than french, then french
-// New writes are in French
-["@other", "fr"]
+["es", "ko", "@none"][
+  // Read any language other than french, then french
+  // New writes are in French
+  ("@other", "fr")
+];
 ```

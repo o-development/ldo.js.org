@@ -1,20 +1,18 @@
 # Function: guaranteeFetch
 
-▸ **guaranteeFetch**(`fetchInput?`): typeof [`__type`](../interfaces/SolidConnectedContext.md#__type)
+▸ **guaranteeFetch**(`fetchInput?`): typeof `fetch`
 
 Guantees that some kind of fetch is available
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
+| Name          | Type                                                                                                                                                                             | Description                                                       |
+| :------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------- |
 | `fetchInput?` | (`input`: `RequestInfo` \| `URL`, `init?`: `RequestInit`) => `Promise`\<`Response`\>(`input`: `string` \| `Request` \| `URL`, `init?`: `RequestInit`) => `Promise`\<`Response`\> | [MDN Reference](https://developer.mozilla.org/docs/Web/API/fetch) |
 
 #### Returns
 
-typeof [`__type`](../interfaces/SolidConnectedContext.md#__type)
-
-a proper fetch object. Cross-fetch is default
+a proper [`fetch`](https://developer.mozilla.org/docs/Web/API/fetch) object.
 
 #### Defined in
 
