@@ -33,20 +33,21 @@ constructor(
 ```
 
 #### Parameters
- - `datasetFractory`: A RDF/JS Dataset Factory
- - `initialDataset` (Optional): An RDF/JS Dataset with initial Quads
+
+- `datasetFractory`: A RDF/JS Dataset Factory
+- `initialDataset` (Optional): An RDF/JS Dataset with initial Quads
 
 ---
 
 ### Dataset Methods
 
-LdoDataset implements all methods defined in the [Dataset class](../dataset/Dataset.md).
+LdoDataset implements all methods defined in the rdfjs `Dataset` class.
 
 ---
 
 ### Subscribable Dataset Methods
 
-LdoDataset implements all methods defined in the [SubscribableDataset class](../subscribable-dataset/SubscribableDataset.md).
+LdoDataset implements all methods defined in the `SubscribableDataset` class.
 
 ---
 
@@ -59,4 +60,5 @@ usingType<Type extends LdoBase>(shapeType: ShapeType<Type>): LdoBuilder<Type>
 Creates an LdoBuilder for a given shapeType
 
 #### Parameters
- - `shapeType`: A ShapeType
+
+- `shapeType`: A ShapeType

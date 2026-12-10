@@ -2,7 +2,7 @@
 
 ## Hierarchy
 
-- `TypedEventEmitter`\<\{ `notification`: () => `void` ; `update`: () => `void`  }, `this`\>
+- `TypedEventEmitter`\<\{ `notification`: () => `void` ; `update`: () => `void` }, `this`\>
 
   ↳ **`SolidResource`**
 
@@ -22,8 +22,8 @@
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
+| Name      | Type                                                                                    | Description                                   |
+| :-------- | :-------------------------------------------------------------------------------------- | :-------------------------------------------- |
 | `context` | `ConnectedContext`\<[`SolidConnectedPlugin`](../interfaces/SolidConnectedPlugin.md)[]\> | SolidLdoDatasetContext for the parent dataset |
 
 #### Returns
@@ -50,7 +50,7 @@ True if this resource has been fetched but does not exist
 
 [packages/connected-solid/src/resources/SolidResource.ts:104](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L104)
 
-___
+---
 
 ### context
 
@@ -62,7 +62,7 @@ The ConnectedContext from the Parent Dataset
 
 [packages/connected-solid/src/resources/SolidResource.ts:69](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L69)
 
-___
+---
 
 ### didInitialFetch
 
@@ -74,11 +74,11 @@ True if this resource has been fetched at least once
 
 [packages/connected-solid/src/resources/SolidResource.ts:98](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L98)
 
-___
+---
 
 ### isError
 
-• `Readonly` **isError**: ``false``
+• `Readonly` **isError**: `false`
 
 Indicates that resources are not errors
 
@@ -90,7 +90,7 @@ Resource.isError
 
 [packages/connected-solid/src/resources/SolidResource.ts:130](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L130)
 
-___
+---
 
 ### notificationSubscription
 
@@ -102,7 +102,7 @@ Handles notification subscriptions
 
 [packages/connected-solid/src/resources/SolidResource.ts:122](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L122)
 
-___
+---
 
 ### requester
 
@@ -114,7 +114,7 @@ Batched Requester for the Resource
 
 [packages/connected-solid/src/resources/SolidResource.ts:90](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L90)
 
-___
+---
 
 ### status
 
@@ -130,11 +130,11 @@ Resource.status
 
 [packages/connected-solid/src/resources/SolidResource.ts:84](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L84)
 
-___
+---
 
 ### type
 
-• `Readonly` `Abstract` **type**: ``"SolidContainer"`` \| ``"SolidLeaf"``
+• `Readonly` `Abstract` **type**: `"SolidContainer"` \| `"SolidLeaf"`
 
 The type of resource (leaf or container)
 
@@ -146,7 +146,7 @@ Resource.type
 
 [packages/connected-solid/src/resources/SolidResource.ts:79](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L79)
 
-___
+---
 
 ### uri
 
@@ -162,7 +162,7 @@ Resource.uri
 
 [packages/connected-solid/src/resources/SolidResource.ts:74](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L74)
 
-___
+---
 
 ### wacRule
 
@@ -174,7 +174,7 @@ If a wac rule was fetched, it is cached here
 
 [packages/connected-solid/src/resources/SolidResource.ts:116](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L116)
 
-___
+---
 
 ### wacUri
 
@@ -213,7 +213,7 @@ if (!result.isError) {
 
 [packages/connected-solid/src/resources/SolidResource.ts:493](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L493)
 
-___
+---
 
 ### createIfAbsent
 
@@ -240,7 +240,7 @@ if (!result.isError) {
 
 [packages/connected-solid/src/resources/SolidResource.ts:526](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L526)
 
-___
+---
 
 ### emitThisAndParent
 
@@ -256,7 +256,7 @@ Emits an update event for both this resource and the parent
 
 [packages/connected-solid/src/resources/SolidResource.ts:367](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L367)
 
-___
+---
 
 ### getParentContainer
 
@@ -270,7 +270,7 @@ ___
 
 [packages/connected-solid/src/resources/SolidResource.ts:585](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L585)
 
-___
+---
 
 ### getRootContainer
 
@@ -289,8 +289,9 @@ The root container for this resource
 Suppose the root container is at `https://example.com/`
 
 ```typescript
-const resource = ldoSolidDataset
-  .getResource("https://example.com/container/resource.ttl");
+const resource = ldoSolidDataset.getResource(
+  "https://example.com/container/resource.ttl",
+);
 const rootContainer = await resource.getRootContainer();
 if (!rootContainer.isError) {
   // logs "https://example.com/"
@@ -302,7 +303,7 @@ if (!rootContainer.isError) {
 
 [packages/connected-solid/src/resources/SolidResource.ts:579](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L579)
 
-___
+---
 
 ### getWac
 
@@ -312,10 +313,10 @@ Retrieves web access control (WAC) rules for this resource
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `options?` | `Object` | set the "ignoreCache" field to true to ignore any cached information on WAC rules. |
-| `options.ignoreCache` | `boolean` | - |
+| Name                  | Type      | Description                                                                        |
+| :-------------------- | :-------- | :--------------------------------------------------------------------------------- |
+| `options?`            | `Object`  | set the "ignoreCache" field to true to ignore any cached information on WAC rules. |
+| `options.ignoreCache` | `boolean` | -                                                                                  |
 
 #### Returns
 
@@ -350,7 +351,7 @@ if (!wacRulesResult.isError) {
 
 [packages/connected-solid/src/resources/SolidResource.ts:648](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L648)
 
-___
+---
 
 ### getWacUri
 
@@ -360,10 +361,10 @@ Retrieves the URI for the web access control (WAC) rules for this resource
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `options?` | `Object` | set the "ignoreCache" field to true to ignore any cached information on WAC rules. |
-| `options.ignoreCache` | `boolean` | - |
+| Name                  | Type      | Description                                                                        |
+| :-------------------- | :-------- | :--------------------------------------------------------------------------------- |
+| `options?`            | `Object`  | set the "ignoreCache" field to true to ignore any cached information on WAC rules. |
+| `options.ignoreCache` | `boolean` | -                                                                                  |
 
 #### Returns
 
@@ -375,7 +376,7 @@ WAC Rules results
 
 [packages/connected-solid/src/resources/SolidResource.ts:601](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L601)
 
-___
+---
 
 ### handleCreateAndOverwrite
 
@@ -394,14 +395,14 @@ DeleteResult
 
 [packages/connected-solid/src/resources/SolidResource.ts:503](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L503)
 
-___
+---
 
 ### handleCreateIfAbsent
 
 ▸ **handleCreateIfAbsent**(): `Promise`\<[`ContainerCreateIfAbsentResult`](../types/ContainerCreateIfAbsentResult.md) \| [`LeafCreateIfAbsentResult`](../types/LeafCreateIfAbsentResult.md)\>
 
 Helper method that handles the core functions for creating a resource if
- absent
+absent
 
 #### Returns
 
@@ -413,7 +414,7 @@ DeleteResult
 
 [packages/connected-solid/src/resources/SolidResource.ts:536](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L536)
 
-___
+---
 
 ### handleDelete
 
@@ -431,7 +432,7 @@ DeleteResult
 
 [packages/connected-solid/src/resources/SolidResource.ts:452](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L452)
 
-___
+---
 
 ### handleRead
 
@@ -449,7 +450,7 @@ ReadResult
 
 [packages/connected-solid/src/resources/SolidResource.ts:397](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L397)
 
-___
+---
 
 ### isAbsent
 
@@ -483,7 +484,7 @@ Resource.isAbsent
 
 [packages/connected-solid/src/resources/SolidResource.ts:319](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L319)
 
-___
+---
 
 ### isCreating
 
@@ -502,7 +503,7 @@ true if the resource is currently being created
 ```typescript
 resource.read().then(() => {
   // Logs "false"
-  console.log(resource.isCreating())
+  console.log(resource.isCreating());
 });
 // Logs "true"
 console.log(resource.isCreating());
@@ -512,7 +513,7 @@ console.log(resource.isCreating());
 
 [packages/connected-solid/src/resources/SolidResource.ts:183](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L183)
 
-___
+---
 
 ### isDeleting
 
@@ -531,7 +532,7 @@ true if the resource is currently being deleted
 ```typescript
 resource.read().then(() => {
   // Logs "false"
-  console.log(resource.isDeleting())
+  console.log(resource.isDeleting());
 });
 // Logs "true"
 console.log(resource.isDeleting());
@@ -541,7 +542,7 @@ console.log(resource.isDeleting());
 
 [packages/connected-solid/src/resources/SolidResource.ts:219](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L219)
 
-___
+---
 
 ### isDoingInitialFetch
 
@@ -560,7 +561,7 @@ true if the resource is currently being read for the first time
 ```typescript
 resource.read().then(() => {
   // Logs "false"
-  console.log(resource.isDoingInitialFetch())
+  console.log(resource.isDoingInitialFetch());
 });
 // Logs "true"
 console.log(resource.isDoingInitialFetch());
@@ -574,7 +575,7 @@ Resource.isDoingInitialFetch
 
 [packages/connected-solid/src/resources/SolidResource.ts:237](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L237)
 
-___
+---
 
 ### isFetched
 
@@ -608,7 +609,7 @@ Resource.isFetched
 
 [packages/connected-solid/src/resources/SolidResource.ts:281](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L281)
 
-___
+---
 
 ### isLoading
 
@@ -627,7 +628,7 @@ true if the resource is currently loading
 ```typescript
 resource.read().then(() => {
   // Logs "false"
-  console.log(resource.isLoading())
+  console.log(resource.isLoading());
 });
 // Logs "true"
 console.log(resource.isLoading());
@@ -641,7 +642,7 @@ Resource.isLoading
 
 [packages/connected-solid/src/resources/SolidResource.ts:165](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L165)
 
-___
+---
 
 ### isPresent
 
@@ -675,7 +676,7 @@ Resource.isPresent
 
 [packages/connected-solid/src/resources/SolidResource.ts:338](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L338)
 
-___
+---
 
 ### isReading
 
@@ -694,7 +695,7 @@ true if the resource is currently being read
 ```typescript
 resource.read().then(() => {
   // Logs "false"
-  console.log(resource.isReading())
+  console.log(resource.isReading());
 });
 // Logs "true"
 console.log(resource.isReading());
@@ -704,7 +705,7 @@ console.log(resource.isReading());
 
 [packages/connected-solid/src/resources/SolidResource.ts:201](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L201)
 
-___
+---
 
 ### isReloading
 
@@ -724,7 +725,7 @@ true if the resource is currently being read for a subsequent time
 await resource.read();
 resource.read().then(() => {
   // Logs "false"
-  console.log(resource.isCreating())
+  console.log(resource.isCreating());
 });
 // Logs "true"
 console.log(resource.isCreating());
@@ -734,7 +735,7 @@ console.log(resource.isCreating());
 
 [packages/connected-solid/src/resources/SolidResource.ts:256](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L256)
 
-___
+---
 
 ### isSubscribedToNotifications
 
@@ -764,7 +765,7 @@ Resource.isSubscribedToNotifications
 
 [packages/connected-solid/src/resources/SolidResource.ts:353](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L353)
 
-___
+---
 
 ### isUnfetched
 
@@ -798,7 +799,7 @@ Resource.isUnfetched
 
 [packages/connected-solid/src/resources/SolidResource.ts:300](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L300)
 
-___
+---
 
 ### onNotification
 
@@ -808,8 +809,8 @@ Function that triggers whenever a notification is recieved.
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
+| Name      | Type                                                                    |
+| :-------- | :---------------------------------------------------------------------- |
 | `message` | [`SolidNotificationMessage`](../interfaces/SolidNotificationMessage.md) |
 
 #### Returns
@@ -820,7 +821,7 @@ Function that triggers whenever a notification is recieved.
 
 [packages/connected-solid/src/resources/SolidResource.ts:799](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L799)
 
-___
+---
 
 ### read
 
@@ -840,7 +841,7 @@ Resource.read
 
 [packages/connected-solid/src/resources/SolidResource.ts:416](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L416)
 
-___
+---
 
 ### readIfUnfetched
 
@@ -862,7 +863,7 @@ Resource.readIfUnfetched
 
 [packages/connected-solid/src/resources/SolidResource.ts:422](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L422)
 
-___
+---
 
 ### setWac
 
@@ -872,8 +873,8 @@ Sets access rules for a specific resource
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
+| Name      | Type                                  | Description             |
+| :-------- | :------------------------------------ | :---------------------- |
 | `wacRule` | [`WacRule`](../interfaces/WacRule.md) | the access rules to set |
 
 #### Returns
@@ -885,29 +886,30 @@ SetWacRuleResult
 **`Example`**
 
 ```typescript
-const resource = ldoSolidDataset
-  .getResource("https://example.com/container/resource.ttl");
+const resource = ldoSolidDataset.getResource(
+  "https://example.com/container/resource.ttl",
+);
 const wacRulesResult = await resource.setWac({
   public: {
     read: true,
     write: false,
     append: false,
-    control: false
+    control: false,
   },
   authenticated: {
     read: true,
     write: false,
     append: true,
-    control: false
+    control: false,
   },
   agent: {
     "https://example.com/person1/profile/card#me": {
       read: true,
       write: true,
       append: true,
-      control: true
-    }
-  }
+      control: true,
+    },
+  },
 });
 ```
 
@@ -915,7 +917,7 @@ const wacRulesResult = await resource.setWac({
 
 [packages/connected-solid/src/resources/SolidResource.ts:724](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L724)
 
-___
+---
 
 ### subscribeToNotifications
 
@@ -927,8 +929,8 @@ relected in LDO's resources and graph.
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
+| Name         | Type                                                                                               |
+| :----------- | :------------------------------------------------------------------------------------------------- |
 | `callbacks?` | `SubscriptionCallbacks`\<[`SolidNotificationMessage`](../interfaces/SolidNotificationMessage.md)\> |
 
 #### Returns
@@ -940,8 +942,7 @@ SubscriptionId: A string to use to unsubscribe
 **`Example`**
 
 ```typescript
-const resource = solidLdoDataset
-  .getResource("https://example.com/spiderman");
+const resource = solidLdoDataset.getResource("https://example.com/spiderman");
 // A listener for if anything about spiderman in the global dataset is
 // changed. Note that this will also listen for any local changes as well
 // as changes to remote resources to which you have notification
@@ -959,9 +960,10 @@ const subscriptionId = await testContainer.subscribeToNotifications({
   // These are optional callbacks. A subscription will automatically keep
   // the dataset in sync. Use these callbacks for additional functionality.
   onNotification: (message) => console.log(message),
-  onNotificationError: (err) => console.log(err.message)
+  onNotificationError: (err) => console.log(err.message),
 });
 // ... From there you can wait for a file to be changed on the Pod.
+```
 
 #### Implementation of
 
@@ -971,7 +973,7 @@ Resource.subscribeToNotifications
 
 [packages/connected-solid/src/resources/SolidResource.ts:787](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L787)
 
-___
+---
 
 ### toReadResult
 
@@ -989,7 +991,7 @@ a ReadResult
 
 [packages/connected-solid/src/resources/SolidResource.ts:411](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L411)
 
-___
+---
 
 ### unsubscribeFromAllNotifications
 
@@ -1018,7 +1020,7 @@ Resource.unsubscribeFromAllNotifications
 
 [packages/connected-solid/src/resources/SolidResource.ts:851](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L851)
 
-___
+---
 
 ### unsubscribeFromNotifications
 
@@ -1028,8 +1030,8 @@ Unsubscribes from changes made to this resource on the Pod
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
+| Name             | Type     |
+| :--------------- | :------- |
 | `subscriptionId` | `string` |
 
 #### Returns
@@ -1053,7 +1055,7 @@ Resource.unsubscribeFromNotifications
 
 [packages/connected-solid/src/resources/SolidResource.ts:834](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L834)
 
-___
+---
 
 ### update
 
@@ -1063,8 +1065,8 @@ UPDATE METHODS
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
+| Name             | Type                           |
+| :--------------- | :----------------------------- |
 | `datasetChanges` | `DatasetChanges`\<`BaseQuad`\> |
 
 #### Returns
@@ -1079,7 +1081,7 @@ Resource.update
 
 [packages/connected-solid/src/resources/SolidResource.ts:550](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L550)
 
-___
+---
 
 ### updateWithCreateSuccess
 
@@ -1089,8 +1091,8 @@ A helper method updates this resource's internal state upon create success
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
+| Name     | Type                                        |
+| :------- | :------------------------------------------ |
 | `result` | `ResourceSuccess`\<`Resource`\<`string`\>\> |
 
 #### Returns
@@ -1101,7 +1103,7 @@ A helper method updates this resource's internal state upon create success
 
 [packages/connected-solid/src/resources/SolidResource.ts:473](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L473)
 
-___
+---
 
 ### updateWithDeleteSuccess
 
@@ -1111,8 +1113,8 @@ A helper method updates this resource's internal state upon delete success
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
+| Name      | Type                                                                       |
+| :-------- | :------------------------------------------------------------------------- |
 | `_result` | [`DeleteSuccess`](DeleteSuccess.md)\<[`SolidResource`](SolidResource.md)\> |
 
 #### Returns
@@ -1123,7 +1125,7 @@ A helper method updates this resource's internal state upon delete success
 
 [packages/connected-solid/src/resources/SolidResource.ts:442](https://github.com/o-development/ldo/blob/db87958cb6f858f6cf7340ba5d9536a3a794d587/packages/connected-solid/src/resources/SolidResource.ts#L442)
 
-___
+---
 
 ### updateWithReadSuccess
 
@@ -1133,8 +1135,8 @@ A helper method updates this resource's internal state upon read success
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
+| Name     | Type                                    | Description                    |
+| :------- | :-------------------------------------- | :----------------------------- |
 | `result` | `ReadSuccess`\<`Resource`\<`string`\>\> | the result of the read success |
 
 #### Returns
