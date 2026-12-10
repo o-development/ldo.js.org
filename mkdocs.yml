@@ -14,92 +14,115 @@ markdown_extensions:
   - mdx_truly_sane_lists
 nav:
   - Guides:
-    - 'guides/index.md'
-    - For Raw Rdf: guides/raw_rdf/index.md
-    - For Solid: guides/solid/index.md
-    - For NextGraph: guides/nextgraph/index.md
-    - For Solid+React: guides/solid_react/index.md
-    - Advanced Data Manipulation:
-      - guides/advanced_data_manipulation/index.md
+      - "guides/index.md"
+      - For Raw Rdf: guides/raw_rdf/index.md
+      - For Solid: guides/solid/index.md
+      - For NextGraph: guides/nextgraph/index.md
+      - For Solid+React: guides/solid_react/index.md
+      - For Solid+Vue: guides/solid_vue/index.md
+      - Advanced Data Manipulation:
+          - guides/advanced_data_manipulation/index.md
   - API:
-    - 'api/index.md'
-    - '@ldo/cli':
-      - 'api/cli/index.md'
-      - init: 'api/cli/init.md'
-      - build: 'api/cli/build.md'
-      - create: 'api/cli/create.md'
-    - '@ldo/ldo':
-      - 'api/ldo/index.md'
-      - LdoBase: 'api/ldo/LdoBase.md'
-      - ShapeType: 'api/ldo/ShapeType.md'
-      - parseRdf: 'api/ldo/parseRdf.md'
-      - createLdoDatasetFactory: 'api/ldo/createLdoDatasetFactory.md'
-      - LdoDatasetFactory: 'api/ldo/LdoDatasetFactory.md'
-      - createLdoDataset: 'api/ldo/createLdoDataset.md'
-      - LdoDataset: 'api/ldo/LdoDataset.md'
-      - LdoBuilder: 'api/ldo/LdoBuilder.md'
-      - toTurtle: 'api/ldo/toTurtle.md'
-      - toNTriples: 'api/ldo/toNTriples.md'
-      - serialize: 'api/ldo/serialize.md'
-      - transactions: 'api/ldo/transactions.md'
-      - toSparqlUpdate: 'api/ldo/toSparqlUpdate.md'
-      - languageOf: 'api/ldo/languageOf.md'
-      - setLanguagePreferences: 'api/ldo/setLanguagePreferences.md'
-      - graphOf: 'api/ldo/graphOf.md'
-      - write: 'api/ldo/write.md'
-      - getDataset: 'api/ldo/getDataset.md'
-    - '@ldo/connected':
-      - 'api/connected/README.md'
-      - createConnectedLdoDataset: 'api/connected/functions/createConnectedLdoDataset.md'
-      - ConnectedLdoDataset: 'api/connected/classes/ConnectedLdoDataset.md'
-      - ConnectedLdoTransactionDataset: 'api/connected/classes/ConnectedLdoTransactionDataset.md'
-      - ConnectedLdoBuilder: 'api/connected/classes/ConnectedLdoBuilder.md'
-      - IConnectedLdoDataset: 'api/connected/interfaces/IConnectedLdoDataset.md'
-      - ConnectedPlugin: 'api/connected/interfaces/ConnectedPlugin.md'
-      - Resource: 'api/connected/interfaces/Resource.md'
-      - changeData: 'api/connected/functions/changeData/'
-      - commitData: 'api/connected/functions/commitData/'
-      - SuccessResult: 'api/connected/classes/SuccessResult.md'
-      - AbsentReadSuccess: 'api/connected/classes/AbsentReadSuccess.md'
-      - AggregateSuccess: 'api/connected/classes/AggregateSuccess.md'
-      - IgnoredInvalidUpdateSuccess: 'api/connected/classes/IgnoredInvalidUpdateSuccess.md'
-      - ReadSuccess: 'api/connected/classes/ReadSuccess.md'
-      - ResourceSuccess: 'api/connected/classes/ResourceSuccess.md'
-      - Unfetched: 'api/connected/classes/Unfetched.md'
-      - UpdateDefaultGraphSuccess: 'api/connected/classes/UpdateDefaultGraphSuccess.md'
-      - UpdateSuccess: 'api/connected/classes/UpdateSuccess.md'
-      - ErrorResult: 'api/connected/classes/ErrorResult.md'
-      - AggregateError: 'api/connected/classes/AggregateError.md'
-      - DisconnectedAttemptingReconnectError: 'api/connected/classes/DisconnectedAttemptingReconnectError.md'
-      - InvalidUriError: 'api/connected/classes/InvalidUriError.md'
-      - ResourceError: 'api/connected/classes/ResourceError.md'
-      - UnexpectedResourceError: 'api/connected/classes/UnexpectedResourceError.md'
-      - UnsupportedNotificationError: 'api/connected/classes/UnsupportedNotificationError.md'
-    - '@ldo/connected-solid':
-      - 'api/connected-solid/README.md'
-      - createSolidLdoDataset: 'api/connected-solid/functions/createSolidLdoDataset.md'
-      - SolidResource: 'api/connected-solid/classes/SolidResource.md'
-      - SolidLeafUri: 'api/connected-solid/types/SolidLeafUri.md'
-      - SolidContainerUri: 'api/connected-solid/types/SolidContainerUri.md'
-      - SolidLeaf: 'api/connected-solid/classes/SolidLeaf.md'
-      - SolidContainer: 'api/connected-solid/classes/SolidContainer.md'
-    - '@ldo/solid-react':
-      - 'api/solid-react/index.md'
-      - BrowserSolidLdoProvider: 'api/solid-react/BrowserSolidLdoProvider.md'
-      - SolidLdoProvider: 'api/solid-react/SolidLdoProvider.md'
-      - useLdo: 'api/solid-react/useLdo.md'
-      - useResource: 'api/solid-react/useResource.md'
-      - useRootContainer: 'api/solid-react/useRootContainer.md'
-      - useSolidAuth: 'api/solid-react/useSolidAuth.md'
-      - useSubject: 'api/solid-react/useSubject.md'
-      - useMatchSubject: 'api/solid-react/useMatchSubject.md'
-      - useMatchObject: 'api/solid-react/useMatchObject.md'
-      - useSubscribeToResource: 'api/solid-react/useSubscribeToResource.md'
-      - useLinkQuery: 'api/solid-react/useLinkQuery.md'
-      - useChangeDataset: 'api/solid-react/useChangeDataset.md'
-      - useChangeSubject: 'api/solid-react/useChangeSubject'
-      - useChangeMatchSubject: 'api/solid-react/useChangeMatchSubject'
-      - useChangeMatchObject: 'api/solid-react/useChangeMatchObject'
+      - "api/index.md"
+      - "@ldo/cli":
+          - "api/cli/index.md"
+          - init: "api/cli/init.md"
+          - build: "api/cli/build.md"
+          - create: "api/cli/create.md"
+      - "@ldo/ldo":
+          - "api/ldo/index.md"
+          - LdoBase: "api/ldo/LdoBase.md"
+          - ShapeType: "api/ldo/ShapeType.md"
+          - parseRdf: "api/ldo/parseRdf.md"
+          - createLdoDatasetFactory: "api/ldo/createLdoDatasetFactory.md"
+          - LdoDatasetFactory: "api/ldo/LdoDatasetFactory.md"
+          - createLdoDataset: "api/ldo/createLdoDataset.md"
+          - LdoDataset: "api/ldo/LdoDataset.md"
+          - LdoBuilder: "api/ldo/LdoBuilder.md"
+          - toTurtle: "api/ldo/toTurtle.md"
+          - toNTriples: "api/ldo/toNTriples.md"
+          - serialize: "api/ldo/serialize.md"
+          - transactions: "api/ldo/transactions.md"
+          - toSparqlUpdate: "api/ldo/toSparqlUpdate.md"
+          - languageOf: "api/ldo/languageOf.md"
+          - setLanguagePreferences: "api/ldo/setLanguagePreferences.md"
+          - graphOf: "api/ldo/graphOf.md"
+          - write: "api/ldo/write.md"
+          - getDataset: "api/ldo/getDataset.md"
+      - "@ldo/connected":
+          - "api/connected/README.md"
+          - createConnectedLdoDataset: "api/connected/functions/createConnectedLdoDataset.md"
+          - ConnectedLdoDataset: "api/connected/classes/ConnectedLdoDataset.md"
+          - ConnectedLdoTransactionDataset: "api/connected/classes/ConnectedLdoTransactionDataset.md"
+          - ConnectedLdoBuilder: "api/connected/classes/ConnectedLdoBuilder.md"
+          - IConnectedLdoDataset: "api/connected/interfaces/IConnectedLdoDataset.md"
+          - ConnectedPlugin: "api/connected/interfaces/ConnectedPlugin.md"
+          - Resource: "api/connected/interfaces/Resource.md"
+          - changeData: "api/connected/functions/changeData/"
+          - commitData: "api/connected/functions/commitData/"
+          - SuccessResult: "api/connected/classes/SuccessResult.md"
+          - AbsentReadSuccess: "api/connected/classes/AbsentReadSuccess.md"
+          - AggregateSuccess: "api/connected/classes/AggregateSuccess.md"
+          - IgnoredInvalidUpdateSuccess: "api/connected/classes/IgnoredInvalidUpdateSuccess.md"
+          - ReadSuccess: "api/connected/classes/ReadSuccess.md"
+          - ResourceSuccess: "api/connected/classes/ResourceSuccess.md"
+          - Unfetched: "api/connected/classes/Unfetched.md"
+          - UpdateDefaultGraphSuccess: "api/connected/classes/UpdateDefaultGraphSuccess.md"
+          - UpdateSuccess: "api/connected/classes/UpdateSuccess.md"
+          - ErrorResult: "api/connected/classes/ErrorResult.md"
+          - AggregateError: "api/connected/classes/AggregateError.md"
+          - DisconnectedAttemptingReconnectError: "api/connected/classes/DisconnectedAttemptingReconnectError.md"
+          - InvalidUriError: "api/connected/classes/InvalidUriError.md"
+          - ResourceError: "api/connected/classes/ResourceError.md"
+          - UnexpectedResourceError: "api/connected/classes/UnexpectedResourceError.md"
+          - UnsupportedNotificationError: "api/connected/classes/UnsupportedNotificationError.md"
+      - "@ldo/connected-solid":
+          - "api/connected-solid/README.md"
+          - createSolidLdoDataset: "api/connected-solid/functions/createSolidLdoDataset.md"
+          - SolidResource: "api/connected-solid/classes/SolidResource.md"
+          - SolidLeafUri: "api/connected-solid/types/SolidLeafUri.md"
+          - SolidContainerUri: "api/connected-solid/types/SolidContainerUri.md"
+          - SolidLeaf: "api/connected-solid/classes/SolidLeaf.md"
+          - SolidContainer: "api/connected-solid/classes/SolidContainer.md"
+      - "@ldo/solid-react":
+          - "api/solid-react/index.md"
+          - BrowserSolidLdoProvider: "api/solid-react/BrowserSolidLdoProvider.md"
+          - SolidLdoProvider: "api/solid-react/SolidLdoProvider.md"
+          - useLdo: "api/solid-react/useLdo.md"
+          - useResource: "api/solid-react/useResource.md"
+          - useRootContainer: "api/solid-react/useRootContainer.md"
+          - useSolidAuth: "api/solid-react/useSolidAuth.md"
+          - useSubject: "api/solid-react/useSubject.md"
+          - useMatchSubject: "api/solid-react/useMatchSubject.md"
+          - useMatchObject: "api/solid-react/useMatchObject.md"
+          - useSubscribeToResource: "api/solid-react/useSubscribeToResource.md"
+          - useLinkQuery: "api/solid-react/useLinkQuery.md"
+          - useChangeDataset: "api/solid-react/useChangeDataset.md"
+          - useChangeSubject: "api/solid-react/useChangeSubject"
+          - useChangeMatchSubject: "api/solid-react/useChangeMatchSubject"
+          - useChangeMatchObject: "api/solid-react/useChangeMatchObject"
+      - "@ldo/solid-vue":
+          - "api/solid-vue/index.md"
+          ### Providers
+          - provideBrowserSolidLdo: "api/solid-vue/provideBrowserSolidLdo.md"
+          ### Composables
+          #### Solid-specific
+          - useSolidAuth: "api/solid-vue/useSolidAuth.md"
+          - useRootContainerFor: "api/solid-vue/useRootContainerFor.md"
+          #### Generic
+          - useLdo: "api/solid-vue/useLdo.md"
+          - useResource: "api/solid-vue/useResource.md"
+          - useSubject: "api/solid-vue/useSubject.md"
+          - useMatchSubject: "api/solid-vue/useMatchSubject.md"
+          - useMatchObject: "api/solid-vue/useMatchObject.md"
+          - useSubscribeToResource: "api/solid-vue/useSubscribeToResource.md"
+          - useLinkQuery: "api/solid-vue/useLinkQuery.md"
+          - useChangeDataset: "api/solid-vue/useChangeDataset.md"
+          - useChangeSubject: "api/solid-vue/useChangeSubject.md"
+          - useChangeMatchSubject: "api/solid-vue/useChangeMatchSubject.md"
+          - useChangeMatchObject: "api/solid-vue/useChangeMatchObject.md"
+          ### Composable factory
+          - createBrowserSolidVueComposables: "api/solid-vue/createBrowserSolidVueComposables.md"
 
     # - '@ldo/jsonld-dataset-proxy': 'api/jsonld-dataset-proxy/index.md'
     # - '@ldo/dataset': 'api/dataset/index.md'
@@ -109,26 +132,26 @@ nav:
     # - '@ldo/type-traverser': 'api/type-traverser/index.md'
     # - '@ldo/rdf-utils': 'api/rdf-utils/index.md'
   - Blog:
-    - blog/index.md
+      - blog/index.md
 theme:
-    name: material
-    variant: classic # keep a legacy look, or remove this to modernize
-    custom_dir: overrides
-    logo: assets/Logo-40.png
-    language: en
-    favicon: assets/favicon.png
-    palette:
-      scheme: slate
-      primary: black
-    features:
-      - navigation.instant
-      - navigation.tracking
-      - navigation.sections
-      - navigation.indexes
-      - navigation.footer
-      - toc.follow
-      - search.suggest
-      - search.highlight
+  name: material
+  variant: classic # keep a legacy look, or remove this to modernize
+  custom_dir: overrides
+  logo: assets/Logo-40.png
+  language: en
+  favicon: assets/favicon.png
+  palette:
+    scheme: slate
+    primary: black
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.indexes
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
 plugins:
   - mike:
       # These fields are all optional; the defaults are as below...
@@ -136,11 +159,9 @@ plugins:
       enabled: true
       version_selector: true
       alias_type: symlink
-      deploy_prefix: ''
+      deploy_prefix: ""
       canonical_version: null
       redirect_template: null
-      # css_dir: css
-      # javascript_dir: js
   - blog
 extra:
   version:
